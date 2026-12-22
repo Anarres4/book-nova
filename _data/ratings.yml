@@ -1,10 +1,11 @@
 # Notes et avis sur les stores — mise à jour manuelle
-# Pour mettre à jour : modifier les valeurs ci-dessous puis rebuild le site.
+# Pour mettre à jour : modifier les valeurs ci-dessous, la date de `reviews.snapshot` dans
+# translations.yml et les quatre llms.txt (4 langues), puis rebuild le site.
 
 app_store:
   rating: 4.8
-  count: 285
+  count: 390
 
 google_play:
   rating: 4.8
-  count: 603
+  count: 876

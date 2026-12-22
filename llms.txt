@@ -32,8 +32,8 @@ Book Nova est une application de lecture créée par Ana et Florent, deux passio
 
 ## Notes des stores
 
-- App Store : 4.7/5 (184 avis)
-- Google Play : 4.5/5 (404 avis)
+- App Store : 4,8/5 (390 avis)
+- Google Play : 4,8/5 (876 avis)
 
 ## Pages principales
 
