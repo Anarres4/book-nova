@@ -38,6 +38,12 @@ fr:
       description: "Visualise ton évolution de lecteur et découvre tes habitudes de lecture."
   screenshots:
     title: "Découvrez l'application"
+    alt1: "Application de gestion de bibliothèque Book Nova - tableau de bord de lecture avec suivi de progression"
+    alt2: "Statistiques de lecture détaillées dans Book Nova - visualisez vos habitudes de lecture et objectifs"
+    alt3: "Fiche livre complète Book Nova - organisez votre collection avec informations et notes"
+    alt4: "Gestion des prêts de livres Book Nova - suivez vos livres prêtés avec rappels automatiques"
+    alt5: "Défis de lecture et badges Book Nova - gamification pour motiver vos lectures"
+    alt6: "Paramètres multilingues Book Nova - application disponible en français, anglais, espagnol et allemand"
   reviews:
     kicker: "Avis vérifiés"
     title: "Nos notes sur les stores"
@@ -57,6 +63,9 @@ fr:
     subtitle: "Téléchargez BookNova dès maintenant et transformez votre expérience de lecture"
     contactPrompt: "Besoin d'aide ?"
     contactLink: "Contactez-nous"
+    showStoreLinks: "Voir les liens de téléchargement"
+    appStoreLead: "Télécharger sur"
+    googlePlayLead: "Disponible sur"
   storeModal:
     title: "Disponible bientôt"
     message: "La version Android arrive très bientôt. Restez à l'écoute !"
@@ -146,10 +155,11 @@ fr:
       Partagez vos badges sur les réseaux sociaux !
     q4: "L'application est-elle disponible en plusieurs langues ?"
     a4: |-
-      Oui, Book Nova est proposée en 3 langues :
+      Oui, Book Nova est proposée en 4 langues :
       - Français 🇫🇷
       - Anglais 🇬🇧
       - Espagnol 🇪🇸
+      - Allemand 🇩🇪
 
       Vous pouvez aussi définir la langue de chaque livre pour un meilleur suivi.
     q5: "Comment fonctionne la visualisation de la pile de livres ?"
@@ -391,7 +401,7 @@ fr:
     badgesLegendaryDesc: "Solar System, Galaxy Challenge, Universe Challenge"
     badgesShare: "Partagez vos badges sur les réseaux sociaux !"
     # FAQ #4 - Languages translations
-    languagesIntro: "Oui, BookNova est proposée en 3 langues :"
+    languagesIntro: "Oui, BookNova est proposée en 4 langues :"
     languageFrench: "Français"
     languageEnglish: "English"
     languageSpanish: "Español"
@@ -455,7 +465,7 @@ fr:
         - "Paramètres personnels : taille (optionnelle, utilisée uniquement pour la visualisation ludique de votre pile de livres, jamais synchronisée), unité d'affichage (cm/m), système métrique (métrique/impérial), avatar, langues de lecture préférées, genres favoris, préférence pour les livres audio"
         - "Défis et badges : défi sélectionné (solaire/galaxie/univers), badges débloqués et progression"
         - "Prêts de livres : livres prêtés ou empruntés, avec dates et contacts"
-        - "Préférences d'interface : langue de l'application (FR/EN/ES), thème (clair/sombre), type de vue de bibliothèque"
+        - "Préférences d'interface : langue de l'application (FR/EN/ES/DE), thème (clair/sombre), type de vue de bibliothèque"
         - "Identifiant de l'appareil : un identifiant aléatoire créé par l'app sur l'appareil, qui sert aussi de numéro de support"
       note: "Les données partagées le sont sans votre nom."
     usage:
@@ -1041,6 +1051,12 @@ en:
       description: "Visualise your evolution as a reader and discover your reading habits."
   screenshots:
     title: "Discover the app"
+    alt1: "Book Nova personal library app - reading dashboard with progress tracking"
+    alt2: "Detailed reading statistics in Book Nova - see your reading habits and goals"
+    alt3: "Full book page in Book Nova - organize your collection with details and notes"
+    alt4: "Book loans in Book Nova - keep track of the books you lend, with automatic reminders"
+    alt5: "Reading challenges and badges in Book Nova - a playful way to keep reading"
+    alt6: "Language settings in Book Nova - the app is available in French, English, Spanish and German"
   reviews:
     kicker: "Verified feedback"
     title: "How readers rate us"
@@ -1060,6 +1076,9 @@ en:
     subtitle: "Download BookNova now and transform your reading experience"
     contactPrompt: "Need help?"
     contactLink: "Contact us"
+    showStoreLinks: "See the download links"
+    appStoreLead: "Download on the"
+    googlePlayLead: "Get it on"
   storeModal:
     title: "Coming soon"
     message: "The Android version is on its way. Stay tuned!"
@@ -1149,10 +1168,11 @@ en:
       Share your badges on social media!
     q4: "Is the app available in multiple languages?"
     a4: |-
-      Yes, Book Nova currently supports 3 languages:
+      Yes, Book Nova currently supports 4 languages:
       - French 🇫🇷
       - English 🇬🇧
       - Spanish 🇪🇸
+      - German 🇩🇪
 
       You can also tag each book with its language for better tracking.
     q5: "How does the book stack visualization work?"
@@ -1394,7 +1414,7 @@ en:
     badgesLegendaryDesc: "Solar System, Galaxy Challenge, Universe Challenge"
     badgesShare: "Share your badges on social media!"
     # FAQ #4 - Languages translations
-    languagesIntro: "Yes, BookNova is available in 3 languages:"
+    languagesIntro: "Yes, BookNova is available in 4 languages:"
     languageFrench: "Français"
     languageEnglish: "English"
     languageSpanish: "Español"
@@ -1458,7 +1478,7 @@ en:
         - "Personal settings: height (optional, used only for playful stack visualization, never synced), display unit (cm/m), measurement system (metric/imperial), avatar, preferred reading languages, favourite genres, audiobook preference"
         - "Challenges & badges: selected challenge (solar/galaxy/universe), unlocked badges, and completion status"
         - "Book loans: books you lend or borrow, including dates and contacts"
-        - "Interface preferences: app language (FR/EN/ES), theme (light/dark), library view type"
+        - "Interface preferences: app language (FR/EN/ES/DE), theme (light/dark), library view type"
         - "Device identifier: a random identifier created by the app on the device, which also serves as your support number"
       note: "Data is shared without your name."
     usage:
@@ -2043,6 +2063,12 @@ es:
       description: "Visualiza tu evolución como lector y descubre tus hábitos de lectura."
   screenshots:
     title: "Descubre la aplicación"
+    alt1: "App de biblioteca personal Book Nova - panel de lectura con seguimiento del progreso"
+    alt2: "Estadísticas de lectura detalladas en Book Nova - visualiza tus hábitos de lectura y objetivos"
+    alt3: "Ficha completa de un libro en Book Nova - organiza tu colección con información y notas"
+    alt4: "Préstamos de libros en Book Nova - controla los libros que prestas, con recordatorios automáticos"
+    alt5: "Retos de lectura e insignias en Book Nova - una forma divertida de motivarte a leer"
+    alt6: "Ajustes de idioma en Book Nova - la app está disponible en francés, inglés, español y alemán"
   reviews:
     kicker: "Opiniones verificadas"
     title: "Cómo nos puntúan en las tiendas"
@@ -2062,6 +2088,9 @@ es:
     subtitle: "Descarga BookNova ahora y transforma tu experiencia de lectura"
     contactPrompt: "¿Necesitas ayuda?"
     contactLink: "Contáctanos"
+    showStoreLinks: "Ver los enlaces de descarga"
+    appStoreLead: "Descárgalo en el"
+    googlePlayLead: "Disponible en"
   storeModal:
     title: "Próximamente"
     message: "La versión para Android llegará muy pronto. ¡Mantente atento!"
@@ -2151,10 +2180,11 @@ es:
       ¡Comparte tus insignias en redes sociales!
     q4: "¿La aplicación está disponible en varios idiomas?"
     a4: |-
-      Sí, Book Nova está disponible en 3 idiomas:
+      Sí, Book Nova está disponible en 4 idiomas:
       - Francés 🇫🇷
       - Inglés 🇬🇧
       - Español 🇪🇸
+      - Alemán 🇩🇪
 
       También puedes indicar el idioma de cada libro para un mejor seguimiento.
     q5: "¿Cómo funciona la visualización de la pila de libros?"
@@ -2396,7 +2426,7 @@ es:
     badgesLegendaryDesc: "Solar System, Galaxy Challenge, Universe Challenge"
     badgesShare: "¡Comparte tus insignias en las redes sociales!"
     # FAQ #4 - Languages translations
-    languagesIntro: "Sí, BookNova está disponible en 3 idiomas:"
+    languagesIntro: "Sí, BookNova está disponible en 4 idiomas:"
     languageFrench: "Français"
     languageEnglish: "English"
     languageSpanish: "Español"
@@ -2460,7 +2490,7 @@ es:
         - "Ajustes personales: altura (opcional, usada solo para visualización lúdica de tu pila, nunca sincronizada), unidad de medida (cm/m), sistema (métrico/imperial), avatar, idiomas de lectura preferidos, géneros favoritos, preferencia por audiolibros"
         - "Desafíos e insignias: desafío elegido (solar/galaxia/universo), insignias desbloqueadas y progreso"
         - "Préstamos de libros: libros prestados o recibidos, con fechas y contactos"
-        - "Preferencias de interfaz: idioma de la app (FR/EN/ES), tema (claro/oscuro), tipo de vista de biblioteca"
+        - "Preferencias de interfaz: idioma de la app (FR/EN/ES/DE), tema (claro/oscuro), tipo de vista de biblioteca"
         - "Identificador del dispositivo: un identificador aleatorio creado por la app en el dispositivo, que también sirve como número de soporte"
       note: "Los datos se comparten sin tu nombre."
     usage:
@@ -3005,3 +3035,1014 @@ es:
     dismiss: "Cerrar"
   scrollTop:
     label: "Arriba"
+de:
+  nav:
+    home: "Startseite"
+    features: "Funktionen"
+    download: "Herunterladen"
+    contact: "Kontakt"
+    about: "Über uns"
+    privacy: "Datenschutz"
+    terms: "Nutzungsbedingungen"
+    support: "Support"
+  hero:
+    tagline: "Lesen kann man messen. (In Giraffen.)"
+    title: "Wie hoch ist dein Bücherstapel?"
+    seoSubtitle: "Die spielerische Lesetracker-App für iOS und Android"
+    subtitle: "Jedes gelesene Buch kommt auf deinen Stapel. Erst überragt er einen Chihuahua, dann einen Flamingo und irgendwann … dich selbst."
+    app_store: "App Store"
+    google_play: "Google Play"
+  features:
+    title: "Deine Bibliothek, immer dabei"
+    subtitle: "Sechs Funktionen, die dich zum Lesen motivieren und Ordnung in deine Bücher bringen."
+    library:
+      title: "Clever organisiert"
+      description: "Scanne und sortiere deine Bücher und sieh auf einen Blick, wie hoch dein Stapel ist."
+    badges:
+      title: "Medaillen & Fortschritt"
+      description: "Challenges, die Lust auf mehr Bücher und auf neue Genres machen."
+    tracking:
+      title: "Lesetracker"
+      description: "Halte deinen Fortschritt fest und feiere jede gelesene Seite."
+    loans:
+      title: "Bücher verleihen"
+      description: "Nie wieder ein Buch vermissen: Du behältst im Blick, was du verliehen hast, und wirst automatisch daran erinnert."
+    discover:
+      title: "Entdecken"
+      description: "Finde neue Bücher mit den Empfehlungen der Community."
+    stats:
+      title: "Detaillierte Statistiken"
+      description: "Sieh, wie sich deine Lesebilanz entwickelt, und lerne deine Lesegewohnheiten kennen."
+  screenshots:
+    title: "Ein Blick in die App"
+    alt1: "Book Nova, App für deine persönliche Bibliothek: Übersicht mit deinem Lesefortschritt"
+    alt2: "Detaillierte Lesestatistiken in Book Nova: deine Lesegewohnheiten und Ziele auf einen Blick"
+    alt3: "Detailansicht eines Buchs in Book Nova mit allen Angaben und Notizen"
+    alt4: "Verliehene Bücher in Book Nova mit automatischen Erinnerungen"
+    alt5: "Lese-Challenges und Medaillen in Book Nova"
+    alt6: "Einstellungen in Book Nova: Die App gibt es auf Deutsch, Englisch, Französisch und Spanisch"
+  reviews:
+    kicker: "Aus App Store und Google Play"
+    title: "Unsere Bewertungen in den Stores"
+    subtitle: "Bewertungen und Auszüge aus echten Rezensionen im App Store und bei Google Play, im französischen Original."
+    appStore: "App Store"
+    googlePlay: "Google Play"
+    ratingsLabel: "Bewertungen"
+    seeStore: "Im Store ansehen"
+    snapshot: "Stand der Bewertungen: 16. Juli 2026. Auszüge aus öffentlichen Rezensionen, zum Teil gekürzt."
+  story:
+    title: "Wer hinter Book Nova steckt"
+    p1: "Ein Paar. Eine gemeinsame Leidenschaft fürs Lesen. Und eine leicht verrückte Idee: unsere gelesenen Bücher zu stapeln, bis der Stapel so hoch ist wie wir selbst."
+    p2: "Kein Start-up, keine Investoren. Nur zwei Buchverliebte und die App, die ihnen immer gefehlt hat."
+    link: "Unsere Geschichte lesen"
+  cta:
+    title: "Bereit loszulegen?"
+    subtitle: "Hol dir Book Nova und sieh deinem Stapel beim Wachsen zu."
+    contactPrompt: "Brauchst du Hilfe?"
+    contactLink: "Schreib uns"
+    showStoreLinks: "Zu den Download-Links"
+    appStoreLead: "Laden im"
+    googlePlayLead: "Jetzt bei"
+  storeModal:
+    title: "Bald verfügbar"
+    message: "Die Android-Version kommt sehr bald. Bleib dran!"
+    close: "Schließen"
+    betaTitle: "App in der Beta"
+    betaMessage: "Du kannst Book Nova schon jetzt auf iOS über TestFlight ausprobieren. Die fertige Version kommt bald in den App Store."
+    betaButton: "An der TestFlight-Beta teilnehmen"
+    betaNote: "Diese Version ist noch eine Beta: Dein Feedback hilft uns sehr."
+  footer:
+    copyright: "Alle Rechte vorbehalten."
+    editor: "Herausgegeben von"
+  footerLinks:
+    contact: "Kontakt"
+    privacy: "Datenschutzerklärung"
+    terms: "Nutzungsbedingungen"
+  languageSwitcher:
+    change: "Sprache ändern"
+    theme: "Design"
+    toLight: "Helles Design aktivieren"
+    toDark: "Dunkles Design aktivieren"
+    modeLight: "Hell"
+    modeDark: "Dunkel"
+  faq:
+    title: "Häufige Fragen"
+    q1: "Ist Book Nova kostenlos?"
+    a1: |-
+      Ja, du kannst Book Nova kostenlos nutzen, mit einigen Einschränkungen.
+
+      📱 GRATIS-VERSION:
+      - Bis zu 4 neue Bücher pro Tag
+      - Insgesamt unbegrenzt viele Bücher
+      - Bis zu 4 eigene Sammlungen
+      - Insgesamt bis zu 3 Lesenotizen
+      - Fazit zu jedem beendeten Buch, ohne Limit
+      - Bis zu 3 verliehene oder geliehene Bücher gleichzeitig
+      - Lesekalender
+      - Basis-Medaillen
+
+      💎 PREMIUM-VERSION:
+      - Unbegrenzt viele neue Bücher pro Tag
+      - Unbegrenzt viele eigene Sammlungen
+      - Unbegrenzt viele Lesenotizen
+      - Unbegrenzt viele verliehene und geliehene Bücher
+      - Statistiken pro Monat und pro Jahr
+      - Detaillierte Statistiken
+      - Alle Medaillen, auch die Premium-Medaillen
+
+      Die wichtigsten Funktionen bleiben kostenlos!
+    q1_intro: "Ja, du kannst Book Nova kostenlos nutzen, mit einigen Einschränkungen."
+    q1_free_title: "Gratis-Version"
+    q1_free_limit1: "Bis zu 4 neue Bücher pro Tag"
+    q1_free_limit2: "Insgesamt unbegrenzt viele Bücher"
+    q1_free_limit3: "Bis zu 4 eigene Sammlungen"
+    q1_free_limit4: "Insgesamt bis zu 3 Lesenotizen"
+    q1_free_limit5: "Fazit zu jedem beendeten Buch, ohne Limit"
+    q1_free_limit6: "Bis zu 3 verliehene oder geliehene Bücher gleichzeitig"
+    q1_free_limit7: "Lesekalender"
+    q1_free_limit8: "Basis-Medaillen"
+    q1_premium_title: "Premium-Version"
+    q1_premium_limit1: "Unbegrenzt viele neue Bücher pro Tag"
+    q1_premium_limit2: "Unbegrenzt viele eigene Sammlungen"
+    q1_premium_limit3: "Unbegrenzt viele Lesenotizen"
+    q1_premium_limit4: "Unbegrenzt viele verliehene und geliehene Bücher"
+    q1_premium_limit5: "Statistiken pro Monat und pro Jahr"
+    q1_premium_limit6: "Detaillierte Statistiken"
+    q1_premium_limit7: "Alle Medaillen, auch die Premium-Medaillen"
+    q1_note: "Die wichtigsten Funktionen bleiben kostenlos!"
+    q2: "Kann ich festhalten, welche Bücher ich verliehen habe?"
+    a2: |-
+      Ja! Mit Book Nova behältst du alle verliehenen und geliehenen Bücher im Blick:
+      - Trag ein, an wen du deine Bücher verleihst
+      - Füge Bücher hinzu, die du dir geliehen hast
+      - Lass dich an die Rückgabe erinnern
+      - Behalte die Rückgabetermine im Auge
+
+      Gratis-Version: bis zu 3 verliehene oder geliehene Bücher gleichzeitig.
+      Premium-Version: unbegrenzt viele.
+    q3: "Welche Medaillen gibt es?"
+    a3: |-
+      Du kannst über 100 verschiedene Medaillen freischalten:
+      - Medaillen für gelesene Bücher (1, 5, 10 … bis zu 1000!)
+      - Medaillen für die Höhe deines Stapels (Ameise, Katze, Giraffe …)
+      - Medaillen für Genres (Belletristik, Biografie, Science-Fiction …)
+      - Sondermedaillen (Nachteule, Früher Vogel …)
+      - Legendäre Challenges (Sonnensystem, Galaxis, Universum)
+
+      Teile deine Medaillen in den sozialen Netzwerken!
+    q4: "Gibt es die App in mehreren Sprachen?"
+    a4: |-
+      Ja, Book Nova gibt es in 4 Sprachen:
+      - Deutsch 🇩🇪
+      - Englisch 🇬🇧
+      - Französisch 🇫🇷
+      - Spanisch 🇪🇸
+
+      Du kannst auch zu jedem Buch angeben, in welcher Sprache du es liest.
+    q5: "Wie funktioniert der Bücherstapel?"
+    a5: |-
+      Book Nova zählt die Dicke aller Bücher zusammen, die du gelesen hast, und vergleicht die Höhe deines Stapels mit bekannten Größen:
+
+      📏 Zum Beispiel:
+      - 0,5 cm → so hoch wie eine Ameise 🐜
+      - 20 cm → eine sitzende Katze 🐈
+      - Deine Größe → so groß wie du! 👤
+      - 3 m → eine Giraffe 🦒
+
+      Mit jeder Stufe schaltest du eine eigene Medaille frei: Je mehr du liest, desto höher wird dein Stapel!
+    q6: "Kann ich meine Bibliothek exportieren?"
+    a6: |-
+      Ja!
+      Du kannst alle deine Daten exportieren und wieder importieren.
+    exportAvailable: "Ja!"
+    exportAvailableDesc: "Du kannst alle deine Daten exportieren und wieder importieren."
+    exportWhatTitle: "Das wird exportiert:"
+    exportBooks: "Alle deine Bücher"
+    exportBadges: "Deine Medaillen"
+    exportLoans: "Deine verliehenen Bücher"
+    exportBorrows: "Deine geliehenen Bücher"
+    exportHowTitle: "Wie geht das?"
+    exportExportTitle: "Exportieren"
+    exportStep1: "Öffne die Einstellungen und tippe auf „Meine Daten übertragen“"
+    exportStep2: "Tippe auf „Meine Daten sichern“"
+    exportStep3: "Bewahre die JSON-Datei auf, die die App erstellt"
+    exportImportTitle: "Importieren"
+    importStep1: "Öffne die Einstellungen und tippe auf „Meine Daten übertragen“"
+    importStep2: "Tippe auf „Meine Daten wiederherstellen“"
+    importStep3: "Wähle deine Datei aus"
+    importModesTitle: "Zwei Möglichkeiten beim Import:"
+    importReplace: "Alles ersetzen"
+    importReplaceDesc: "löscht die vorhandenen Daten"
+    importMerge: "Zusammenführen"
+    importMergeDesc: "ergänzt, was fehlt, ohne Duplikate"
+    autoBackupTitle: "Automatisches Backup"
+    autoBackupDesc: "Die App erstellt jede Woche automatisch ein Backup auf deinem Gerät."
+    exportShare: "Teile deine Lese-Medaillen in den sozialen Netzwerken"
+    exportLocal: "Alle deine Daten bleiben lokal auf deinem Gerät"
+    q7: "Brauche ich eine Internetverbindung?"
+    a7: |-
+      Eine Internetverbindung brauchst du nur, um:
+      - ISBN-Barcodes zu scannen (automatische Suche nach den Angaben)
+      - Bücher über ISBNdb zu suchen
+      - die Seite „Entdecken“ zu nutzen
+      - Premium zu kaufen
+
+      Alles andere (Bibliothek, Statistiken, Medaillen, Leihgaben) funktioniert offline.
+      Tipp: Du kannst ein Buch auch ohne Internet von Hand hinzufügen, wenn du die Angaben kennst (Titel, Seitenzahl usw.).
+    q8: "Wie kündige ich meine Gratis-Testphase?"
+    a8: |-
+      📱 Auf Android:
+      1. Öffne die Google Play App
+      2. Tippe oben rechts auf dein Profilsymbol
+      3. Wähle Zahlungen & Abos > Abos
+      4. Such Book Nova in der Liste
+      5. Tippe auf „Abo kündigen“
+      6. Folge den Anweisungen, um die Kündigung zu bestätigen
+
+      Hinweis: Du behältst die Premium-Funktionen bis zum Ende deiner Testphase.
+
+      🍎 Auf iOS (iPhone/iPad):
+      1. Öffne die Einstellungen deines Geräts
+      2. Tippe oben auf deinen Namen
+      3. Wähle Abonnements
+      4. Such Book Nova in der Liste
+      5. Tippe auf „Abo kündigen“
+      6. Bestätige die Kündigung
+
+      Hinweis: Du behältst die Premium-Funktionen bis zum Ende deiner Testphase.
+
+      ⚠️ Wichtig: Kündige mindestens 24 Stunden vor dem Ende der Testphase, damit dir nichts berechnet wird.
+    q8_intro: "Du kannst deine Gratis-Testphase direkt in deinem Store kündigen."
+    q8_android_title: "Auf Android"
+    q8_android_step1: "Öffne die Google Play App"
+    q8_android_step2: "Tippe oben rechts auf dein Profilsymbol"
+    q8_android_step3: "Wähle Zahlungen & Abos > Abos"
+    q8_android_step4: "Such Book Nova in der Liste"
+    q8_android_step5: "Tippe auf „Abo kündigen“"
+    q8_android_step6: "Folge den Anweisungen, um die Kündigung zu bestätigen"
+    q8_ios_title: "Auf iOS (iPhone/iPad)"
+    q8_ios_step1: "Öffne die Einstellungen deines Geräts"
+    q8_ios_step2: "Tippe oben auf deinen Namen"
+    q8_ios_step3: "Wähle Abonnements"
+    q8_ios_step4: "Such Book Nova in der Liste"
+    q8_ios_step5: "Tippe auf „Abo kündigen“"
+    q8_ios_step6: "Bestätige die Kündigung"
+    q8_note_label: "Hinweis:"
+    q8_note: "Du behältst die Premium-Funktionen bis zum Ende deiner Testphase."
+    q8_warning_label: "Wichtig:"
+    q8_warning: "Kündige mindestens 24 Stunden vor dem Ende der Testphase, damit dir nichts berechnet wird."
+    q9: "Wie kündige ich mein Premium-Abo?"
+    a9: |-
+      Dein Premium-Abo kündigst du genauso wie die Testphase:
+
+      📱 Auf Android:
+      1. Öffne die Google Play App
+      2. Tippe oben rechts auf dein Profilsymbol
+      3. Wähle Zahlungen & Abos > Abos
+      4. Such Book Nova in der Liste
+      5. Tippe auf „Abo kündigen“
+      6. Bestätige die Kündigung
+
+      🍎 Auf iOS (iPhone/iPad):
+      1. Öffne die Einstellungen deines Geräts
+      2. Tippe oben auf deinen Namen
+      3. Wähle Abonnements
+      4. Such Book Nova in der Liste
+      5. Tippe auf „Abo kündigen“
+      6. Bestätige die Kündigung
+
+      💡 Gut zu wissen: Du behältst die Premium-Funktionen bis zum Ende des laufenden Abrechnungszeitraums. Was du schon bezahlt hast, wird nicht automatisch erstattet: Erstattungen beantragst du bei Apple oder Google.
+    q9_intro: "Dein Premium-Abo kündigst du genauso wie die Testphase:"
+    q9_android_title: "Auf Android"
+    q9_android_step1: "Öffne die Google Play App"
+    q9_android_step2: "Tippe oben rechts auf dein Profilsymbol"
+    q9_android_step3: "Wähle Zahlungen & Abos > Abos"
+    q9_android_step4: "Such Book Nova in der Liste"
+    q9_android_step5: "Tippe auf „Abo kündigen“"
+    q9_android_step6: "Bestätige die Kündigung"
+    q9_ios_title: "Auf iOS (iPhone/iPad)"
+    q9_ios_step1: "Öffne die Einstellungen deines Geräts"
+    q9_ios_step2: "Tippe oben auf deinen Namen"
+    q9_ios_step3: "Wähle Abonnements"
+    q9_ios_step4: "Such Book Nova in der Liste"
+    q9_ios_step5: "Tippe auf „Abo kündigen“"
+    q9_ios_step6: "Bestätige die Kündigung"
+    q9_note_label: "Gut zu wissen:"
+    q9_note: "Du behältst die Premium-Funktionen bis zum Ende des laufenden Abrechnungszeitraums. Was du schon bezahlt hast, wird nicht automatisch erstattet: Erstattungen beantragst du bei Apple oder Google."
+    q10: "Was ist die Seite „Entdecken“?"
+    a10: |-
+      Die Seite „Entdecken“ schlägt dir Bücher vor, die zu dem passen, was du liest und magst.
+
+      📱 GRATIS-VERSION:
+      - 20 Empfehlungen pro Genre
+      - Vorschläge nach deinen Lieblingsgenres und ihren Hashtags
+
+      💎 PREMIUM-VERSION:
+      - 150 Empfehlungen pro Genre
+
+      📡 Dafür brauchst du eine Internetverbindung.
+    q10_intro: "Die Seite „Entdecken“ schlägt dir Bücher vor, die zu dem passen, was du liest und magst."
+    q10_free_title: "Gratis-Version"
+    q10_free_item1: "20 Empfehlungen pro Genre"
+    q10_free_item2: "Vorschläge nach deinen Lieblingsgenres und ihren Hashtags"
+    q10_premium_title: "Premium-Version"
+    q10_premium_item1: "150 Empfehlungen pro Genre"
+    q10_online_label: "Verbindung:"
+    q10_online: "Dafür brauchst du eine Internetverbindung."
+    q11: "Wie wird die Höhe meines Stapels berechnet?"
+    a11_title: "Eine Schätzung"
+    a11_intro: "Book Nova berechnet die Dicke jedes Buchs aus seiner Seitenzahl:"
+    a11_type1: "Romane und normale Bücher"
+    a11_type2: "Mangas"
+    a11_type3: "Comics und Graphic Novels"
+    a11_perPage: "pro Seite"
+    a11_calibration: "Diese Werte beruhen auf echten Messungen, damit die Schätzung so genau wie möglich ist."
+    a11_why_title: "Warum messe ich manchmal etwas anderes?"
+    a11_why_intro: "Jedes Buch ist einzigartig! Seine tatsächliche Dicke hängt von mehreren Dingen ab:"
+    a11_factor1: "Papier (Dünndruckpapier, Offsetpapier, gestrichenes Papier …)"
+    a11_factor2: "Einband (Softcover oder Hardcover)"
+    a11_factor3: "Bindung (geklebt, genäht …)"
+    a11_factor4: "Verlag und Ausgabe"
+    a11_tip_title: "Du willst es ganz genau wissen?"
+    a11_tip_intro: "Du kannst die Dicke jedes Buchs nachmessen und korrigieren:"
+    a11_step1: "Öffne das Buch in deiner Bibliothek"
+    a11_step2: "Tippe auf „Buch bearbeiten“"
+    a11_step3: "Passe die Dicke an"
+    a11_tip_conclusion: "Dann entspricht dein Stapel genau deinen Messungen! 📚"
+    q12: "Wie lösche ich meine Daten?"
+    deleteDataOwnership: "Deine Daten gehören dir"
+    deleteDataOwnershipDesc: "Für Book Nova brauchst du kein Konto. Deine Bücher, Einstellungen und Medaillen sind auf deinem Handy gespeichert. An unsere Server in Europa geht, was du teilen möchtest (Statistiken, Rezensionen), dazu einige technische Daten (Benachrichtigungen, Buchsuche). Nutzungsdaten, Fehlerberichte und Daten, mit denen wir den Erfolg unserer Werbung messen, gehen außerdem an unsere Dienstleister, egal, ob du Statistiken teilst oder nicht: Mehr dazu steht in der Datenschutzerklärung."
+    deleteHowTitle: "So löschst du deine Daten"
+    deleteHowIntro: "Was du schon geteilt hast, wird beim Deinstallieren der App nicht gelöscht (mehr dazu weiter unten). Auf deinem Handy gelöscht werden dabei:"
+    deleteBooks: "Deine Bücher"
+    deleteBadges: "Deine Medaillen"
+    deleteLoans: "Verliehene und geliehene Bücher"
+    deletePrefs: "Einstellungen"
+    deleteBackups: "Lokale Backups"
+    deleteSharedTitle: "Geteilte Daten (Statistiken)"
+    deleteSharedIntro: "Wenn du in den Einstellungen „Zur Statistik beitragen“ aktiviert hast, werden diese Daten ohne deinen Namen geteilt:"
+    deleteShared1: "Pro Buch, ohne Kennung: Titel, Autor:in, ISBN, Cover, Beschreibung, Sprache, Seitenzahl, Bewertung (Sterne), Genres, Hashtags und die Gesamtzahl der Leser:innen und Bewertungen (für die Seite „Entdecken“), dazu die Zahl der Personen pro Lesestatus und der Favoriten"
+    deleteShared2: "Pro Gerät, unter seiner Kennung: Größe der Bibliothek, Zahl der beendeten Bücher, Zahl der Bücher pro Genre, letzte Aktivität und das Datum, an dem du die Einführung in der App abgeschlossen hast"
+    deleteAnonymous: "Ohne deinen Namen"
+    deleteNotLinked: "Zufällige Gerätekennung, zugleich deine Support-Nummer"
+    deleteForRecos: "Für die Empfehlungen"
+    deleteStopSharing: "So beendest du das Teilen:"
+    deleteStopSharingDesc: "Deaktiviere „Zur Statistik beitragen“ unter Einstellungen > Daten & Datenschutz, bevor du die App deinstallierst: Damit werden auch deine Lesestatus und Favoriten nicht mehr mitgezählt. Veröffentlichte Rezensionen ziehst du vorher unter Einstellungen > Daten & Datenschutz > Meine Rezensionen zurück."
+    deleteRequestDeletion: "So lässt du die Statistikdaten löschen, die mit deinem Gerät verknüpft sind:"
+    deleteRequestDeletionDesc: "Schreib uns an book-nova@outlook.fr und nenne deine Support-Nummer (du findest sie unter Einstellungen > Support)."
+    deleteBeforeUninstall: "Vor dem Deinstallieren"
+    deleteBeforeUninstallDesc: "Exportiere deine Daten, wenn du sie behalten möchtest:"
+    deleteKeepFile: "Bewahre die JSON-Datei auf, um sie später wieder zu importieren."
+    # FAQ #1 - Additional translations
+    freeVersion: "GRATIS-VERSION"
+    premiumVersion: "PREMIUM-VERSION"
+    free1: "Bis zu 4 neue Bücher pro Tag"
+    free1b: "Insgesamt unbegrenzt viele Bücher"
+    free2: "Bis zu 3 verliehene oder geliehene Bücher gleichzeitig"
+    free3: "Detaillierter Lesekalender"
+    free4: "Sonnensystem-Challenge"
+    free5: "Alle Basis-Medaillen"
+    free6: "Entdecken: 20 Empfehlungen pro Genre"
+    premium1: "Unbegrenzt viele neue Bücher pro Tag"
+    premium2: "Unbegrenzt viele verliehene und geliehene Bücher"
+    premium3: "Lesestatistiken pro Monat und pro Jahr"
+    premium6: "Detaillierte Statistiken (Kategorie, Sprache, Format …)"
+    premium4: "Exklusive Challenges (Galaxis und Universum)"
+    premium5: "Alle Medaillen, auch die Premium-Medaillen"
+    premium7: "Entdecken: 150 Empfehlungen pro Genre"
+    mainFeaturesNote: "Die wichtigsten Funktionen bleiben kostenlos!"
+    # FAQ #2 - Loans translations
+    loansOut: "VERLIEHEN"
+    loansOutDesc: "Bücher, die du verleihst:"
+    loansOut1: "Trag ein, an wen du sie verleihst"
+    loansOut2: "Füge das geplante Rückgabedatum hinzu"
+    loansOut3: "Lass dich an die Rückgabe erinnern"
+    loansIn: "GELIEHEN"
+    loansInDesc: "Bücher, die du dir leihst:"
+    loansIn1: "Trag ein, von wem du sie hast"
+    loansIn2: "Behalte die Rückgabetermine im Auge"
+    loansIn3: "Verwalte ganz einfach, was du geliehen hast"
+    loansLimits: "Limits:"
+    loansLimitsFree: "Gratis-Version: bis zu 3 verliehene oder geliehene Bücher gleichzeitig."
+    loansLimitsPremium: "Premium-Version: unbegrenzt viele verliehene und geliehene Bücher."
+    # FAQ #3 - Badges translations
+    badgesIntro: "Du kannst über 100 verschiedene Medaillen freischalten:"
+    badgesReading: "Medaillen für gelesene Bücher"
+    badgesReadingDesc: "1, 5, 10 … bis zu 1000 Bücher!"
+    badgesGoals: "Medaillen für die Stapelhöhe"
+    badgesGoalsDesc: "Höhe deines Stapels: Maus, Katze, Giraffe …"
+    badgesGenres: "Medaillen für Genres"
+    badgesGenresDesc: "Belletristik, Biografie, Science-Fiction …"
+    badgesSpecial: "Sondermedaillen"
+    badgesSpecialDesc: "Nachteule, Früher Vogel …"
+    badgesLegendary: "Legendäre Challenges"
+    badgesLegendaryDesc: "Sonnensystem, Galaxis, Universum"
+    badgesShare: "Teile deine Medaillen in den sozialen Netzwerken!"
+    # FAQ #4 - Languages translations
+    languagesIntro: "Ja, Book Nova gibt es auf Deutsch und in 3 weiteren Sprachen:"
+    languageFrench: "Französisch"
+    languageEnglish: "Englisch"
+    languageSpanish: "Spanisch"
+    languagesBookTip: "Du kannst auch zu jedem Buch angeben, in welcher Sprache du es liest."
+    # FAQ #5 - Stack translations
+    stackIntro: "Book Nova zählt die Dicke aller Bücher zusammen, die du gelesen hast, und vergleicht die Höhe deines Stapels mit bekannten Größen:"
+    stack1: "0,5 cm"
+    stack1Desc: "So hoch wie eine Ameise"
+    stack2: "20 cm"
+    stack2Desc: "Eine sitzende Katze"
+    stack3: "Deine Größe"
+    stack3Desc: "So groß wie du!"
+    stack4: "3 m"
+    stack4Desc: "Eine Giraffe"
+    stackBadges: "Mit jeder Stufe schaltest du eine eigene Medaille frei: Je mehr du liest, desto höher wird dein Stapel!"
+    # FAQ #6 - Export translations
+    exportNotAvailable: "Noch nicht verfügbar"
+    exportNotAvailableDesc: "Der vollständige Export deiner Bibliothek ist noch nicht verfügbar."
+    exportCurrently: "Das geht heute schon:"
+    # FAQ #7 - Offline translations
+    offlineNeedsInternet: "MIT INTERNET"
+    offlineNeed1: "ISBN-Barcodes scannen (automatische Suche)"
+    offlineNeed2: "Bücher über ISBNdb suchen"
+    offlineNeed3: "Premium kaufen"
+    offlineNeed4: "Die Seite „Entdecken“ nutzen"
+    offlineWorks: "OHNE INTERNET"
+    offlineWork1: "Deine ganze Bibliothek"
+    offlineWork2: "Lesestatistiken"
+    offlineWork3: "Medaillen und Challenges"
+    offlineWork4: "Verliehene und geliehene Bücher"
+    offlineTipTitle: "Tipp:"
+    offlineTipDesc: "Du kannst ein Buch auch ohne Internet von Hand hinzufügen, wenn du die Angaben kennst (Titel, Seitenzahl usw.)."
+    # FAQ #8 - Trial translations
+    trialImportant: "Wichtig:"
+    trialWarning: "Kündige mindestens 24 Stunden vor dem Ende der Testphase, damit dir nichts berechnet wird."
+    trialOnceTitle: "Gut zu wissen:"
+    trialOnceDesc: "Die Gratis-Testphase von 7 Tagen gibt es nur einmal pro Apple- oder Google-Konto."
+    # FAQ #10 - Discover page translations
+    discoverIntro: "Die Seite „Entdecken“ schlägt dir Bücher vor, die zu dem passen, was du liest und magst."
+    discoverFree1: "20 Empfehlungen pro Genre"
+    discoverFree2: "Vorschläge nach deinen Lieblingsgenres und ihren Hashtags"
+    discoverPremium1: "150 Empfehlungen pro Genre"
+    discoverPremium2: "Vorschläge nach deinen Lieblingsgenres und ihren Hashtags"
+    discoverNote: "Für die Empfehlungen brauchst du eine Internetverbindung."
+  notFound:
+    title: "Seite nicht gefunden"
+    message: "Die gesuchte Seite gibt es leider nicht."
+    cta: "Zur Startseite"
+  privacyPage:
+    title: "Datenschutzerklärung"
+    intro:
+      title: "Einleitung"
+      content: "Hier findest du die Datenschutzerklärung von Book Nova. Der Schutz deiner Privatsphäre ist uns sehr wichtig. Die meisten deiner Daten bleiben auf deinem Gerät. Wenn du die Einstellung „Zur Statistik beitragen“ aktiviert hast (Einstellungen > Daten & Datenschutz), werden einige Daten ohne deinen Namen über Firebase (Google Cloud) geteilt, unter anderem für Leseempfehlungen. Andere Dienste erhalten Daten unabhängig von dieser Einstellung: Sie stehen unter „Weitergabe von Daten“. Eine Rezension wird nur veröffentlicht, wenn du sie selbst schreibst und absendest: siehe „Öffentliche Rezensionen und Rezensionskonto“."
+    dataLocal:
+      title: "Daten, die auf deinem Gerät gespeichert sind"
+      intro: "Diese Informationen sind auf deinem Gerät auch offline verfügbar:"
+      items:
+        - "Persönliche Bibliothek: Titel, Autor:innen, Seitenzahlen, Cover, Beschreibungen, Lesefortschritt, Notizen und dein Fazit (wenn du „Zur Statistik beitragen“ aktiviert hast, wird ein Teil der Buchdaten geteilt, siehe unten)."
+        - "Persönliche Einstellungen: Körpergröße (freiwillig, nur für den spielerischen Vergleich mit deinem Bücherstapel, wird nie an uns gesendet), Maßeinheit (cm/m), Maßsystem (metrisch/imperial), Avatar, bevorzugte Lesesprachen, Lieblingsgenres, Vorliebe für Hörbücher"
+        - "Challenges und Medaillen: gewählte Challenge (Sonnensystem/Galaxis/Universum), freigeschaltete Medaillen und Fortschritt"
+        - "Leihgaben: verliehene und geliehene Bücher mit Terminen und Kontakten"
+        - "Darstellung: Sprache der App (DE/EN/ES/FR), Design (hell/dunkel), Ansicht der Bibliothek"
+        - "Gerätekennung: eine zufällige Kennung, die die App auf dem Gerät erzeugt und die auch als Support-Nummer dient"
+      note: "Geteilte Daten enthalten deinen Namen nicht."
+    usage:
+      title: "Speicherung und Verarbeitung"
+      items:
+        - "Lokale Speicherung: Die Daten liegen in AsyncStorage und SecureStore, damit du sie auch offline nutzen kannst."
+        - "Teilen: Wenn du „Zur Statistik beitragen“ aktiviert hast, sendet die App die im nächsten Abschnitt beschriebenen Daten an Firebase."
+        - "Hosting: Die Firebase-Daten (Firestore und Serverfunktionen) liegen in der Europäischen Union."
+    sync:
+      title: "Was „Zur Statistik beitragen“ teilt"
+      intro: "Diese Daten werden nur gesendet, wenn du „Zur Statistik beitragen“ aktiviert hast (Einstellungen > Daten & Datenschutz). Sie werden ohne deinen Namen geteilt:"
+      items:
+        - "Für jedes beendete Buch mit ISBN (Bücher mit eigenem Coverfoto ausgenommen), ohne Kennung, höchstens einmal pro Woche und für alle auf der Seite „Entdecken“ sichtbar: Titel, Autor:in, ISBN, Cover, Beschreibung, Sprache, Seitenzahl, Bewertung (Sterne), Genres, Hashtags sowie die Gesamtzahl der Leser:innen und Bewertungen."
+        - "Pro Buch, ohne Kennung, höchstens einmal pro Tag: wie viele Personen das Buch gerade lesen, abgebrochen haben, noch lesen oder kaufen möchten, und wie viele es als Favorit markiert haben."
+        - "Pro Gerät, unter seiner Kennung: Größe der Bibliothek, Zahl der beendeten Bücher, Zahl der Bücher pro Genre (ganze Bibliothek, einmal im Monat erfasst), letzte Aktivität und das Datum, an dem du die Einführung in der App abgeschlossen hast."
+      purposesTitle: "Zwecke der Verarbeitung:"
+      purposes:
+        - "Empfehlungen aus den meistgelesenen, beliebtesten und am besten bewerteten Büchern erstellen"
+        - "Entscheiden, wer eine Erinnerung bekommt (Einführung abgeschlossen, aber kein Buch hinzugefügt; seit mindestens 7 Tagen keine Aktivität): anhand der Größe der Bibliothek, der letzten Aktivität und des Datums, an dem die Einführung abgeschlossen wurde"
+        - "Lesetrends nach Genre verstehen"
+      retentionTitle: "Speicherdauer:"
+      retention:
+        - "Solange das Teilen aktiviert ist, danach bis zur Löschung auf Anfrage. Eine automatische Löschung gibt es nicht."
+        - "Die Gesamtzahl der Leser:innen und Bewertungen pro Buch bleibt erhalten, weil sie keine Kennung enthält. Dein Anteil an den Zahlen pro Lesestatus und an den Favoriten wird abgezogen, wenn du die Einstellung deaktivierst."
+    api:
+      title: "Buchsuche: ISBNdb und Google Books"
+      intro: "Book Nova ruft öffentliche Buchdaten ab, wenn du:"
+      items:
+        - "einen ISBN-Barcode scannst"
+        - "nach einem Titel suchst"
+        - "eine ISBN von Hand eingibst"
+        - "eine Bibliothek aus einer anderen App importierst"
+      routesTitle: "Welchen Weg diese Anfragen nehmen:"
+      routes:
+        - "Eine Suche nach ISBN läuft zuerst über einen gemeinsamen Zwischenspeicher und eine eigene Serverfunktion (Firebase, Europäische Union), die bei Bedarf ISBNdb abfragt. Ist dieser Weg nicht verfügbar oder der gescannte Code keine gültige ISBN, geht die Anfrage direkt an ISBNdb."
+        - "Eine Suche nach Titel läuft ebenfalls zuerst über eine eigene Serverfunktion (Firebase, Europäische Union), die ISBNdb abfragt. Antwortet sie nicht, geht die Anfrage direkt an ISBNdb. Zum Schutz vor Missbrauch zählt diese Funktion die Suchen pro Tag über einen Hashwert aus dem ersten Teil der IP-Adresse; dieser Zähler wird nach zwei Tagen gelöscht."
+        - "Lehnt ISBNdb die Anfrage ab oder antwortet nicht, weicht die App auf Google Books aus."
+      data: "An ISBNdb gesendete Daten: die ISBN oder der Suchtext und die Suchsprache."
+      limits: "Gratis-Version: bis zu 4 neue Bücher pro Tag. Premium-Version: ohne Limit."
+      note: "Weicht die App auf Google Books aus, erhält Google Books die ISBN oder den Suchtext und die Suchsprache."
+    notifications:
+      title: "Benachrichtigungen"
+      intro: "Lokale Benachrichtigungen, auf deinem Gerät geplant, ohne Internetverbindung:"
+      items:
+        - "Erinnerung an verliehene und geliehene Bücher"
+        - "Ermunterung zum Lesen (monatliche Erinnerung)"
+        - "Hinweis vor dem Ende der Gratis-Testphase"
+      remoteTitle: "Push-Benachrichtigungen"
+      remote: "Sobald du Benachrichtigungen erlaubst, speichern wir bei Firebase ein Token zusammen mit der Gerätekennung, der Plattform, der App-Version und der Sprache, egal, ob du „Zur Statistik beitragen“ aktiviert hast oder nicht. Wir nutzen es für Erinnerungen und Ankündigungen, die über den Dienst Expo verschickt werden. Damit du nicht zu viele Erinnerungen bekommst, speichern wir auch, welche schon verschickt wurden: Gerätekennung, Art der Erinnerung, Anzahl und Datum der letzten."
+      note: "Lokale Benachrichtigungen und Push-Benachrichtigungen schaltest du in den Einstellungen deines Handys aus."
+    premium:
+      title: "Premium-Version – RevenueCat"
+      intro: "Bei In-App-Käufen verwaltet RevenueCat dein Abo. Dabei übermitteln wir:"
+      items:
+        - "Die Kennung deines Geräts: eine zufällige Kennung, die die App auf dem Gerät erzeugt und die auch als Support-Nummer dient"
+        - "Abo-Status (aktiv/inaktiv)"
+        - "Angaben zur Transaktion aus dem App Store oder von Google Play"
+        - "Welche Variante des Leserückblicks (siehe „Leserückblick und Umfrage“) oder einer Kaufseite dir gezeigt wurde und welches Preisangebot für das Land deines Store-Kontos gilt"
+      note: "Book Nova hat nie Zugriff auf deine Zahlungsdaten."
+    messages:
+      title: "Nachrichten und Vorschläge"
+      items:
+        - "Kontaktformular, per E-Mail übermittelt: Art und Text der Nachricht, E-Mail-Adresse und Screenshots, falls du sie hinzufügst, Support-Nummer, Plattform, Version und Build-Nummer der App, Version des Betriebssystems."
+        - "Feedback, ohne Kennung bei Firebase gespeichert: Text, Plattform, Version der App und des Betriebssystems, Handymodell. Dazu gehört auch, was du bei einigen Fragen der Einführung frei eintippst."
+        - "Vorschläge für Symbole, ohne Kennung bei Firebase gespeichert: Text, Plattform und App-Version."
+    checkIn:
+      title: "Leserückblick und Umfrage"
+      intro: "Ab und zu zeigt dir die App einen Leserückblick: „Deine Zeit mit Book Nova“. Er wird auf deinem Handy berechnet und nirgendwohin gesendet. Danach kann eine kurze, freiwillige Umfrage folgen, bei der du jede Frage überspringen kannst."
+      items:
+        - "Wenn du antwortest, werden deine Antworten bei Firebase (Europäische Union) ohne die Gerätekennung gespeichert: die ausgewählten Antworten, der Text aus Freitextfeldern (ein anderer Grund, der Name einer anderen App …), die Art des Rückblicks (erster Rückblick, erneute Einladung, vierteljährlicher Rückblick, Ende einer Testphase oder eines Abos), ob du ein Abo hast, welche Variante des Rückblicks dir gezeigt wurde, die Plattform, die App-Version, die Sprache und das Sendedatum."
+        - "Diese Antworten werden 12 Monate nach dem Senden automatisch gelöscht."
+        - "Mixpanel erfährt unter der Gerätekennung, dass der Rückblick angezeigt wurde, welche Fragen du beantwortet oder übersprungen hast, welche Antworten du ausgewählt hast und wie der Rückblick endete. Den Text aus Freitextfeldern erhält Mixpanel nie."
+        - "Für das Ende des Rückblicks gibt es zwei Varianten (einen Brief vom Team oder ein Dankeschön-Angebot), die zufällig zugeteilt werden. Welche dir gezeigt wurde, wird unter der Gerätekennung bei Mixpanel und RevenueCat gespeichert, um die Wirkung auf die Abos zu messen."
+      note: "Die bei Firebase gespeicherten Antworten enthalten die Gerätekennung nicht. Über das Sendedatum lassen sie sich aber mit den Messdaten von Mixpanel in Verbindung bringen: Sie sind also nicht anonym."
+    reviews:
+      title: "Öffentliche Rezensionen und Rezensionskonto"
+      intro: "Rezensionen sind freiwillig: Veröffentlicht wird nur, was du selbst über „Rezension schreiben“ verfasst und absendest. Das Fazit, das du zu einem beendeten Buch notierst, bleibt privat. Du musst mindestens 16 Jahre alt sein oder die Erlaubnis eines Elternteils haben."
+      items:
+        - "Das wird veröffentlicht und ist für alle sichtbar, die Book Nova nutzen: der Text deiner Rezension, der Spoilerhinweis, das Datum der Veröffentlichung und der letzten Änderung und ein zufällig vergebenes Pseudonym (wie „Eule 4271“). Dein Name, deine Support-Nummer und deine IP-Adresse werden nicht veröffentlicht."
+        - "Das Rezensionskonto: Wenn du zum ersten Mal eine Rezension veröffentlichst oder etwas meldest, entsteht ein Konto ohne Namen, ohne E-Mail-Adresse und ohne Passwort. Es wird von Firebase Authentication (Google) verwaltet. Dieser Dienst verarbeitet in den USA die Kennung des Kontos, den Zeitpunkt der Erstellung und der Anmeldungen und die IP-Adresse bei der Anmeldung."
+        - "Bei jeder Veröffentlichung sendet die App auch deine Support-Nummer: Wir behalten davon nur einen Hashwert, an dem wir dein Konto erkennen, wenn du uns mit dieser Nummer schreibst."
+        - "Die automatische Prüfung: Bei der Veröffentlichung geht der Text jeder Rezension an Google Cloud Natural Language in Europa. Dieser Dienst erkennt beleidigende oder hasserfüllte Äußerungen."
+        - "Daten zu deinem Rezensionskonto auf unseren Servern: dein Pseudonym, die Version der Regeln, die du akzeptiert hast, der Status jeder deiner Rezensionen (mit dem Grund, falls sie abgelehnt, ausgeblendet oder entfernt wurde), gegebenenfalls eine Sperre und die Zahl der Meldungen zu dir und deinen Rezensionen. Diese Daten werden nicht automatisch gelöscht."
+        - "Meldungen: der Grund, die Einzelheiten sowie Name und E-Mail-Adresse, falls die meldende Person sie angibt, dazu das Alter ihres Kontos und ein Hashwert aus dem ersten Teil ihrer IP-Adresse. Eine gemeldete oder ausgeblendete Rezension bleibt mit diesen Meldungen bis zu 12 Monate nach der letzten Aktivität in unserer Moderationsliste."
+        - "Das Verzeichnis der Vorgänge: Zu jeder Veröffentlichung, Änderung, Löschung oder Wiederherstellung speichern wir die IP-Adresse, das verwendete Übertragungsprotokoll (etwa HTTPS), das Datum, die Art des Vorgangs, die Referenznummer der Rezension und die Kennung des Kontos, nicht aber den Text. Dieses Verzeichnis bewahren wir ein Jahr lang auf."
+        - "Zum Schutz vor Missbrauch zählen wir Veröffentlichungen und Meldungen pro Konto und pro Hashwert aus dem ersten Teil der IP-Adresse. Diese Zähler werden nach zwei Tagen gelöscht."
+        - "Auf deinem Handy: dein Fazit zu jedem Buch, die Liste der Personen, die du ausgeblendet hast, die Liste der Spoiler, die du gemeldet hast, und der Stand deiner Rezensionen. Diese Listen werden weder gesendet noch exportiert."
+        - "Mixpanel erhält Messdaten zu Rezensionen (Länge des Textes, Spoilerhinweis, Grund einer Ablehnung oder einer Meldung), nie aber ihren Text."
+      note: "Eine Rezension bleibt online, bis du sie zurückziehst, auch wenn du die App deinstallierst. Unter Einstellungen > Daten & Datenschutz > Meine Rezensionen kannst du deine Rezensionen einzeln zurückziehen oder mit „Alle meine Rezensionen zurückziehen“ alle auf einmal. Du kannst uns auch schreiben. Das Rezensionskonto wird nicht automatisch gelöscht: Schreib uns, wenn wir es löschen sollen."
+      linkText: "Alle Einzelheiten dazu:"
+    sharing:
+      title: "Weitergabe von Daten"
+      intro: "Wir verkaufen deine Daten nicht und handeln nicht mit ihnen. Wir geben sie nur in diesen Fällen weiter:"
+      items:
+        - "Firebase (Google Cloud): Hosting der auf dieser Seite beschriebenen Daten in der Europäischen Union (geteilte Statistiken, öffentliche Rezensionen und Moderation, Buchsuche, Push-Token, verschickte Erinnerungen, Feedback, Vorschläge für Symbole, Antworten auf die Umfrage zum Leserückblick)"
+        - "Firebase Authentication (Google): Rezensionskonto, in den USA verarbeitet"
+        - "Google Cloud Natural Language: automatische Prüfung der Rezensionstexte, in Europa"
+        - "ISBNdb: Abruf öffentlicher Buchdaten bei deinen Suchanfragen"
+        - "RevenueCat: Verwaltung der Premium-Version"
+        - "Mixpanel: Nutzungsdaten unter der Gerätekennung, darunter die Antworten auf die Fragen der Einführung und die ausgewählten Antworten der Umfrage zum Leserückblick, deine Lieblingsgenres, Buchtitel (zum Beispiel eines beendeten oder geteilten Buchs), Namen von Sammlungen und Kategorien und der Inhalt eines Barcodes, der keine ISBN ist. Die Daten gehen an europäische Server von Mixpanel."
+        - "Sentry: Absturzberichte, Leistungsmessungen und technische Angaben zum Gerät, unter seiner Kennung. Die Daten gehen an europäische Server von Sentry."
+        - "TikTok: Daten, mit denen wir messen, welche Werbeanzeige zu einer Installation oder einem Kauf geführt hat, unter der Gerätekennung: Installation, Abschluss der Einführung, ausgewählte Lieblingsgenres, Testphase und Kauf (Betrag und Währung). Auf Android liest das SDK von TikTok auch die Werbe-ID von Google."
+        - "Google Books: Buchsuche"
+        - "Expo: Zustellung der Push-Benachrichtigungen und Updates der App"
+        - "Web3Forms: Nachrichten aus dem Kontaktformular"
+        - "ImgBB: Screenshots zu diesen Nachrichten; die Bilder werden nach 30 Tagen automatisch gelöscht"
+        - "Gesetzliche Pflichten: wenn das Gesetz es verlangt"
+      independent: "Mixpanel, Sentry und TikTok hängen nicht von der Einstellung „Zur Statistik beitragen“ ab: Sie laufen auch dann weiter, wenn du diese Einstellung deaktivierst."
+      outsideEu: "Firebase Authentication verarbeitet das Rezensionskonto in den USA. TikTok, RevenueCat, ISBNdb, Google Books, Expo, Web3Forms und ImgBB können die Daten, die sie erhalten, außerhalb der Europäischen Union verarbeiten."
+    website:
+      title: "Diese Website"
+      items:
+        - "TikTok-Pixel: Jede Seite dieser Website lädt das Werbepixel von TikTok. Es erfasst den Seitenaufruf und die Klicks zum App Store und zu Google Play, damit wir die Wirkung unserer Werbung messen können."
+        - "Cookie: Wenn du über eine TikTok-Anzeige hierherkommst (Link mit „ttclid“), wird dieser Code 30 Tage lang in einem Cookie gespeichert."
+        - "Bootstrap: Einige Layout-Dateien werden von jsDelivr geladen."
+    security:
+      title: "Sicherheit und Speicherung"
+      items:
+        - "SecureStore schützt deine Körpergröße und die Gerätekennung mit der Verschlüsselung von iOS und Android"
+        - "Firebase verschlüsselt die übermittelten Daten bei der Übertragung und bei der Speicherung (Google Cloud)"
+        - "Die Firebase-Daten (Firestore und Serverfunktionen) liegen in der Europäischen Union"
+        - "Deine Bücher, Leihgaben und Einstellungen sind auf deinem Gerät auch offline verfügbar"
+        - "Für Backups bei iCloud oder Google Drive gelten die Systemeinstellungen deines Geräts"
+      warning: "Wichtig: Wenn du die App ohne System-Backup löschst, sind deine Bücher auf diesem Gerät endgültig weg."
+    rights:
+      title: "Deine Rechte"
+      consent: "Ob du Daten teilst, entscheidest du beim Einrichten der App selbst: Nichts ist vorausgewählt. Wenn du das Teilen vor der Version 1.39.0 aktiviert hattest, fragt dich die App noch einmal: Solange du nicht zustimmst, werden deine Lesestatus und Favoriten nicht mitgezählt."
+      intro: "Du kannst jederzeit:"
+      items:
+        - "deine Daten direkt in der App ansehen"
+        - "deine Angaben in der App ändern"
+        - "deine Einwilligung zu Benachrichtigungen in den Einstellungen deines Geräts widerrufen"
+        - "„Zur Statistik beitragen“ deaktivieren (Einstellungen > Daten & Datenschutz): Damit endet das Teilen, und die Lesestatus und Favoriten dieses Geräts werden nicht mehr mitgezählt (falls es gerade offline ist, ab dem nächsten Start)"
+        - "die Statistikdaten löschen lassen, die mit deinem Gerät verknüpft sind: Schreib uns an book-nova@outlook.fr und nenne deine Support-Nummer (Einstellungen > Support)"
+        - "deine öffentlichen Rezensionen zurückziehen, einzeln oder alle auf einmal, unter Einstellungen > Daten & Datenschutz > Meine Rezensionen"
+        - "dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel an deinem Wohnort oder bei der französischen CNIL"
+      note: "Wenn du die App deinstallierst, werden die Daten auf deinem Handy gelöscht, nicht aber das, was schon geteilt wurde. Schalte das Teilen vorher aus."
+    permissions:
+      title: "Berechtigungen"
+      items:
+        - "Kamera: ISBN-Barcodes scannen und Fotos aufnehmen (Cover, Leihgabe, Teilen)"
+        - "Fotos: ein Bild auswählen (Cover, Screenshot zu einer Nachricht)"
+        - "Benachrichtigungen: lokale Erinnerungen anzeigen und Push-Erinnerungen und Ankündigungen empfangen"
+        - "Lokaler Speicher: deine Bücher und Einstellungen speichern"
+        - "Netzwerkzugriff: Bücher suchen und Daten mit den Diensten austauschen, die unter „Weitergabe von Daten“ stehen"
+        - "Werbe-ID (Android): messen, welche TikTok-Anzeige zu einer Installation oder einem Kauf geführt hat"
+      note: "Diese Berechtigungen dienen nie dazu, heimlich Daten zu sammeln."
+    changes:
+      title: "Änderungen dieser Datenschutzerklärung"
+      content: "Wir können diese Datenschutzerklärung jederzeit aktualisieren. Schau am besten ab und zu vorbei."
+    contact:
+      title: "Kontakt"
+      content: "Du hast Fragen zu deinen Daten oder zu dieser Datenschutzerklärung? Schreib uns:"
+      email: "book-nova@outlook.fr"
+    summary:
+      title: "Kurz gefasst"
+      items:
+        - "Deine Daten sind auf deinem Gerät auch offline verfügbar"
+        - "Wenn du „Zur Statistik beitragen“ aktivierst (nichts ist vorausgewählt), werden Daten ohne deinen Namen über Firebase geteilt und in der Europäischen Union gehostet: pro Buch ohne Kennung, pro Gerät unter seiner Kennung"
+        - "Diese Kennung ist zufällig: Die App erzeugt sie auf dem Gerät, und sie dient auch als Support-Nummer"
+        - "Mixpanel, Sentry und TikTok hängen nicht von dieser Einstellung ab und erhalten Daten unter der Gerätekennung"
+        - "Die Buchsuche läuft über unsere Serverfunktionen und ISBNdb, ersatzweise über Google Books"
+        - "RevenueCat verwaltet die Premium-Version, Expo stellt Push-Benachrichtigungen und Updates zu, Web3Forms und ImgBB verarbeiten Kontaktnachrichten und ihre Screenshots"
+        - "TikTok, RevenueCat, ISBNdb, Google Books, Expo, Web3Forms und ImgBB können die Daten, die sie erhalten, außerhalb der Europäischen Union verarbeiten"
+        - "Wenn du „Zur Statistik beitragen“ deaktivierst, endet das Teilen, und die Lesestatus und Favoriten des Geräts werden nicht mehr mitgezählt. Die Statistikdaten, die mit deinem Gerät verknüpft sind, löschen wir auf Anfrage an book-nova@outlook.fr mit deiner Support-Nummer. Du kannst dich auch bei einer Datenschutz-Aufsichtsbehörde beschweren"
+        - "Diese Website lädt das Werbepixel von TikTok"
+        - "Eine Rezension wird nur veröffentlicht, wenn du sie schreibst und absendest: Sie ist öffentlich und erscheint unter einem Pseudonym. Das Konto dazu verwaltet Firebase Authentication in den USA"
+        - "Der Leserückblick wird auf deinem Handy berechnet. Die Antworten auf die freiwillige Umfrage dazu werden bei Firebase ohne Gerätekennung gespeichert und nach 12 Monaten gelöscht; die ausgewählten Antworten erhält auch Mixpanel, dort unter der Gerätekennung"
+    lastUpdated: "Zuletzt aktualisiert: 22.12.2026"
+    backToHome: "Zur Startseite"
+  reviewsPage:
+    title: "So funktionieren die Rezensionen"
+    intro: "Hier erfährst du, wie die öffentlichen Rezensionen in Book Nova funktionieren: woher sie kommen, wie sie geprüft und angezeigt werden, wie lange sie online bleiben und wie du sie melden kannst."
+    origin:
+      title: "Woher die Rezensionen kommen"
+      items:
+        - "Die Rezensionen stammen von Menschen, die Book Nova nutzen, und entstehen über „Rezension schreiben“ auf der Seite eines Buchs unter „Entdecken“. Auf Wunsch fragt dich die App auch nach jedem beendeten Buch, ob du eine Rezension schreiben möchtest (Option unter „Meine Rezensionen“, standardmäßig ausgeschaltet). Das Fazit, das du zu einem beendeten Buch notierst, ist etwas anderes: Es bleibt privat."
+        - "Eine Rezension hat 15 bis 2000 Zeichen, und du gibst an, ob sie Spoiler enthält. Vor deiner ersten Rezension akzeptierst du die Regeln, die weiter unten stehen. Du musst mindestens 16 Jahre alt sein oder die Erlaubnis eines Elternteils haben."
+        - "Jede Person kann pro Buch höchstens eine Rezension veröffentlichen. Rezensionen gehören zum Titel und zum Autor oder zur Autorin eines Buchs: Ausgaben mit demselben Titel haben dieselben Rezensionen, eine Übersetzung mit einem anderen Titel hat ihre eigenen."
+        - "Es kostet nichts, eine Rezension zu schreiben, weder mit der Gratis-Version noch mit Premium."
+      note: "Ob jemand ein Buch gelesen oder gekauft hat, prüfen wir nicht: Rezensieren kannst du auch ein Buch, das in deiner Bibliothek nicht als gelesen markiert ist. Für Rezensionen gibt es weder Geld noch Belohnungen, und wir schreiben keine im Namen anderer."
+    display:
+      title: "Was angezeigt wird"
+      items:
+        - "Auf der Seite eines Buchs unter „Entdecken“, im Bereich „Community-Rezensionen“: der Text, das Datum der Veröffentlichung, der Hinweis „bearbeitet“, wenn sich der Text geändert hat, und das Pseudonym. Zu einer Rezension gehören keine Sterne: Die Bewertung auf der Seite des Buchs ist ein Durchschnitt, den wir weiter unten erklären."
+        - "Das Pseudonym wird zufällig vergeben, zum Beispiel „Eule 4271“. Es bleibt für alle deine Rezensionen gleich, solange du dein Konto behältst: Nach einer Neuinstallation oder mit „Mit neuem Konto beginnen“ bekommst du ein neues. Es enthält weder deinen Namen noch deine Support-Nummer."
+        - "Reihenfolge: auf der Seite des Buchs zuerst deine Rezension, dann die neuesten; unter „Alle … Rezensionen ansehen“ alle, auch deine, von neu nach alt. „Spoiler ausblenden“ entfernt Rezensionen mit Spoilern aus dieser Liste."
+        - "Eine Rezension mit Spoilerhinweis bleibt online, egal, ob du den Hinweis selbst gesetzt hast oder jemand den Spoiler gemeldet hat. Ihr Text erscheint aber erst, wenn man auf „Trotzdem anzeigen“ tippt."
+        - "Wer eine Rezension geschrieben hat, kann über Book Nova nicht kontaktiert werden."
+    control:
+      title: "Die Prüfung vor der Veröffentlichung"
+      intro: "Jede Rezension wird bei der Veröffentlichung automatisch geprüft, ohne dass vorher ein Mensch sie liest. Sie wird abgelehnt, wenn sie:"
+      items:
+        - "weniger als 15 oder mehr als 2000 Zeichen hat;"
+        - "einen Link, eine E-Mail-Adresse, einen @Namen, eine Telefonnummer, eine Support-Nummer oder mindestens 9 Ziffern hintereinander enthält, auch eine ISBN;"
+        - "ein unsichtbares Zeichen enthält, das die Textrichtung umkehrt;"
+        - "beleidigende oder hasserfüllte Äußerungen enthält, die ein automatischer Filter erkennt (Google Cloud Natural Language, in Europa);"
+        - "zu einem Buch gehört, zu dem keine Rezensionen möglich sind."
+      note: "Du erfährst immer, wenn deine Rezension abgelehnt wird: Die App nennt dir den Grund, und dein Text wird nie verändert. Der Filter unterscheidet nicht, ob eine Beleidigung einer Figur oder einem Menschen gilt: Beides wird abgelehnt. Zum Schutz vor Missbrauch kannst du pro Tag höchstens 20 Rezensionen veröffentlichen oder ändern, und ein gesperrtes Konto kann nichts mehr veröffentlichen."
+    delays:
+      title: "Veröffentlichung und Aufbewahrung"
+      items:
+        - "Veröffentlichung: sobald die Rezension die automatische Prüfung besteht. Ohne Netz wird sie gesendet, sobald du wieder online bist. Ist die Prüfung gerade nicht verfügbar, versucht es die App später noch einmal."
+        - "Aufbewahrung: Eine veröffentlichte Rezension bleibt ohne zeitliche Grenze online, bis du sie zurückziehst. Auch wenn du die App deinstallierst, wird sie nicht gelöscht."
+        - "Eine gemeldete, ausgeblendete oder von der Moderation entfernte Rezension bleibt bis zu 12 Monate nach der letzten Aktivität in unserer Moderationsliste, damit ein Widerspruch möglich ist."
+        - "Zu jeder Veröffentlichung, Änderung und Löschung bewahren wir einen Eintrag ein Jahr lang auf (IP-Adresse, Datum, Art des Vorgangs, Kennung des Kontos, ohne den Text)."
+    edit:
+      title: "Rezension bearbeiten oder zurückziehen"
+      items:
+        - "Bearbeiten: über „✓ Rezensiert“ auf der Seite des Buchs, im Menü „…“ deiner Rezension („Bearbeiten“, „Als Spoiler markieren“) oder unter „Meine Rezensionen“. Die neue Fassung ersetzt die alte, sobald sie automatisch geprüft wurde."
+        - "Eine von der Moderation ausgeblendete Rezension bleibt auch nach einer Änderung ausgeblendet: Wir prüfen sie dann noch einmal."
+        - "Zurückziehen: mit „Zurückziehen“ im Menü „…“ deiner Rezension oder unter Einstellungen > Daten & Datenschutz > Meine Rezensionen. Dort kannst du mit „Alle meine Rezensionen zurückziehen“ auch alle auf einmal zurückziehen."
+        - "Dein Fazit ist davon nie betroffen: Es bleibt privat auf deinem Handy."
+        - "Nach einer Neuinstallation oder auf einem neuen Handy kann die App deine alten Rezensionen vielleicht nicht mehr zurückziehen, und deine Support-Nummer kann sich geändert haben: Schreib uns dein Pseudonym und die Bücher, um die es geht, dann ziehen wir die Rezensionen zurück."
+    reports:
+      title: "Eine Rezension oder eine Person melden"
+      intro: "Im Menü „…“ einer Rezension kannst du die Rezension melden, die Person melden, die sie geschrieben hat, oder diese Person nur für dich ausblenden. Unter Meine Rezensionen > Ausgeblendete Personen machst du das mit „Wieder anzeigen“ rückgängig."
+      items:
+        - "Gründe: Spoiler, Hass oder Belästigung, Beleidigung oder anstößiger Inhalt, persönliche Informationen, Spam oder Werbung, gefälschte Rezension, anderer rechtswidriger Inhalt, Sonstiges."
+        - "Du kannst Einzelheiten angeben (bei „Anderer rechtswidriger Inhalt“ sind sie Pflicht) und freiwillig auch deinen Namen und deine E-Mail-Adresse. Mit einem Häkchen bestätigst du, dass du in gutem Glauben meldest. Wenn du eine Adresse angibst, teilen wir dir unsere Entscheidung mit."
+        - "Jede Meldung prüft ein Mensch aus unserem Team innerhalb von 24 Stunden."
+        - "Bis dahin wird die Rezension bei manchen Meldungen vorläufig ausgeblendet: Wird ein Spoiler gemeldet, ist nur der Text verborgen; werden persönliche Informationen gemeldet, ist die Rezension für alle ausgeblendet; bei anderem Missbrauch geschieht das erst nach Meldungen von zwei verschiedenen Personen. Dafür zählen nur Konten, die seit mehr als 24 Stunden bestehen. Entfernt wird eine Rezension erst nach unserer Prüfung."
+        - "Wenn du eine Person meldest, wird nichts ausgeblendet: Die Meldung geht an uns."
+    decisions:
+      title: "Entscheidungen und Widerspruch"
+      items:
+        - "Nach der Prüfung zeigen wir die Rezension wieder an, entfernen sie oder sperren die Person, die sie geschrieben hat, für eine bestimmte Zeit. Eine wiederhergestellte Rezension kann nicht noch einmal automatisch ausgeblendet werden."
+        - "Wird deine Rezension abgelehnt, ausgeblendet oder entfernt, siehst du in der App den Grund und ob die Entscheidung automatisch und vorläufig ist."
+        - "Du kannst widersprechen: mit dem Button „Widersprechen“, der eine E-Mail vorbereitet, oder indem du uns die Referenznummer der Rezension schreibst."
+        - "Wer eine Rezension geschrieben oder gemeldet hat, kann außerdem vor Gericht gehen."
+    rules:
+      title: "Die Regeln"
+      items:
+        - "Keine Beleidigungen und nichts Hasserfülltes, egal gegen wen, auch nicht gegen Figuren."
+        - "Keine persönlichen Informationen, weder deine noch die von anderen: keine Namen von Privatpersonen, keine Kontaktdaten, keine Links."
+        - "Warne andere, wenn deine Rezension die Handlung verrät."
+      note: "Diese Regeln akzeptierst du vor deiner ersten Rezension. Außerdem gelten die Nutzungsbedingungen von Book Nova."
+    ratings:
+      title: "Die Bewertungen der Bücher"
+      content: "Der Durchschnitt und die Verteilung der Sterne auf der Seite eines Buchs stammen von Menschen, die das Buch beendet und „Zur Statistik beitragen“ aktiviert haben. Pro Buch wird jedes Gerät nur einmal gezählt, und dein Name wird nicht übermittelt. Dein Handy sendet deine Bewertungen höchstens einmal pro Woche, und nur über WLAN: Es kann also ein paar Tage dauern, bis eine Bewertung zählt. Auch diese Bewertungen werden nicht überprüft."
+    contact:
+      title: "Rechtswidrige Inhalte, Notfälle und Kontakt"
+      items:
+        - "Wenn du einen rechtswidrigen Inhalt melden oder einer Entscheidung widersprechen möchtest, schreib uns an book-nova@outlook.fr. Diese Adresse gilt auch für Behörden."
+        - "Ist das Leben oder die Sicherheit einer Person in Gefahr, wähle den Notruf 112."
+        - "Rechtswidrige Inhalte kannst du auch bei der Polizei anzeigen: in Deutschland zum Beispiel über die Onlinewache deines Bundeslands, in Frankreich über Pharos (internet-signalement.gouv.fr)."
+        - "Wir antworten auf Französisch, Englisch und Spanisch."
+    links:
+      title: "Mehr dazu"
+    lastUpdated: "Zuletzt aktualisiert: 22.12.2026"
+    backToHome: "Zur Startseite"
+  termsPage:
+    title: "Nutzungsbedingungen"
+    sections:
+      acceptance:
+        title: "1. Annahme der Bedingungen"
+        body: "Wenn du die App Book Nova (im Folgenden „die App“) herunterlädst, installierst oder nutzt, erklärst du dich mit diesen Nutzungsbedingungen einverstanden. Bist du nicht einverstanden, nutze die App bitte nicht. Die Bedingungen gelten für alle, mit der Gratis-Version genauso wie mit Premium."
+      service:
+        title: "2. Beschreibung der App"
+        body: "Book Nova ist eine App für deine persönliche Bibliothek. Damit kannst du:"
+        items:
+          - "deine Bücher verwalten und deinen Lesefortschritt festhalten"
+          - "die Höhe deines Bücherstapels mit deiner Körpergröße vergleichen"
+          - "ISBN-Barcodes scannen, um die Angaben zu einem Buch automatisch abzurufen"
+          - "den Überblick über verliehene und geliehene Bücher behalten"
+          - "eigene Sammlungen anlegen, Lesenotizen schreiben und zu beendeten Büchern ein Fazit festhalten"
+          - "Medaillen freischalten und Lese-Challenges annehmen"
+          - "persönliche Statistiken ansehen und regelmäßig aktualisierte Empfehlungen bekommen"
+        note: "Das meiste funktioniert in der App auch offline. Wenn du „Zur Statistik beitragen“ aktiviert hast, teilt sie einige Daten ohne deinen Namen über Firebase (Google Cloud), unter anderem für diese Empfehlungen. Einzelheiten stehen in der Datenschutzerklärung."
+      usage:
+        title: "3. Nutzung der App"
+        allowed:
+          title: "3.1 Erlaubte Nutzung"
+          body: "Du verpflichtest dich, Book Nova nur für private und legale Zwecke zu nutzen, zum Beispiel, um:"
+          items:
+            - "deine persönliche Bibliothek zu verwalten"
+            - "festzuhalten, was du liest und wie weit du bist"
+            - "den Überblick über Bücher zu behalten, die du anderen leihst"
+            - "deine Statistiken anzusehen und Medaillen freizuschalten"
+        prohibited:
+          title: "3.2 Verbotene Nutzung"
+          body: "Das ist streng verboten:"
+          items:
+            - "Rechte am geistigen Eigentum verletzen (Piraterie, illegales Teilen geschützter Inhalte)"
+            - "massenhaft automatisierte Anfragen an die ISBNdb-API senden (Scraping, Missbrauch der API)"
+            - "die App verändern, dekompilieren, disassemblieren oder davon abgeleitete Werke erstellen"
+            - "die Grenzen der Gratis-Version umgehen (4 neue Bücher pro Tag)"
+            - "Premium-Funktionen mit Tools anderer Anbieter freischalten"
+            - "die App oder die ISBNdb-API beschädigen, lahmlegen oder überlasten"
+      userData:
+        title: "4. Deine Daten und Inhalte"
+        ownership:
+          title: "4.1 Deine Daten gehören dir"
+          body: "Alle Rechte an dem, was du in der App eingibst, bleiben bei dir, zum Beispiel:"
+          items:
+            - "Deine Angaben zu Büchern und deine persönlichen Notizen"
+            - "Angaben zu verliehenen und geliehenen Büchern"
+            - "Lesefortschritt und persönliche Statistiken"
+            - "Avatar und persönliche Einstellungen"
+          note: "Deine Daten sind auf deinem Gerät verfügbar. Was mit wem geteilt wird, steht in der Datenschutzerklärung."
+        responsibility:
+          title: "4.2 Verantwortung für Inhalte"
+          body: "Du bist selbst dafür verantwortlich, dass deine Angaben in der App richtig und rechtmäßig sind. Für Eingabefehler und für Streit um verliehene Bücher sind wir nicht verantwortlich."
+        backup:
+          title: "4.3 Backup deiner Daten"
+          body: "Die App speichert deine Daten lokal. Wir empfehlen dir, zusätzlich eigene Backups in iCloud oder Google Drive zu speichern. Wenn du die App deinstallierst, werden die Daten auf deinem Handy gelöscht, nicht aber das, was schon geteilt wurde: Deaktiviere vorher „Zur Statistik beitragen“ und nenne uns dann per E-Mail deine Support-Nummer, damit wir die Statistikdaten löschen, die mit deinem Gerät verknüpft sind."
+        reviews:
+          title: "4.4 Öffentliche Rezensionen"
+          body: "Du kannst zu einem Buch eine öffentliche Rezension schreiben. Dafür musst du die Regeln für Rezensionen akzeptieren. Außerdem musst du mindestens 16 Jahre alt sein oder die Erlaubnis eines Elternteils haben."
+          items:
+            - "Lizenz: Deine Rezensionen gehören dir. Wenn du eine Rezension veröffentlichst, erlaubst du Book Nova, sie in der App anzuzeigen, kostenlos und nicht exklusiv, solange sie online ist. Für jede andere Verwendung, zum Beispiel außerhalb der App, brauchen wir deine Zustimmung."
+            - "Regeln: keine Beleidigungen und nichts Hasserfülltes, egal gegen wen, auch nicht gegen Figuren; keine persönlichen Informationen, weder deine noch die von anderen; andere warnen, wenn die Rezension die Handlung verrät. Verboten sind auch gefälschte Rezensionen, Werbung und alle rechtswidrigen Inhalte."
+            - "Null Toleranz: Wir dulden weder anstößige Inhalte noch missbräuchliches Verhalten."
+            - "Moderation: Ein automatischer Filter prüft jede Rezension vor der Veröffentlichung, und andere können eine Rezension oder die Person melden, die sie geschrieben hat. Wir können Rezensionen, die gegen diese Regeln verstoßen, ausblenden oder entfernen und ein Konto vorübergehend für neue Veröffentlichungen sperren."
+            - "Verantwortung: Für den Inhalt deiner Rezensionen bist du verantwortlich."
+            - "Zurückziehen: Du kannst deine Rezensionen jederzeit zurückziehen. Wenn du die App deinstallierst, werden sie nicht gelöscht."
+          note: "Wie Prüfung, Meldungen, Fristen und Widerspruch genau funktionieren, steht auf der Seite „So funktionieren die Rezensionen“."
+      isbndb:
+        title: "5. ISBNdb-API und Buchdaten"
+        thirdParty:
+          title: "5.1 Externer Dienst"
+          body: "Book Nova nutzt die ISBNdb-API, um öffentliche Buchdaten abzurufen. Wir sind nicht verantwortlich für:"
+          items:
+            - "die Verfügbarkeit oder Ausfälle der ISBNdb-API"
+            - "die Richtigkeit der Daten, die ISBNdb liefert"
+        limits:
+          title: "5.2 Grenzen der Gratis-Version"
+          body: "Mit der Gratis-Version kannst du bis zu 4 Bücher pro Tag hinzufügen, insgesamt 4 eigene Sammlungen anlegen, insgesamt 3 Lesenotizen schreiben und bis zu 3 verliehene oder geliehene Bücher gleichzeitig verwalten. Die Gesamtzahl deiner Bücher und das Fazit zu beendeten Büchern sind nicht begrenzt. Für Premium gelten diese Grenzen nicht."
+      accounts:
+        title: "6. Konten und Anmeldung"
+        noAccount:
+          title: "6.1 Kein Konto nötig"
+          body: "Für die App musst du kein Konto anlegen. Sie verwendet eine zufällige Kennung, die sie auf dem Gerät erzeugt und die auch als Support-Nummer dient. Wenn du eine Rezension veröffentlichst oder meldest, entsteht ein Rezensionskonto ohne Namen, ohne E-Mail-Adresse und ohne Passwort. Es wird von Firebase Authentication verwaltet."
+        uuid:
+          title: "6.2 Gerätekennung (UUID)"
+          body: "Diese zufällige Kennung (UUID) wird auf deinem Gerät erzeugt und dient unter anderem dazu:"
+          items:
+            - "deinen Premium-Status über RevenueCat zu verwalten"
+            - "geteilte Statistiken deinem Gerät zuzuordnen, wenn du „Zur Statistik beitragen“ aktiviert hast"
+            - "Push-Benachrichtigungen zu senden, die Nutzung zu messen (Mixpanel), Absturzberichte zu empfangen (Sentry) und Installationen den Werbeanzeigen zuzuordnen (TikTok), egal, ob du diese Einstellung aktiviert hast oder nicht"
+          note: "Diese Kennung enthält weder deinen Namen noch deine E-Mail-Adresse. Mit ihr kannst du auch die Statistikdaten löschen lassen, die mit deinem Gerät verknüpft sind."
+      premium:
+        title: "7. Premium-Abo und In-App-Käufe"
+        features:
+          title: "7.1 Premium-Funktionen"
+          body: "Das bekommst du mit Premium:"
+          items:
+            - "Angaben zu Büchern automatisch über ISBNdb, ohne Limit"
+            - "Bücher hinzufügen, ohne Tageslimit"
+            - "Unbegrenzt viele eigene Sammlungen"
+            - "Unbegrenzt viele Lesenotizen"
+            - "Statistiken pro Monat und pro Jahr"
+            - "Detaillierte Statistiken"
+            - "Exklusive Challenges und Medaillen"
+            - "Mehr Empfehlungen auf der Seite „Entdecken“ (150 pro Genre)"
+        trial:
+          title: "7.2 Gratis-Testphase"
+          body: "Die Gratis-Testphase von 7 Tagen gibt es nur einmal pro Apple- oder Google-Konto. Wenn du sie genutzt hast, lässt sie sich nicht noch einmal aktivieren."
+        processing:
+          title: "7.3 Abwicklung der Käufe"
+          body: "In-App-Käufe werden abgewickelt über:"
+          items:
+            - "Apple App Store (iOS)"
+            - "Google Play Store (Android)"
+          note: "Für diese Käufe gelten die Geschäftsbedingungen der jeweiligen Plattform. RevenueCat verwaltet dein Abo in der App."
+        refunds:
+          title: "7.4 Erstattungen"
+          body: "Erstattungen beantragst du direkt bei Apple oder Google. Book Nova kann sie nicht selbst vornehmen."
+        cancellation:
+          title: "7.5 Kündigung des Abos"
+          body: "Du kannst dein Abo jederzeit in deinen Einstellungen bei Apple oder Google kündigen. Die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam."
+      notifications:
+        title: "8. Benachrichtigungen"
+        body: "Die App kann dir lokale Benachrichtigungen und über den Dienst Expo auch Push-Benachrichtigungen senden, um:"
+        items:
+          - "dich an verliehene und geliehene Bücher zu erinnern"
+          - "dich zum Lesen zu ermuntern (monatliche Erinnerung)"
+          - "dir vor dem Ende der Gratis-Testphase Bescheid zu geben"
+          - "dir Erinnerungen und Ankündigungen zu schicken (Push-Benachrichtigungen)"
+        note: "Du kannst sie in den Einstellungen deines Geräts ausschalten."
+      intellectualProperty:
+        title: "9. Geistiges Eigentum"
+        rights:
+          title: "9.1 Rechte an der App"
+          body: "Die App, ihr Code, ihr Design, ihre Grafiken und ihre Inhalte gehören ausschließlich Book Nova und sind durch die Gesetze zum geistigen Eigentum geschützt."
+        license:
+          title: "9.2 Nutzungslizenz"
+          body: "Wir geben dir eine nicht exklusive, nicht übertragbare und widerrufliche Lizenz, die App für private Zwecke zu nutzen. Diese Lizenz erlaubt dir nicht:"
+          items:
+            - "die App zu kopieren, zu verändern oder zu verbreiten"
+            - "die App ohne unsere Zustimmung kommerziell zu nutzen"
+            - "Teile der App (Code, Design, Medaillen) zu entnehmen oder weiterzuverwenden"
+        metadata:
+          title: "9.3 Buchdaten"
+          body: "Die Buchdaten stammen aus öffentlichen Datenbanken wie ISBNdb. Die Rechte daran bleiben bei ihren Inhabern (Verlage, Autor:innen)."
+      liability:
+        title: "10. Haftungsbeschränkung"
+        asIs:
+          title: "10.1 Bereitstellung „wie besehen“"
+          body: "Wir stellen die App „wie besehen“ bereit, ohne ausdrückliche oder stillschweigende Garantie. Wir garantieren nicht, dass:"
+          items:
+            - "die App frei von Fehlern oder Bugs ist"
+            - "der Dienst jederzeit verfügbar ist"
+            - "die Daten von ISBNdb richtig oder aktuell sind"
+        limit:
+          title: "10.2 Haftungsbeschränkung"
+          body: "Soweit das Gesetz es erlaubt, haftet Book Nova nicht für:"
+          items:
+            - "Datenverlust durch Löschen der App oder einen Defekt des Geräts"
+            - "Streit zwischen Nutzer:innen über verliehene Bücher"
+            - "ungenaue Buchdaten von ISBNdb"
+            - "Ausfälle oder Störungen der ISBNdb-API"
+            - "indirekte Schäden, Folgeschäden und Strafschadensersatz"
+      modifications:
+        title: "11. Änderungen der App und der Bedingungen"
+        app:
+          title: "11.1 Updates der App"
+          body: "Wir behalten uns vor:"
+          items:
+            - "Funktionen zu ändern, zu verbessern oder zu entfernen"
+            - "die Grenzen der Gratis-Version mit einer Frist von 30 Tagen anzupassen"
+        terms:
+          title: "11.2 Änderungen der Bedingungen"
+          body: "Wir können diese Bedingungen jederzeit ändern. Änderungen gelten, sobald sie in der App oder auf unserer Website veröffentlicht sind."
+          note: "Wenn du die App nach einer Änderung weiter nutzt, stimmst du den neuen Bedingungen zu."
+      termination:
+        title: "12. Beendigung"
+        user:
+          title: "12.1 Beendigung durch dich"
+          body: "Du kannst jederzeit aufhören, die App zu nutzen, indem du sie löschst. Wenn du ein Premium-Abo hast, kündige es bei Apple oder Google, damit es sich nicht verlängert."
+      contact:
+        title: "13. Kontakt"
+        body: "Du hast Fragen zu diesen Nutzungsbedingungen? Schreib uns an:"
+        email: "book-nova@outlook.fr"
+      jurisdiction:
+        title: "14. Anwendbares Recht und Gerichtsstand"
+        body: "Für diese Nutzungsbedingungen gilt französisches Recht. Zwingende Verbraucherschutzvorschriften des Landes, in dem du lebst, bleiben davon unberührt. Für Streitigkeiten sind die französischen Gerichte zuständig, soweit das Gesetz dir keinen anderen Gerichtsstand gibt."
+      generalProvisions:
+        title: "15. Allgemeine Bestimmungen"
+        body: "Sollte eine Bestimmung dieser Bedingungen unwirksam oder nicht anwendbar sein, bleiben die übrigen Bestimmungen voll in Kraft."
+    summary:
+      title: "Kurz gefasst"
+      items:
+        - "Nur für private und legale Nutzung"
+        - "Deine Daten sind auf deinem Gerät verfügbar; wenn du „Zur Statistik beitragen“ aktivierst, werden einige ohne deinen Namen über Firebase geteilt"
+        - "Gratis-Version: 4 neue Bücher pro Tag, insgesamt unbegrenzt viele"
+        - "Premium-Version: unbegrenzt viele neue Bücher pro Tag"
+        - "Käufe über Apple oder Google, Erstattungen ebenfalls dort"
+        - "Die App wird „wie besehen“ bereitgestellt, unsere Haftung ist beschränkt"
+        - "Kein Konto nötig; eine zufällige Gerätekennung wird für Premium, geteilte Statistiken, Benachrichtigungen, die Messung der Nutzung und die Zuordnung von Installationen zu Werbeanzeigen verwendet"
+        - "Öffentliche Rezensionen: nur, wenn du selbst eine schreibst und absendest; es gelten die Regeln für Rezensionen, und du kannst deine Rezensionen jederzeit zurückziehen"
+    lastUpdated: "Zuletzt aktualisiert: 22.12.2026"
+    backToHome: "Zur Startseite"
+  supportPage:
+    title: "Können wir dir helfen?"
+    subtitle: "Wir haben diese App für Menschen wie uns gemacht: Leseratten, keine Technikprofis. Wenn etwas nicht so klappt, wie es soll, sind wir für dich da."
+    contact:
+      title: "Kontakt"
+      emailLabel: "Per E-Mail"
+      inAppLabel: "In der App"
+      inAppPath: "Einstellungen → Support"
+      responseTitle: "Antwortzeit"
+      responseText: "1 bis 2 Werktage*. Kein Chatbot, keine automatischen Antworten – nur wir."
+      responseNote: "*Achte darauf, dass dein Postfach nicht voll ist, sonst kommt unsere Antwort nicht bei dir an."
+      deviceTitle: "Gut zu wissen"
+      deviceText: "Schreib uns, welches Handy du hast (Marke und Modell). Dann finden wir den Fehler schneller."
+      joke: "(Und wenn es mal länger dauert, sind wir wahrscheinlich in ein gutes Buch vertieft. Du kennst das.)"
+    faq:
+      title: "Häufige Fragen"
+      q1: "Funktioniert die App ohne Internet?"
+      a1: "Ja! Deine Bücher sind auf deinem Handy gespeichert. Du kannst sie auch ohne Internet ansehen und neue hinzufügen."
+      q2: "Sind meine Daten sicher?"
+      a2: "Deine Bücher sind auf deinem Handy gespeichert. Was du freiwillig teilst, wird verschlüsselt über Firebase übertragen. Wir verkaufen deine Daten nicht. Mehr dazu steht in der Datenschutzerklärung."
+      q3: "Wie kündige ich mein Premium-Abo?"
+      a3: "In den Einstellungen deines App Stores (iOS) oder in der Google Play App (Android). Wir machen es nicht absichtlich kompliziert – so funktionieren In-App-Abos nun mal."
+      q4: "Ich habe eine Idee für die App!"
+      a4: "Immer her damit! Schreib uns eine E-Mail – die besten Funktionen von Book Nova sind aus Vorschlägen wie deinem entstanden."
+      q5: "Ich habe einen Bug gefunden."
+      a5: "Danke, dass du ihn meldest! Beschreib uns, was passiert ist (und auf welchem Handy), dann kümmern wir uns schnell darum."
+      seeDetailedFaq: "Zu allen Fragen und Antworten"
+    finalWord:
+      title: "Zum Schluss"
+      p1: "Es macht uns Freude, diese App zu entwickeln. Aber noch mehr freut uns, dass sie Menschen hilft, mehr zu lesen, Bücher zu entdecken und ihre Fortschritte zu feiern."
+      p2: "Wenn du 30 Sekunden Zeit hast, bewerte uns im App Store oder bei Google Play. Damit hilfst du uns sehr, die App bekannter zu machen – und jede Rückmeldung wärmt uns das Herz."
+      thanks: "Danke, dass du dabei bist 📚"
+      team: "– Ana + Florent = das Team von Book Nova"
+    backToHome: "← Zur Startseite"
+  aboutPage:
+    title: "Ein Paar, eine Leidenschaft, eine App"
+    subtitle: "Die Geschichte hinter Book Nova"
+    story:
+      title: "Die Geschichte"
+      p1: "Book Nova entstand aus einem ganz einfachen Gespräch zwischen zwei Verliebten, die beide für ihr Leben gern lesen."
+      p2: "Wir suchten eine App für unsere Bücher. Was es gab, war entweder zu kompliziert (wir wollen keine Excel-Tabelle), zu sehr soziales Netzwerk (wir wollen keine Likes und Follower), zu sehr auf die Stoppuhr fixiert oder voller Werbung."
+      p3: "Wir wollten einfach etwas Schlichtes, das Freude macht. Einen Ort, an dem wir sehen, was wir gelesen haben und was wir gerade lesen, und dazu das kleine bisschen Stolz, wenn die eigene Bibliothek wächst."
+      idea: "„Und was, wenn wir unsere Bücher in Zentimetern messen? So lange lesen, bis der Stapel so groß ist wie wir?“"
+      p4: "Eigentlich eine alberne Idee. Aber je länger wir darüber nachdachten, desto mehr motivierte sie uns. Es war ein richtig gutes Gefühl, uns einen Bücherstapel vorzustellen, der bis zu unseren Augen wächst und dann über unsere Köpfe hinaus."
+      p5: "Also haben wir die App gebaut. Nicht mit einem Team von 50 Leuten. Nur wir zwei, abends und am Wochenende, monatelang."
+    whyHeight:
+      title: "Warum „so groß wie du“?"
+      p1: "Weil Lesen einschüchtern kann."
+      thought1: "„Ich habe keine Zeit.“"
+      thought2: "„Ich weiß nicht, was ich lesen soll.“"
+      thought3: "„Ich lese zu langsam.“"
+      p2: "Wir kennen diese Gedanken – wir hatten sie auch."
+      p3: "Die eigene Größe ist ein greifbares, persönliches Ziel. Nicht 52 Bücher im Jahr wie bei den Challenges im Internet. Kein Vergleich mit anderen."
+      highlight: "Deine Größe, deine Challenge."
+      p4: "Ob du 1,55 m oder 1,95 m groß bist: Es ist dein Ziel. Und mal ehrlich, es macht einfach Spaß, sagen zu können: „Ich habe dieses Jahr 63 cm gelesen.“"
+    beliefs:
+      title: "Woran wir glauben"
+      b1_title: "Lesen heißt reisen."
+      b1_desc: "Jedes Buch ist eine Tür in eine andere Welt. Deshalb erzählen unsere Medaillen eine Odyssee durchs All – von der Erde bis an die Grenzen des Universums."
+      b2_title: "Lesen ist für alle da."
+      b2_desc: "Ein Buch im Jahr oder hundert, ganz egal. Wenn du gern liest, ist diese App für dich."
+      b3_title: "Einfachheit ist kostbar."
+      b3_desc: "Wir bauen keine Funktionen ein, nur um mehr davon zu haben. Jeder Button und jede Ansicht hat einen Grund."
+      b4_title: "Lesen ohne Druck."
+      b4_desc: "Kein schlechtes Gewissen. Dein SuB wächst? Kein Problem. Du liest langsam? Wunderbar. Book Nova schickt dir weder stressige Benachrichtigungen noch E-Mails mit erhobenem Zeigefinger."
+    team:
+      title: "Das Team"
+      p1: "Wir sind ein Paar. Kein Start-up. Keine Firma, die ihre Investoren zufriedenstellen muss."
+      p2: "Wir hatten beide gerade unseren Job verloren. Statt uns unterkriegen zu lassen, haben wir uns in ein gemeinsames Projekt gestürzt: die Lese-App zu bauen, die wir selbst gern gehabt hätten."
+      p3: "Einfach zwei Verliebte, die gern lesen und aus einer schwierigen Zeit ein Abenteuer gemacht haben."
+      fact1: "E-Mails beantworten wir selbst."
+      fact2: "Wir lesen jeden Vorschlag."
+      fact3: "Und wenn du einen Bug meldest, beheben wir ihn auch selbst (oft noch am selben Abend)."
+      conclusion: "Das ist vielleicht nicht viel. Aber es kommt von Herzen."
+    thanks:
+      title: "Danke"
+      p1: "An alle, die Book Nova nutzen, uns schreiben, ihre Medaillen in den sozialen Netzwerken teilen und Verbesserungen vorschlagen: danke."
+      p2: "Ihr seid Teil dieses Abenteuers."
+      p3: "Mit jedem Buch, das ihr hinzufügt, und jeder Medaille, die ihr freischaltet, gehen wir ein Stück des Weges gemeinsam."
+      signature: "Viel Spaß beim Lesen 📚"
+      team: "– Ana + Florent = das Team von Book Nova"
+    backToHome: "← Zur Startseite"
+  medalEgg:
+    title: "35 Medaillen gesammelt!"
+    text: "Und wie hoch ist dein Stapel? Lass erst einen Chihuahua hinter dir, dann einen Flamingo und schließlich … eine Giraffe!"
+    cta: "App herunterladen"
+  banner:
+    message: "Seit dem 18. Februar gab es ein Problem mit der Buchsuche. Im Play Store und im App Store steht ein Update bereit, das es behebt – denk daran, die App zu aktualisieren! Danke für deine Geduld."
+    dismiss: "Schließen"
+  scrollTop:
+    label: "Nach oben"

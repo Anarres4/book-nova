@@ -968,6 +968,15 @@ body.home-page .hero-image {
     color: #ffffff;
 }
 
+/* « Nutzungsbedingungen » et « Datenschutzerklärung » sont des mots d'un seul tenant : à la taille
+   des autres langues, ils sortent de la carte sur un téléphone. */
+@media (max-width: 480px) {
+    html:lang(de) .privacy-title {
+        font-size: 6.4vw;
+        overflow-wrap: anywhere;
+    }
+}
+
 .privacy-brand {
     font-weight: 700;
     color: rgba(165, 226, 255, 0.92);

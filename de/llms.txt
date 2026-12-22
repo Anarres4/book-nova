@@ -1,0 +1,53 @@
+# Book Nova
+
+> Mobile App für deine persönliche Bibliothek, für iOS und Android.
+> Miss, was du liest, indem du deine Bücher stapelst: Lass erst einen Chihuahua hinter dir, dann einen Flamingo und schließlich deine eigene Größe.
+
+## Sprachversionen
+
+- Deutsch (diese Seite): https://book-nova.com/de/llms.txt
+- Français: https://book-nova.com/llms.txt
+- English: https://book-nova.com/en/llms.txt
+- Español: https://book-nova.com/es/llms.txt
+
+## Über Book Nova
+
+Book Nova ist eine Lese-App von Ana und Florent, die beide leidenschaftlich gern lesen und in Paris (Frankreich) leben. Mit der App scannst, ordnest und verfolgst du deine Büchersammlung. Das Besondere: Jedes beendete Buch kommt auf einen virtuellen Stapel, dessen Höhe mit lustigen Größen verglichen wird (Tiere, Gegenstände, deine eigene Größe).
+
+## Wichtigste Funktionen
+
+- Bibliothek verwalten (ISBN-Scan, Bücher von Hand hinzufügen)
+- Medaillen und Fortschritt (über 100 Medaillen)
+- Lesefortschritt mit detaillierten Statistiken
+- Eigene Sammlungen und Lesenotizen (Fazit zu beendeten Büchern ohne Limit)
+- Verliehene und geliehene Bücher im Blick behalten
+- Neue Bücher entdecken
+- Daten exportieren und importieren
+- Verfügbar auf Deutsch, Englisch, Französisch und Spanisch
+
+## Preise
+
+- Gratis-Version: 4 neue Bücher pro Tag, insgesamt unbegrenzt viele Bücher, 4 Sammlungen, 3 Lesenotizen, 3 verliehene oder geliehene Bücher gleichzeitig (Fazit ohne Limit)
+- Premium-Version: ohne Limit (auch bei Sammlungen und Lesenotizen)
+
+## Bewertungen in den Stores
+
+- App Store: 4,8/5 (285 Bewertungen)
+- Google Play: 4,8/5 (603 Bewertungen)
+
+## Wichtigste Seiten
+
+- Startseite: https://book-nova.com/de/
+- Über uns: https://book-nova.com/de/about/
+- Support: https://book-nova.com/de/support/
+- Datenschutzerklärung: https://book-nova.com/de/privacy/
+- Nutzungsbedingungen: https://book-nova.com/de/terms/
+
+## Download
+
+- App Store: https://apps.apple.com/de/app/book-nova/id6752571289
+- Google Play: https://play.google.com/store/apps/details?id=com.quantumash.bigbangbook.app
+
+## Kontakt
+
+- E-Mail: book-nova@outlook.fr
