@@ -3,15 +3,23 @@ layout: default
 title: "Book Nova — Application mobile pour organiser vos lectures"
 title_en: "Book Nova — Mobile app to organize your reading"
 title_es: "Book Nova — App móvil para organizar tus lecturas"
+title_de: "Book Nova – Die App für deine Bücher und deinen Lesefortschritt"
 description: "Book Nova vous aide à gérer votre bibliothèque, suivre votre progression et découvrir de nouveaux livres sur iOS et Android."
 description_en: "Book Nova helps you manage your library, track your progress and discover new books on iOS and Android."
 description_es: "Book Nova te ayuda a gestionar tu biblioteca, seguir tu progreso y descubrir nuevos libros en iOS y Android."
+description_de: "Mit Book Nova verwaltest du deine Bibliothek, behältst deinen Lesefortschritt im Blick und entdeckst neue Bücher, auf iOS und Android."
 permalink: "/"
-last_modified_at: 2026-10-03
+last_modified_at: 2026-12-22
 ---
 {% assign t = site.data.translations[site.active_lang] %}
-{% if site.active_lang == 'en' %}{% assign store_region = 'us' %}{% elsif site.active_lang == 'es' %}{% assign store_region = 'es' %}{% else %}{% assign store_region = 'fr' %}{% endif %}
+{% if site.active_lang == 'en' %}{% assign store_region = 'us' %}{% elsif site.active_lang == 'es' %}{% assign store_region = 'es' %}{% elsif site.active_lang == 'de' %}{% assign store_region = 'de' %}{% else %}{% assign store_region = 'fr' %}{% endif %}
 {% assign app_store_url = 'https://apps.apple.com/' | append: store_region | append: '/app/book-nova/id6752571289' %}
+{% comment %} Pas encore de captures en allemand : la page allemande montre celles d'en/. Retirer la condition une fois assets/screenshots/de/ ajouté. {% endcomment %}
+{% assign shot_lang = site.active_lang %}{% if site.active_lang == 'de' %}{% assign shot_lang = 'en' %}{% endif %}
+{% comment %} Le français met une espace avant les deux-points, pas les autres langues. {% endcomment %}
+{% assign colon = ':' %}{% if site.active_lang == 'fr' %}{% assign colon = ' :' %}{% endif %}
+{% comment %} Seul l'anglais écrit les décimales avec un point. {% endcomment %}
+{% assign decimal = ',' %}{% if site.active_lang == 'en' %}{% assign decimal = '.' %}{% endif %}
 
 <!-- Hero Section -->
 <section class="hero-section" id="download">
@@ -25,7 +33,7 @@ last_modified_at: 2026-10-03
         <div class="row align-items-center g-4 g-md-5">
             <!-- Left side with app logo -->
             <div class="col-md-6 d-flex justify-content-center justify-content-md-end order-md-2">
-                <div class="hero-image hero-image-interactive" data-hero-logo-action role="button" tabindex="0" aria-label="Voir les liens de téléchargement">
+                <div class="hero-image hero-image-interactive" data-hero-logo-action role="button" tabindex="0" aria-label="{{ t.cta.showStoreLinks }}">
                     {% if site.hero_image %}
                     <picture class="hero-logo-wrapper">
                         <source
@@ -93,57 +101,57 @@ last_modified_at: 2026-10-03
         <div class="screenshots-scroll d-flex gap-3 gap-md-4 pb-4" id="screenshotsContainer">
             <picture class="screenshot-picture" data-screenshot="1">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: site.active_lang | append: "/01-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/01-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/01.webp" | relative_url }} 1242w"
+                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/01-small.webp" | relative_url }} 500w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/01-medium.webp" | relative_url }} 750w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/01.webp" | relative_url }} 1242w"
                     sizes="(max-width: 768px) 180px, 231px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: site.active_lang | append: "/01.png" | relative_url }}" alt="Application de gestion de bibliothèque Book Nova - tableau de bord de lecture avec suivi de progression" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/01.png" | relative_url }}" alt="{{ t.screenshots.alt1 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
             </picture>
             <picture class="screenshot-picture" data-screenshot="2">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: site.active_lang | append: "/02-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/02-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/02.webp" | relative_url }} 1242w"
+                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/02-small.webp" | relative_url }} 500w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/02-medium.webp" | relative_url }} 750w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/02.webp" | relative_url }} 1242w"
                     sizes="(max-width: 768px) 180px, 231px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: site.active_lang | append: "/02.png" | relative_url }}" alt="Statistiques de lecture détaillées dans Book Nova - visualisez vos habitudes de lecture et objectifs" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/02.png" | relative_url }}" alt="{{ t.screenshots.alt2 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
             </picture>
             <picture class="screenshot-picture" data-screenshot="3">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: site.active_lang | append: "/03-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/03-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/03.webp" | relative_url }} 1242w"
+                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/03-small.webp" | relative_url }} 500w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/03-medium.webp" | relative_url }} 750w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/03.webp" | relative_url }} 1242w"
                     sizes="(max-width: 768px) 180px, 231px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: site.active_lang | append: "/03.png" | relative_url }}" alt="Fiche livre complète Book Nova - organisez votre collection avec informations et notes" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/03.png" | relative_url }}" alt="{{ t.screenshots.alt3 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
             </picture>
             <picture class="screenshot-picture" data-screenshot="4">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: site.active_lang | append: "/04-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/04-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/04.webp" | relative_url }} 1242w"
+                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/04-small.webp" | relative_url }} 500w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/04-medium.webp" | relative_url }} 750w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/04.webp" | relative_url }} 1242w"
                     sizes="(max-width: 768px) 180px, 231px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: site.active_lang | append: "/04.png" | relative_url }}" alt="Gestion des prêts de livres Book Nova - suivez vos livres prêtés avec rappels automatiques" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/04.png" | relative_url }}" alt="{{ t.screenshots.alt4 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
             </picture>
             <picture class="screenshot-picture" data-screenshot="5">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: site.active_lang | append: "/05-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/05-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/05.webp" | relative_url }} 1242w"
+                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/05-small.webp" | relative_url }} 500w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/05-medium.webp" | relative_url }} 750w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/05.webp" | relative_url }} 1242w"
                     sizes="(max-width: 768px) 180px, 231px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: site.active_lang | append: "/05.png" | relative_url }}" alt="Défis de lecture et badges Book Nova - gamification pour motiver vos lectures" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/05.png" | relative_url }}" alt="{{ t.screenshots.alt5 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
             </picture>
             <picture class="screenshot-picture" data-screenshot="6">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: site.active_lang | append: "/06-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/06-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: site.active_lang | append: "/06.webp" | relative_url }} 1242w"
+                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/06-small.webp" | relative_url }} 500w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/06-medium.webp" | relative_url }} 750w,
+                            {{ "/assets/screenshots/" | append: shot_lang | append: "/06.webp" | relative_url }} 1242w"
                     sizes="(max-width: 768px) 180px, 231px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: site.active_lang | append: "/06.png" | relative_url }}" alt="Paramètres multilingues Book Nova - application disponible en français, anglais et espagnol" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/06.png" | relative_url }}" alt="{{ t.screenshots.alt6 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
             </picture>
         </div>
     </div>
@@ -162,7 +170,7 @@ last_modified_at: 2026-10-03
             <div class="store-score-card store-score-card--apple">
                 <div class="store-score-left">
                     <span class="store-score-badge" aria-hidden="true"><i class="bi bi-apple"></i></span>
-                    <p class="store-score-value">{{ site.data.ratings.app_store.rating }}<span>/5</span></p>
+                    <p class="store-score-value">{{ site.data.ratings.app_store.rating | replace: '.', decimal }}<span>/5</span></p>
                 </div>
                 <div class="store-score-right">
                     <p class="store-score-label">{{ t.reviews.appStore }}</p>
@@ -182,7 +190,7 @@ last_modified_at: 2026-10-03
                             <path d="m13.64 16 6.94-6.85L5.5.51A3.73 3.73 0 0 0 3.63 0 3.64 3.64 0 0 0 .12 2.65Z" fill="#34a853"/>
                         </svg>
                     </span>
-                    <p class="store-score-value">{{ site.data.ratings.google_play.rating }}<span>/5</span></p>
+                    <p class="store-score-value">{{ site.data.ratings.google_play.rating | replace: '.', decimal }}<span>/5</span></p>
                 </div>
                 <div class="store-score-right">
                     <p class="store-score-label">{{ t.reviews.googlePlay }}</p>
@@ -496,8 +504,8 @@ last_modified_at: 2026-10-03
                                 <div class="faq-explainer-block">
                                     <p class="faq-block-title">{{ t.faq.importModesTitle }}</p>
                                     <ul>
-                                        <li><strong>{{ t.faq.importReplace }}</strong> : <span>{{ t.faq.importReplaceDesc }}</span></li>
-                                        <li><strong>{{ t.faq.importMerge }}</strong> : <span>{{ t.faq.importMergeDesc }}</span></li>
+                                        <li><strong>{{ t.faq.importReplace }}</strong>{{ colon }} <span>{{ t.faq.importReplaceDesc }}</span></li>
+                                        <li><strong>{{ t.faq.importMerge }}</strong>{{ colon }} <span>{{ t.faq.importMergeDesc }}</span></li>
                                     </ul>
                                 </div>
 
@@ -528,7 +536,7 @@ last_modified_at: 2026-10-03
             <a href="{{ app_store_url }}" class="store-badge" target="_blank" rel="noopener noreferrer" role="button">
                 <i class="bi bi-apple"></i>
                 <div>
-                    <small style="font-size: 0.7rem;">Télécharger sur</small><br>
+                    <small style="font-size: 0.7rem;">{{ t.cta.appStoreLead }}</small><br>
                     <strong>App Store</strong>
                 </div>
             </a>
@@ -540,7 +548,7 @@ last_modified_at: 2026-10-03
                     <path d="m13.64 16 6.94-6.85L5.5.51A3.73 3.73 0 0 0 3.63 0 3.64 3.64 0 0 0 .12 2.65Z" fill="#34a853"/>
                 </svg>
                 <div>
-                    <small style="font-size: 0.7rem;">Disponible sur</small><br>
+                    <small style="font-size: 0.7rem;">{{ t.cta.googlePlayLead }}</small><br>
                     <strong>Google Play</strong>
                 </div>
             </a>

@@ -3,13 +3,19 @@ layout: default
 title: "Support Book Nova — Besoin d'un coup de main ?"
 title_en: "Support Book Nova — Need a hand?"
 title_es: "Soporte Book Nova — ¿Necesitas ayuda?"
+title_de: "Support von Book Nova – Können wir dir helfen?"
 description: "Besoin d'aide avec Book Nova ? Notre équipe de passionnés de lecture est là pour vous aider. Pas de chatbot, juste nous."
 description_en: "Need help with Book Nova? Our team of reading enthusiasts is here to help. No chatbot, just us."
 description_es: "¿Necesitas ayuda con Book Nova? Nuestro equipo de apasionados de la lectura está aquí para ayudarte. Sin chatbot, solo nosotros."
+description_de: "Du brauchst Hilfe mit Book Nova? Unser Team liest selbst leidenschaftlich gern und ist für dich da. Kein Chatbot, nur wir."
 permalink: /support/
-last_modified_at: 2026-10-03
+last_modified_at: 2026-12-22
 ---
 {% assign t = site.data.translations[site.active_lang] %}
+{% comment %} Le français met une espace avant les deux-points, pas les autres langues. {% endcomment %}
+{% assign colon = ':' %}{% if site.active_lang == 'fr' %}{% assign colon = ' :' %}{% endif %}
+{% comment %} Seul l'anglais écrit les décimales avec un point. {% endcomment %}
+{% assign decimal = ',' %}{% if site.active_lang == 'en' %}{% assign decimal = '.' %}{% endif %}
 
 <section class="support-section">
     <div class="support-wrapper">
@@ -217,8 +223,8 @@ last_modified_at: 2026-10-03
                                 <div class="faq-explainer-block">
                                     <p class="faq-block-title">{{ t.faq.importModesTitle }}</p>
                                     <ul>
-                                        <li><strong>{{ t.faq.importReplace }}</strong> : <span>{{ t.faq.importReplaceDesc }}</span></li>
-                                        <li><strong>{{ t.faq.importMerge }}</strong> : <span>{{ t.faq.importMergeDesc }}</span></li>
+                                        <li><strong>{{ t.faq.importReplace }}</strong>{{ colon }} <span>{{ t.faq.importReplaceDesc }}</span></li>
+                                        <li><strong>{{ t.faq.importMerge }}</strong>{{ colon }} <span>{{ t.faq.importMergeDesc }}</span></li>
                                     </ul>
                                 </div>
 
@@ -382,9 +388,9 @@ last_modified_at: 2026-10-03
                                     <p class="faq-block-title">{{ t.faq.a11_title }}</p>
                                     <p>{{ t.faq.a11_intro }}</p>
                                     <ul>
-                                        <li><strong>{{ t.faq.a11_type1 }}</strong> : 0.05 mm <span>{{ t.faq.a11_perPage }}</span></li>
-                                        <li><strong>{{ t.faq.a11_type2 }}</strong> : 0.08 mm <span>{{ t.faq.a11_perPage }}</span></li>
-                                        <li><strong>{{ t.faq.a11_type3 }}</strong> : 0.08 mm <span>{{ t.faq.a11_perPage }}</span></li>
+                                        <li><strong>{{ t.faq.a11_type1 }}</strong>{{ colon }} 0{{ decimal }}05 mm <span>{{ t.faq.a11_perPage }}</span></li>
+                                        <li><strong>{{ t.faq.a11_type2 }}</strong>{{ colon }} 0{{ decimal }}08 mm <span>{{ t.faq.a11_perPage }}</span></li>
+                                        <li><strong>{{ t.faq.a11_type3 }}</strong>{{ colon }} 0{{ decimal }}08 mm <span>{{ t.faq.a11_perPage }}</span></li>
                                     </ul>
                                     <p class="mb-0">{{ t.faq.a11_calibration }}</p>
                                 </div>

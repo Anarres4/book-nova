@@ -8,6 +8,7 @@
 - English (this page): https://book-nova.com/en/llms.txt
 - Français: https://book-nova.com/llms.txt
 - Español: https://book-nova.com/es/llms.txt
+- Deutsch: https://book-nova.com/de/llms.txt
 
 ## About
 
@@ -22,7 +23,7 @@ Book Nova is a reading app created by Ana and Florent, two reading enthusiasts b
 - Book lending and borrowing management
 - Discover new books
 - Data export and import (since v1.11.4)
-- Available in French, English, and Spanish
+- Available in French, English, Spanish, and German
 
 ## Pricing
 
