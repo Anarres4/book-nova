@@ -57,7 +57,12 @@ export async function signInWithGoogle() {
 
 export const signOutModerator = () => sdk.auth.signOut(auth);
 
-/** Appelle une fonction de la modération avec le jeton du compte connecté. Une panne rejette (`FunctionsError`). */
+/**
+ * Appelle une fonction de la modération avec le jeton du compte connecté. Une panne rejette (`FunctionsError`).
+ * L'app, elle, redemande le jeton avant l'appel et rejoue une fois un jeton refusé (ses ISSUE-104 et
+ * 107 : réseau coupé, horloge du téléphone qui recule). Pas reporté ici : la page montre l'erreur, et
+ * le modérateur relance lui-même.
+ */
 export const callReviews = async (name, data = {}) => {
   if (!functions) throw new Error('Firebase n’est pas encore prêt.');
   if (!MODERATION_CALLABLES.has(name)) throw new Error(`Fonction hors de la modération : ${name}`);
