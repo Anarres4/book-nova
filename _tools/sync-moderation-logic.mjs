@@ -60,9 +60,9 @@ const HAND_PORTED = {
   'app/components/reviews/moderation/ModerationMoreSheet.tsx': '2f343efc02',
   'app/components/reviews/moderation/ModerationStaleDialog.tsx': '2f343efc02',
   'app/components/reviews/ModerationToast.tsx': '2f343efc02',
-  'lib/config/reviewsFirebase.ts': '42d533647b',
-  'app/i18n/index.ts': 'bd67b1ba77',
-  'utils/appLocale.ts': '3a1b1e38c1',
+  'lib/config/reviewsFirebase.ts': '4abcf675f4',
+  'app/i18n/index.ts': '1efb8826e1',
+  'utils/appLocale.ts': '63e8b57d7a',
 };
 
 /** Les textes de l'outil, par chemin dans app/i18n/fr.ts. */

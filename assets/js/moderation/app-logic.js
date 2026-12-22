@@ -6,10 +6,10 @@
  *   node _tools/sync-moderation-logic.mjs --check
  *
  * Sources (dernier commit de chaque fichier, dépôt de l’app) :
- *   app/i18n/fr.ts                             23325e75a9
- *   app/i18n/index.ts                          bd67b1ba77
+ *   app/i18n/fr.ts                             b14564b0ad
+ *   app/i18n/index.ts                          1efb8826e1
  *   lib/services/review-moderation-service.ts  42d533647b
- *   utils/bookKey.ts                           e285662cd2
+ *   utils/bookKey.ts                           8042268480
  *   utils/communityReviews.ts                  e285662cd2
  *   utils/communityStatus.ts                   e285662cd2
  *   utils/reviewDates.ts                       8afd4208fd
@@ -39,8 +39,8 @@ var createBookKey = (book) => {
   bookKeyCache.set(cacheKey, normalizedKey);
   return normalizedKey;
 };
-var PLACEHOLDER_AUTHORS = /* @__PURE__ */ new Set(["unknown", "inconnu", "auteurinconnu", "unknownauthor", "autordesconocido"]);
-var PLACEHOLDER_TITLES = /* @__PURE__ */ new Set(["unknown", "titreinconnu", "unknowntitle", "titulodesconocido"]);
+var PLACEHOLDER_AUTHORS = /* @__PURE__ */ new Set(["unknown", "inconnu", "auteurinconnu", "unknownauthor", "autordesconocido", "unbekannt", "autorinunbekannt"]);
+var PLACEHOLDER_TITLES = /* @__PURE__ */ new Set(["unknown", "titreinconnu", "unknowntitle", "titulodesconocido", "unbekanntertitel"]);
 var hasNonLatinLetter = (str) => /(?=\p{L})[^ -\u024f]/u.test(str.normalize("NFD"));
 var isUsableBookKey = (book) => {
   const rawAuthor = book.authors?.[0] ?? "";
@@ -541,13 +541,6 @@ var searchModeration = async (bookKey, query) => pageOf(await callModeration("li
 var moderateCase = async (item, action, options = {}) => parseModerationOutcome(await callModeration("moderateReview", decisionPayload(item, action, options)));
 
 // app/i18n/index.ts
-var Language = /* @__PURE__ */ ((Language2) => {
-  Language2["ENGLISH"] = "en";
-  Language2["FRENCH"] = "fr";
-  Language2["SPANISH"] = "es";
-  return Language2;
-})(Language || {});
-var SUPPORTED_LANGUAGE_CODES = Object.values(Language);
 var getNestedTranslation = (obj, path) => {
   const root = obj;
   const result = path.split(".").reduce((prev, curr) => {
