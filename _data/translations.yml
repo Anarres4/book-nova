@@ -513,6 +513,7 @@ fr:
         - "L'identifiant de votre appareil : un identifiant aléatoire créé par l'app sur l'appareil, qui sert aussi de numéro de support"
         - "Statut d'abonnement (actif/inactif)"
         - "Informations de transaction fournies par l'App Store ou Google Play"
+        - "La version de la fin du bilan de lecture qui vous a été montrée (voir « Bilan de lecture et questionnaire »)"
       note: "Book Nova n'accède jamais à vos informations de paiement."
     messages:
       title: "Messages et suggestions"
@@ -520,6 +521,15 @@ fr:
         - "Formulaire de contact, transmis par e-mail : type de message et texte, e-mail et captures d'écran si vous en ajoutez, numéro de support, plateforme, version et numéro de build de l'app, version du système."
         - "Retours enregistrés dans Firebase, sans identifiant : texte, plateforme, version de l'app et du système, modèle du téléphone. Cela comprend le texte libre saisi dans certaines questions de l'accueil."
         - "Suggestions d'icônes, enregistrées dans Firebase, sans identifiant : texte, plateforme et version de l'app."
+    checkIn:
+      title: "Bilan de lecture et questionnaire"
+      intro: "À partir de la version 1.41.0, l'app vous montre de temps en temps un bilan de votre lecture, « Ta lecture avec Book Nova », calculé sur votre téléphone : il n'est envoyé nulle part. Il peut être suivi d'un court questionnaire, facultatif, dont chaque question se passe."
+      items:
+        - "Si vous répondez, vos réponses sont enregistrées dans Firebase (Union européenne), sans l'identifiant de l'appareil : les réponses choisies, le texte saisi dans un champ libre (une autre raison, le nom d'une autre application…), le type de bilan (premier bilan, relance, bilan trimestriel, fin d'un essai ou d'un abonnement), si vous êtes abonné, la version du bilan qui vous a été montrée, la plateforme, la version de l'app, la langue et la date d'envoi."
+        - "Ces réponses sont effacées automatiquement 12 mois après leur envoi."
+        - "Mixpanel reçoit, sous l'identifiant de l'appareil, l'affichage du bilan, chaque question répondue ou passée avec les réponses choisies, et sa fin. Jamais le texte des champs libres."
+        - "La fin du bilan existe en deux versions (une lettre de l'équipe ou une offre de remerciement), tirées au hasard. La version qui vous a été montrée est enregistrée dans Mixpanel et chez RevenueCat, sous l'identifiant de l'appareil, pour mesurer son effet sur les abonnements."
+      note: "Les réponses enregistrées dans Firebase ne portent pas l'identifiant de l'appareil, mais leur date d'envoi permet de les rapprocher des mesures de Mixpanel : elles ne sont donc pas anonymes."
     reviews:
       title: "Avis publics et compte des avis"
       intro: "Partager un avis est facultatif et se fait livre par livre : rien n'est publié sans que vous touchiez « Partager mon avis avec la communauté ». Il faut avoir 15 ans ou plus, ou l'accord d'un parent."
@@ -540,12 +550,12 @@ fr:
       title: "Partage des données"
       intro: "Nous ne vendons ni n'échangeons vos données. Nous les transmettons uniquement dans les cas suivants :"
       items:
-        - "Firebase (Google Cloud) : hébergement, dans l'Union européenne, des données décrites sur cette page (statistiques partagées, avis publics et modération, recherche par ISBN, jetons de notification, suivi des rappels, retours, suggestions d'icônes)"
+        - "Firebase (Google Cloud) : hébergement, dans l'Union européenne, des données décrites sur cette page (statistiques partagées, avis publics et modération, recherche par ISBN, jetons de notification, suivi des rappels, retours, suggestions d'icônes, réponses au questionnaire du bilan de lecture)"
         - "Firebase Authentication (Google) : compte des avis, traité aux États-Unis"
         - "Google Cloud Natural Language : contrôle automatique du texte des avis, en Europe"
         - "ISBNdb : récupération des métadonnées publiques des livres lors de vos recherches"
         - "RevenueCat : gestion de la version premium"
-        - "Mixpanel : mesures d'usage sous l'identifiant de l'appareil, dont les réponses aux questions de l'accueil, les genres favoris, des titres de livres (par exemple un livre terminé ou partagé), des noms de collections et de catégories, et le contenu d'un code-barres qui n'est pas un ISBN. Envoi vers ses serveurs européens."
+        - "Mixpanel : mesures d'usage sous l'identifiant de l'appareil, dont les réponses aux questions de l'accueil et les réponses à choix du questionnaire du bilan de lecture, les genres favoris, des titres de livres (par exemple un livre terminé ou partagé), des noms de collections et de catégories, et le contenu d'un code-barres qui n'est pas un ISBN. Envoi vers ses serveurs européens."
         - "Sentry : rapports de plantage, mesures de performance et contexte technique de l'appareil, sous son identifiant. Envoi vers ses serveurs européens."
         - "TikTok : attribution publicitaire, sous l'identifiant de l'appareil : installation, fin de l'accueil, genres favoris choisis, essai et achat (montant et devise). Sur Android, son SDK lit aussi l'identifiant publicitaire Google."
         - "Google Books : recherche de livres"
@@ -613,7 +623,8 @@ fr:
         - "Couper le réglage arrête le partage et retire du décompte les statuts de lecture et les favoris de l'appareil. Les chiffres rattachés à l'appareil se suppriment sur demande à book-nova@outlook.fr, avec le numéro de support. Vous pouvez déposer une réclamation auprès de la CNIL"
         - "Ce site charge le pixel publicitaire de TikTok"
         - "Un avis n'est publié que si vous le partagez : il est public, signé d'un pseudonyme, et son compte est géré par Firebase Authentication aux États-Unis"
-    lastUpdated: "Dernière mise à jour : 07/11/2026"
+        - "Le bilan de lecture est calculé sur votre téléphone ; les réponses à son questionnaire, facultatif, sont enregistrées dans Firebase sans l'identifiant de l'appareil et effacées après 12 mois. Mixpanel reçoit aussi les réponses choisies, sous cet identifiant"
+    lastUpdated: "Dernière mise à jour : 22/12/2026"
     backToHome: "Retour à l'accueil"
   reviewsPage:
     title: "Comment fonctionnent les avis"
@@ -1505,6 +1516,7 @@ en:
         - "Your device identifier: a random identifier created by the app on the device, which also serves as your support number"
         - "Subscription status (active/inactive)"
         - "Purchase transaction details handled by the App Store or Google Play"
+        - "The version of the reading recap's ending you were shown (see “Reading recap and survey”)"
       note: "Book Nova never accesses your payment information."
     messages:
       title: "Messages and suggestions"
@@ -1512,6 +1524,15 @@ en:
         - "Contact form, sent by email: message type and text, email address and screenshots if you add them, support number, platform, app version and build number, system version."
         - "Feedback saved in Firebase, with no identifier: text, platform, app and system version, phone model. This includes free text typed into some welcome-step questions."
         - "Icon suggestions, saved in Firebase, with no identifier: text, platform, and app version."
+    checkIn:
+      title: "Reading recap and survey"
+      intro: "Starting with version 1.41.0, the app occasionally shows you a recap of your reading, “Your reading with Book Nova”, calculated on your phone: it is not sent anywhere. It may be followed by a short, optional survey, and every question can be skipped."
+      items:
+        - "If you answer, your answers are stored in Firebase (European Union), without the device identifier: the answers you choose, the text you type in a free field (another reason, the name of another app…), the type of recap (first recap, follow-up, quarterly recap, end of a trial or subscription), whether you are subscribed, the version of the recap you were shown, the platform, the app version, the language, and the date sent."
+        - "These answers are deleted automatically 12 months after they are sent."
+        - "Mixpanel receives, under the device identifier, the display of the recap, each question answered or skipped with the answers chosen, and its end. Never the text of free fields."
+        - "The end of the recap comes in two versions (a letter from the team or a thank-you offer), assigned at random. The version you were shown is recorded in Mixpanel and with RevenueCat, under the device identifier, to measure its effect on subscriptions."
+      note: "The answers stored in Firebase do not carry the device identifier, but their date sent makes it possible to match them with Mixpanel measurements: they are therefore not anonymous."
     reviews:
       title: "Public reviews and the reviews account"
       intro: "Sharing a review is optional and done book by book: nothing is published unless you tap “Share my review with the community”. You must be 15 or older, or have a parent's permission."
@@ -1532,12 +1553,12 @@ en:
       title: "Data sharing"
       intro: "We don't sell or trade your data. We only pass it on in these cases:"
       items:
-        - "Firebase (Google Cloud): hosting, in the European Union, of the data described on this page (shared statistics, public reviews and moderation, ISBN search, notification tokens, reminder records, feedback, icon suggestions)"
+        - "Firebase (Google Cloud): hosting, in the European Union, of the data described on this page (shared statistics, public reviews and moderation, ISBN search, notification tokens, reminder records, feedback, icon suggestions, reading recap survey answers)"
         - "Firebase Authentication (Google): the reviews account, processed in the United States"
         - "Google Cloud Natural Language: automatic check of review text, in Europe"
         - "ISBNdb: fetch public book metadata when you search"
         - "RevenueCat: manage the premium tier"
-        - "Mixpanel: usage measurements under the device identifier, including answers to the welcome-step questions, favourite genres, book titles (for example a finished or shared book), collection and category names, and the content of a barcode that is not an ISBN. Sent to its European servers."
+        - "Mixpanel: usage measurements under the device identifier, including answers to the welcome-step questions and the chosen answers to the reading recap survey, favourite genres, book titles (for example a finished or shared book), collection and category names, and the content of a barcode that is not an ISBN. Sent to its European servers."
         - "Sentry: crash reports, performance measurements and technical context of the device, under its identifier. Sent to its European servers."
         - "TikTok: advertising attribution, under the device identifier: install, completion of the welcome steps, favourite genres chosen, trial and purchase (amount and currency). On Android, its SDK also reads the Google advertising ID."
         - "Google Books: book search"
@@ -1605,7 +1626,8 @@ en:
         - "Turning off the setting stops sharing and removes the device's reading statuses and favourites from the counts. The figures tied to the device are deleted on request at book-nova@outlook.fr, with the support number. You can file a complaint with the CNIL"
         - "This website loads TikTok's advertising pixel"
         - "A review is only published if you share it: it is public, signed with a pseudonym, and its account is managed by Firebase Authentication in the United States"
-    lastUpdated: "Last updated: 07/11/2026"
+        - "The reading recap is calculated on your phone; answers to its optional survey are stored in Firebase without the device identifier and deleted after 12 months. Mixpanel also receives the answers you pick, under that identifier"
+    lastUpdated: "Last updated: 22/12/2026"
     backToHome: "Back to home"
   reviewsPage:
     title: "How reviews work"
@@ -2496,6 +2518,7 @@ es:
         - "El identificador de tu dispositivo: un identificador aleatorio creado por la app en el dispositivo, que también sirve como número de soporte"
         - "Estado de la suscripción (activa/inactiva)"
         - "Detalles de la transacción gestionados por App Store o Google Play"
+        - "La versión del final del resumen de lectura que se te mostró (consulta «Resumen de lectura y cuestionario»)"
       note: "Book Nova nunca accede a tus datos de pago."
     messages:
       title: "Mensajes y sugerencias"
@@ -2503,6 +2526,15 @@ es:
         - "Formulario de contacto, enviado por correo electrónico: tipo de mensaje y texto, correo electrónico y capturas de pantalla si las añades, número de soporte, plataforma, versión y número de compilación de la app, versión del sistema."
         - "Comentarios guardados en Firebase, sin identificador: texto, plataforma, versión de la app y del sistema, modelo del teléfono. Esto incluye el texto libre escrito en algunas preguntas de la bienvenida."
         - "Sugerencias de iconos, guardadas en Firebase, sin identificador: texto, plataforma y versión de la app."
+    checkIn:
+      title: "Resumen de lectura y cuestionario"
+      intro: "A partir de la versión 1.41.0, la app te muestra de vez en cuando un resumen de tu lectura, «Tu lectura con Book Nova», calculado en tu teléfono: no se envía a ningún sitio. Puede ir seguido de un breve cuestionario, opcional, en el que cada pregunta se puede omitir."
+      items:
+        - "Si respondes, tus respuestas se guardan en Firebase (Unión Europea), sin el identificador del dispositivo: las respuestas elegidas, el texto que escribas en un campo libre (otro motivo, el nombre de otra aplicación…), el tipo de resumen (primer resumen, recordatorio, resumen trimestral, fin de una prueba o de una suscripción), si estás suscrito, la versión del resumen que se te mostró, la plataforma, la versión de la app, el idioma y la fecha de envío."
+        - "Estas respuestas se borran automáticamente 12 meses después de su envío."
+        - "Mixpanel recibe, bajo el identificador del dispositivo, la visualización del resumen, cada pregunta respondida u omitida con las respuestas elegidas, y su final. Nunca el texto de los campos libres."
+        - "El final del resumen existe en dos versiones (una carta del equipo o una oferta de agradecimiento), asignadas al azar. La versión que se te mostró se registra en Mixpanel y en RevenueCat, bajo el identificador del dispositivo, para medir su efecto en las suscripciones."
+      note: "Las respuestas guardadas en Firebase no llevan el identificador del dispositivo, pero su fecha de envío permite relacionarlas con las mediciones de Mixpanel: por tanto, no son anónimas."
     reviews:
       title: "Reseñas públicas y cuenta de reseñas"
       intro: "Compartir una reseña es opcional y se hace libro por libro: no se publica nada si no tocas «Compartir mi reseña con la comunidad». Hay que tener 15 años o más, o el permiso de tu madre, padre o tutor."
@@ -2523,12 +2555,12 @@ es:
       title: "Compartir datos"
       intro: "No vendemos ni intercambiamos tus datos. Solo los transmitimos en estos casos:"
       items:
-        - "Firebase (Google Cloud): alojamiento, en la Unión Europea, de los datos descritos en esta página (estadísticas compartidas, reseñas públicas y moderación, búsqueda por ISBN, tokens de notificación, registro de recordatorios, comentarios, sugerencias de iconos)"
+        - "Firebase (Google Cloud): alojamiento, en la Unión Europea, de los datos descritos en esta página (estadísticas compartidas, reseñas públicas y moderación, búsqueda por ISBN, tokens de notificación, registro de recordatorios, comentarios, sugerencias de iconos, respuestas al cuestionario del resumen de lectura)"
         - "Firebase Authentication (Google): la cuenta de reseñas, tratada en Estados Unidos"
         - "Google Cloud Natural Language: revisión automática del texto de las reseñas, en Europa"
         - "ISBNdb: recuperar metadatos públicos durante tus búsquedas"
         - "RevenueCat: gestionar la versión premium"
-        - "Mixpanel: mediciones de uso bajo el identificador del dispositivo, incluidas las respuestas a las preguntas de la bienvenida, los géneros favoritos, títulos de libros (por ejemplo, un libro terminado o compartido), nombres de colecciones y categorías, y el contenido de un código de barras que no sea un ISBN. Envío a sus servidores europeos."
+        - "Mixpanel: mediciones de uso bajo el identificador del dispositivo, incluidas las respuestas a las preguntas de la bienvenida y las respuestas elegidas en el cuestionario del resumen de lectura, los géneros favoritos, títulos de libros (por ejemplo, un libro terminado o compartido), nombres de colecciones y categorías, y el contenido de un código de barras que no sea un ISBN. Envío a sus servidores europeos."
         - "Sentry: informes de fallos, mediciones de rendimiento y contexto técnico del dispositivo, bajo su identificador. Envío a sus servidores europeos."
         - "TikTok: atribución publicitaria, bajo el identificador del dispositivo: instalación, fin de la bienvenida, géneros favoritos elegidos, prueba y compra (importe y moneda). En Android, su SDK también lee el identificador publicitario de Google."
         - "Google Books: búsqueda de libros"
@@ -2596,7 +2628,8 @@ es:
         - "Desactivar el ajuste detiene el uso compartido y retira del recuento los estados de lectura y los favoritos del dispositivo. Las cifras vinculadas al dispositivo se eliminan a petición en book-nova@outlook.fr, con el número de soporte. Puedes presentar una reclamación ante la CNIL"
         - "Este sitio carga el píxel publicitario de TikTok"
         - "Una reseña solo se publica si la compartes: es pública, firmada con un seudónimo, y su cuenta la gestiona Firebase Authentication en Estados Unidos"
-    lastUpdated: "Última actualización: 07/11/2026"
+        - "El resumen de lectura se calcula en tu teléfono; las respuestas a su cuestionario, opcional, se guardan en Firebase sin el identificador del dispositivo y se borran a los 12 meses. Mixpanel también recibe las respuestas elegidas, bajo ese identificador"
+    lastUpdated: "Última actualización: 22/12/2026"
     backToHome: "Volver al inicio"
   reviewsPage:
     title: "Cómo funcionan las reseñas"
