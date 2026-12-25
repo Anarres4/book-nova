@@ -77,6 +77,9 @@ languages: ["fr", "en", "es", "de", "nl"]
 default_lang: "fr"
 exclude_from_localization: ["assets", "manifest.json", "robots.txt", "CNAME", "llms.txt", "feed.xml"]
 parallel_localization: true
+# Les langues se construisent en même temps : sans ceci, chacune efface le llms.txt que la version française vient
+# d'écrire dans son dossier (/de/, /en/, /es/, /nl/), un fichier qu'elle ne connaît pas.
+keep_files: ["llms.txt"]
 twitter_username:
 github_username:
 
