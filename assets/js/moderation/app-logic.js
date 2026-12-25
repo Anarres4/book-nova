@@ -6,10 +6,10 @@
  *   node _tools/sync-moderation-logic.mjs --check
  *
  * Sources (dernier commit de chaque fichier, dépôt de l’app) :
- *   app/i18n/fr.ts                             b14564b0ad
- *   app/i18n/index.ts                          1efb8826e1
+ *   app/i18n/fr.ts                             42307e9bf2
+ *   app/i18n/index.ts                          a955cfd09d
  *   lib/services/review-moderation-service.ts  42d533647b
- *   utils/bookKey.ts                           8042268480
+ *   utils/bookKey.ts                           4dc9355651
  *   utils/communityReviews.ts                  e285662cd2
  *   utils/communityStatus.ts                   e285662cd2
  *   utils/reviewDates.ts                       8afd4208fd
@@ -39,8 +39,8 @@ var createBookKey = (book) => {
   bookKeyCache.set(cacheKey, normalizedKey);
   return normalizedKey;
 };
-var PLACEHOLDER_AUTHORS = /* @__PURE__ */ new Set(["unknown", "inconnu", "auteurinconnu", "unknownauthor", "autordesconocido", "unbekannt", "autorinunbekannt"]);
-var PLACEHOLDER_TITLES = /* @__PURE__ */ new Set(["unknown", "titreinconnu", "unknowntitle", "titulodesconocido", "unbekanntertitel"]);
+var PLACEHOLDER_AUTHORS = /* @__PURE__ */ new Set(["unknown", "inconnu", "auteurinconnu", "unknownauthor", "autordesconocido", "unbekannt", "autorinunbekannt", "onbekend", "onbekendeauteur"]);
+var PLACEHOLDER_TITLES = /* @__PURE__ */ new Set(["unknown", "titreinconnu", "unknowntitle", "titulodesconocido", "unbekanntertitel", "onbekendetitel"]);
 var hasNonLatinLetter = (str) => /(?=\p{L})[^ -\u024f]/u.test(str.normalize("NFD"));
 var isUsableBookKey = (book) => {
   const rawAuthor = book.authors?.[0] ?? "";

@@ -61,8 +61,8 @@ const HAND_PORTED = {
   'app/components/reviews/moderation/ModerationStaleDialog.tsx': '2f343efc02',
   'app/components/reviews/ModerationToast.tsx': '2f343efc02',
   'lib/config/reviewsFirebase.ts': '4abcf675f4',
-  'app/i18n/index.ts': '1efb8826e1',
-  'utils/appLocale.ts': '63e8b57d7a',
+  'app/i18n/index.ts': 'a955cfd09d',
+  'utils/appLocale.ts': '42307e9bf2',
 };
 
 /** Les textes de l'outil, par chemin dans app/i18n/fr.ts. */
@@ -124,6 +124,26 @@ const bridgePlugin = {
   },
 };
 
+/**
+ * app/i18n/index.ts réécrit les textes allemands sur un téléphone suisse (utils/localGerman.ts), et lit
+ * pour cela la région du téléphone : du code React Native, qu'esbuild ne sait pas compiler. L'outil
+ * n'affiche que du français : l'appel est retiré avant la compilation, sans quoi les textes des cinq
+ * langues entreraient aussi dans le fichier généré.
+ */
+const LOCAL_GERMAN_CALL = 'inLocalGerman(de)';
+const localGermanPlugin = {
+  name: 'app-local-german',
+  setup(build) {
+    build.onLoad({ filter: /[\\/]app[\\/]i18n[\\/]index\.ts$/ }, ({ path: file }) => {
+      const source = readFileSync(file, 'utf8');
+      if (source.split(LOCAL_GERMAN_CALL).length !== 2) {
+        return { errors: [{ text: `« ${LOCAL_GERMAN_CALL} » n’est plus une fois dans app/i18n/index.ts : revoir localGermanPlugin.` }] };
+      }
+      return { contents: source.replace(LOCAL_GERMAN_CALL, 'de'), loader: 'ts' };
+    });
+  },
+};
+
 const baseOptions = (appDir) => ({
   absWorkingDir: appDir,
   bundle: true,
@@ -142,7 +162,7 @@ async function build(esbuild, appDir) {
       format: 'esm',
       platform: 'browser',
       target: 'es2020',
-      plugins: [bridgePlugin],
+      plugins: [bridgePlugin, localGermanPlugin],
     }),
     esbuild.build({
       ...baseOptions(appDir),
