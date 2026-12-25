@@ -4,18 +4,20 @@ title: "Book Nova — Application mobile pour organiser vos lectures"
 title_en: "Book Nova — Mobile app to organize your reading"
 title_es: "Book Nova — App móvil para organizar tus lecturas"
 title_de: "Book Nova – Die App für deine Bücher und deinen Lesefortschritt"
+title_nl: "Book Nova – De app voor je boeken en je leesvoortgang"
 description: "Book Nova vous aide à gérer votre bibliothèque, suivre votre progression et découvrir de nouveaux livres sur iOS et Android."
 description_en: "Book Nova helps you manage your library, track your progress and discover new books on iOS and Android."
 description_es: "Book Nova te ayuda a gestionar tu biblioteca, seguir tu progreso y descubrir nuevos libros en iOS y Android."
 description_de: "Mit Book Nova verwaltest du deine Bibliothek, behältst deinen Lesefortschritt im Blick und entdeckst neue Bücher, auf iOS und Android."
+description_nl: "Beheer je boekenkast, houd je leesvoortgang bij en ontdek nieuwe boeken met Book Nova, de leesapp voor iOS en Android."
 permalink: "/"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 {% assign t = site.data.translations[site.active_lang] %}
-{% if site.active_lang == 'en' %}{% assign store_region = 'us' %}{% elsif site.active_lang == 'es' %}{% assign store_region = 'es' %}{% elsif site.active_lang == 'de' %}{% assign store_region = 'de' %}{% else %}{% assign store_region = 'fr' %}{% endif %}
+{% if site.active_lang == 'en' %}{% assign store_region = 'us' %}{% elsif site.active_lang == 'es' %}{% assign store_region = 'es' %}{% elsif site.active_lang == 'de' %}{% assign store_region = 'de' %}{% elsif site.active_lang == 'nl' %}{% assign store_region = 'nl' %}{% else %}{% assign store_region = 'fr' %}{% endif %}
 {% assign app_store_url = 'https://apps.apple.com/' | append: store_region | append: '/app/book-nova/id6752571289' %}
-{% comment %} Pas encore de captures en allemand : la page allemande montre celles d'en/. Retirer la condition une fois assets/screenshots/de/ ajouté. {% endcomment %}
-{% assign shot_lang = site.active_lang %}{% if site.active_lang == 'de' %}{% assign shot_lang = 'en' %}{% endif %}
+{% comment %} Pas encore de captures en allemand ni en néerlandais : ces pages montrent celles d'en/. Retirer une langue de la condition une fois ses captures ajoutées dans assets/screenshots/. {% endcomment %}
+{% assign shot_lang = site.active_lang %}{% if site.active_lang == 'de' or site.active_lang == 'nl' %}{% assign shot_lang = 'en' %}{% endif %}
 {% comment %} Le français met une espace avant les deux-points, pas les autres langues. {% endcomment %}
 {% assign colon = ':' %}{% if site.active_lang == 'fr' %}{% assign colon = ' :' %}{% endif %}
 {% comment %} Seul l'anglais écrit les décimales avec un point. {% endcomment %}

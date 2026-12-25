@@ -12,7 +12,7 @@ Bannière d'alerte sticky affichée en haut du site, sous la navbar. Elle sert �
 |---------|------|
 | `_layouts/default.html` | Structure HTML + logique JS |
 | `assets/css/main.css` | Styles (lignes ~3872-4034) |
-| `_data/translations.yml` | Traductions (fr, en, es) |
+| `_data/translations.yml` | Traductions (fr, en, es, de, nl) |
 
 ## Structure HTML
 
@@ -33,7 +33,7 @@ Bannière d'alerte sticky affichée en haut du site, sous la navbar. Elle sert �
 - **Glassmorphism** : fond semi-transparent avec `backdrop-filter: blur(14px)`
 - **Animations** : entrée (`bannerSlideIn`) et sortie (`bannerSlideOut`)
 - **Point pulsant** : animation infinie pour attirer l'attention
-- **i18n** : texte traduit en français, anglais, espagnol et allemand via `translations.yml`
+- **i18n** : texte traduit en français, anglais, espagnol, allemand et néerlandais via `translations.yml`
 - **Thème** : styles adaptés pour le mode clair (`.theme-light`) et sombre
 - **Responsive** : icône masquée et tailles réduites sous 768px
 - **Accessibilité** : `role="status"`, `aria-label` sur le bouton fermer

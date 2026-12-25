@@ -4,7 +4,7 @@
 Merci d'avoir pris le temps de découvrir Book Nova jusqu'au README. Ton intérêt compte beaucoup pour ce projet indie qui veut rendre la gestion de bibliothèque plus simple, plus belle et plus respectueuse de tes données.
 
 ## Ce que propose ce site
-- Une landing page multilingue (FR, EN, ES, DE), les fonctionnalités clé et un carrousel de screenshots pour montrer l'application.
+- Une landing page multilingue (FR, EN, ES, DE, NL), les fonctionnalités clé et un carrousel de screenshots pour montrer l'application.
 - Des pages légales dédiées (privacy.html, terms.html, support.html) alimentées par les mêmes traductions afin de garder un ton cohérent.
 - Un thème personnalisé dans _layouts/default.html qui applique le gradient signature Book Nova et un menu responsive avec bascule de langue.
 
@@ -17,7 +17,7 @@ Fonctionnalités majeures :
 - Visualiser la hauteur de ta pile de livres en fonction de ta taille pour garder la motivation.
 - Suivre les prêts et emprunts pour ne plus perdre la trace de tes livres.
 - Obtenir des statistiques détaillées sur ton rythme de lecture.
-- Choisir la langue de l'interface (FR/EN/ES/DE) et un thème clair ou sombre.
+- Choisir la langue de l'interface (FR/EN/ES/DE/NL) et un thème clair ou sombre.
 
 Respect des données :
 - Bibliothèque stockée sur le téléphone (AsyncStorage + SecureStore). Ce qui part sur un serveur ou chez un prestataire est détaillé dans la [politique de confidentialité](https://book-nova.com/privacy/).
@@ -31,8 +31,8 @@ Offre premium :
 ## Stack technique
 - `Jekyll` pour la génération statique et la configuration via `_config.yml`.
 - Layout unique dans `_layouts/default.html` avec CSS inline optimisé et un script JavaScript maison pour la localisation et la gestion du menu mobile. Seule exception : la page de l'outil de modération, sans layout (voir plus bas).
-- `index.html` pilote la landing et s'appuie sur `assets/screenshots/<lang>/` pour afficher les captures localisées (la page allemande montre celles d'`en/` tant que `de/` n'existe pas : la condition est en tête du fichier).
-- `_data/translations.yml` héberge tout le texte marketing et légal en quatre langues; le JSON est injecté directement dans la page pour rester statique.
+- `index.html` pilote la landing et s'appuie sur `assets/screenshots/<lang>/` pour afficher les captures localisées (les pages allemande et néerlandaise montrent celles d'`en/` tant que `de/` et `nl/` n'existent pas : la condition est en tête du fichier).
+- `_data/translations.yml` héberge tout le texte marketing et légal en cinq langues; le JSON est injecté directement dans la page pour rester statique.
 - `redirects/` et `_layouts/redirect.html` gardent en vie les anciennes adresses `/privacy.html`, `/terms.html` et `/support.html` (avec `?lang=`), que citent encore d'anciennes versions de l'app et des fiches de store.
 - Bootstrap 5.3 + Bootstrap Icons chargés depuis JSDelivr pour éviter une pipeline front lourde.
 
@@ -50,7 +50,7 @@ La sécurité :
 - C'est le serveur qui décide qui modère : `listModerationQueue` et `moderateReview` refusent tout compte absent du secret `MODERATOR_UIDS`. La page ne vérifie rien elle-même, et ne contient ni mot de passe, ni clé de compte de service.
 - Connexion avec un compte Google (sa validation en deux étapes protège l'accès). La session n'est gardée qu'en mémoire : fermer ou recharger la page déconnecte. Rien dans le stockage du navigateur, que les scripts tiers des autres pages du site (même origine) pourraient lire.
 - La page refuse de démarrer si une autre page l'a ouverte (`window.open`) : celle-ci garderait la main sur elle.
-- La page n'utilise pas le layout du site, qui charge le pixel TikTok : elle affiche des données personnelles (nom, e-mail et précisions des signaleurs). Elle est en `noindex`, hors du sitemap et en une seule langue (pas de copie `/en/`, `/es/` ni `/de/`). Elle n'est surtout pas dans `robots.txt`, qui publierait son adresse.
+- La page n'utilise pas le layout du site, qui charge le pixel TikTok : elle affiche des données personnelles (nom, e-mail et précisions des signaleurs). Elle est en `noindex`, hors du sitemap et en une seule langue (pas de copie `/en/`, `/es/`, `/de/` ni `/nl/`). Elle n'est surtout pas dans `robots.txt`, qui publierait son adresse.
 - Une politique de sécurité (CSP) stricte : scripts du site et du SDK Firebase seulement, aucun script ni style en ligne, images de couverture des seuls hôtes de l'app (`coverHosts` de `_config.yml`). Les textes du serveur entrent dans la page comme du texte, jamais comme du HTML, sans les caractères qui inversent le sens du texte.
 - Elle refuse de s'afficher dans un cadre. GitHub Pages n'envoie pas d'en-têtes, et `frame-ancestors` est ignoré dans une CSP posée par `<meta>` : la feuille de style cache la page tant que le script n'a pas vérifié qu'elle est la fenêtre principale, et Firebase ne démarre qu'à cette condition.
 

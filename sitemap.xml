@@ -14,6 +14,7 @@ sitemap: false
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="es" href="{{ site.url }}/es{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="nl" href="{{ site.url }}/nl{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.permalink }}" />
   </url>
   <url>
@@ -23,6 +24,7 @@ sitemap: false
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="es" href="{{ site.url }}/es{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="nl" href="{{ site.url }}/nl{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.permalink }}" />
   </url>
   <url>
@@ -32,6 +34,7 @@ sitemap: false
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="es" href="{{ site.url }}/es{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="nl" href="{{ site.url }}/nl{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.permalink }}" />
   </url>
   <url>
@@ -41,6 +44,17 @@ sitemap: false
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="es" href="{{ site.url }}/es{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="nl" href="{{ site.url }}/nl{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.permalink }}" />
+  </url>
+  <url>
+    <loc>{{ site.url }}/nl{{ p.permalink }}</loc>
+    {% if p.last_modified_at %}<lastmod>{{ p.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}
+    <xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="es" href="{{ site.url }}/es{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de{{ p.permalink }}" />
+    <xhtml:link rel="alternate" hreflang="nl" href="{{ site.url }}/nl{{ p.permalink }}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.permalink }}" />
   </url>
 {% endif %}{% endfor %}

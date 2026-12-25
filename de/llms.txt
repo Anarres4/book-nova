@@ -9,6 +9,7 @@
 - Français: https://book-nova.com/llms.txt
 - English: https://book-nova.com/en/llms.txt
 - Español: https://book-nova.com/es/llms.txt
+- Nederlands https://book-nova.com/nl/llms.txt
 
 ## Über Book Nova
 
@@ -23,7 +24,7 @@ Book Nova ist eine Lese-App von Ana und Florent, die beide leidenschaftlich gern
 - Verliehene und geliehene Bücher im Blick behalten
 - Neue Bücher entdecken
 - Daten exportieren und importieren
-- Verfügbar auf Deutsch, Englisch, Französisch und Spanisch
+- Verfügbar auf Deutsch, Englisch, Französisch, Niederländisch und Spanisch
 
 ## Preise
 
