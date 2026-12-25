@@ -10,7 +10,7 @@
     // Les anciennes adresses portaient la langue en paramètre : /privacy.html?lang=en → /en/privacy/.
     (function () {
       var lang = new URLSearchParams(window.location.search).get('lang');
-      var prefix = ['en', 'es', 'de'].indexOf(lang) === -1 ? '' : '/' + lang;
+      var prefix = ['en', 'es', 'de', 'nl'].indexOf(lang) === -1 ? '' : '/' + lang;
       window.location.replace(prefix + {{ page.redirect_path | jsonify }} + window.location.hash);
     })();
   </script>

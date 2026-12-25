@@ -43,7 +43,7 @@ fr:
     alt3: "Fiche livre complète Book Nova - organisez votre collection avec informations et notes"
     alt4: "Gestion des prêts de livres Book Nova - suivez vos livres prêtés avec rappels automatiques"
     alt5: "Défis de lecture et badges Book Nova - gamification pour motiver vos lectures"
-    alt6: "Paramètres multilingues Book Nova - application disponible en français, anglais, espagnol et allemand"
+    alt6: "Paramètres multilingues Book Nova - application disponible en français, anglais, espagnol, allemand et néerlandais"
   reviews:
     kicker: "App Store et Google Play"
     title: "Nos notes sur les stores"
@@ -155,11 +155,12 @@ fr:
       Partagez vos badges sur les réseaux sociaux !
     q4: "L'application est-elle disponible en plusieurs langues ?"
     a4: |-
-      Oui, Book Nova est proposée en 4 langues :
+      Oui, Book Nova est proposée en 5 langues :
       - Français 🇫🇷
       - Anglais 🇬🇧
       - Espagnol 🇪🇸
       - Allemand 🇩🇪
+      - Néerlandais 🇳🇱
 
       Vous pouvez aussi définir la langue de chaque livre pour un meilleur suivi.
     q5: "Comment fonctionne la visualisation de la pile de livres ?"
@@ -402,7 +403,7 @@ fr:
     badgesLegendaryDesc: "Solar System, Galaxy Challenge, Universe Challenge"
     badgesShare: "Partagez vos badges sur les réseaux sociaux !"
     # FAQ #4 - Languages translations
-    languagesIntro: "Oui, BookNova est proposée en 4 langues :"
+    languagesIntro: "Oui, BookNova est proposée en 5 langues :"
     languageFrench: "Français"
     languageEnglish: "English"
     languageSpanish: "Español"
@@ -714,7 +715,7 @@ fr:
         - "Pour signaler un contenu illicite, contester une décision, ou pour les autorités : book-nova@outlook.fr."
         - "En cas de menace pour la vie ou la sécurité de quelqu'un, appelez le 17 ou le 112."
         - "Pour signaler un contenu illicite aux autorités françaises : Pharos, sur internet-signalement.gouv.fr."
-        - "Nous répondons en français, en anglais, en espagnol et en allemand."
+        - "Nous répondons en français, en anglais, en espagnol, en allemand et en néerlandais."
     links:
       title: "Pour aller plus loin"
     lastUpdated: "Dernière mise à jour : 22/12/2026"
@@ -1058,7 +1059,7 @@ en:
     alt3: "Full book page in Book Nova - organize your collection with details and notes"
     alt4: "Book loans in Book Nova - keep track of the books you lend, with automatic reminders"
     alt5: "Reading challenges and badges in Book Nova - a playful way to keep reading"
-    alt6: "Language settings in Book Nova - the app is available in French, English, Spanish and German"
+    alt6: "Language settings in Book Nova - the app is available in French, English, Spanish, German and Dutch"
   reviews:
     kicker: "App Store and Google Play"
     title: "How readers rate us"
@@ -1170,11 +1171,12 @@ en:
       Share your badges on social media!
     q4: "Is the app available in multiple languages?"
     a4: |-
-      Yes, Book Nova currently supports 4 languages:
+      Yes, Book Nova currently supports 5 languages:
       - French 🇫🇷
       - English 🇬🇧
       - Spanish 🇪🇸
       - German 🇩🇪
+      - Dutch 🇳🇱
 
       You can also tag each book with its language for better tracking.
     q5: "How does the book stack visualization work?"
@@ -1417,7 +1419,7 @@ en:
     badgesLegendaryDesc: "Solar System, Galaxy Challenge, Universe Challenge"
     badgesShare: "Share your badges on social media!"
     # FAQ #4 - Languages translations
-    languagesIntro: "Yes, BookNova is available in 4 languages:"
+    languagesIntro: "Yes, BookNova is available in 5 languages:"
     languageFrench: "Français"
     languageEnglish: "English"
     languageSpanish: "Español"
@@ -1729,7 +1731,7 @@ en:
         - "To report illegal content, dispute a decision, or for the authorities: book-nova@outlook.fr."
         - "If someone's life or safety is under threat, call 112 (or 17 in France)."
         - "To report illegal content to the French authorities: Pharos, at internet-signalement.gouv.fr."
-        - "We reply in French, English, Spanish and German."
+        - "We reply in French, English, Spanish, German and Dutch."
     links:
       title: "Learn more"
     lastUpdated: "Last updated: 22/12/2026"
@@ -2072,7 +2074,7 @@ es:
     alt3: "Ficha completa de un libro en Book Nova - organiza tu colección con información y notas"
     alt4: "Préstamos de libros en Book Nova - controla los libros que prestas, con recordatorios automáticos"
     alt5: "Retos de lectura e insignias en Book Nova - una forma divertida de motivarte a leer"
-    alt6: "Ajustes de idioma en Book Nova - la app está disponible en francés, inglés, español y alemán"
+    alt6: "Ajustes de idioma en Book Nova - la app está disponible en francés, inglés, español, alemán y neerlandés"
   reviews:
     kicker: "App Store y Google Play"
     title: "Cómo nos puntúan en las tiendas"
@@ -2184,11 +2186,12 @@ es:
       ¡Comparte tus insignias en redes sociales!
     q4: "¿La aplicación está disponible en varios idiomas?"
     a4: |-
-      Sí, Book Nova está disponible en 4 idiomas:
+      Sí, Book Nova está disponible en 5 idiomas:
       - Francés 🇫🇷
       - Inglés 🇬🇧
       - Español 🇪🇸
       - Alemán 🇩🇪
+      - Neerlandés 🇳🇱
 
       También puedes indicar el idioma de cada libro para un mejor seguimiento.
     q5: "¿Cómo funciona la visualización de la pila de libros?"
@@ -2431,7 +2434,7 @@ es:
     badgesLegendaryDesc: "Solar System, Galaxy Challenge, Universe Challenge"
     badgesShare: "¡Comparte tus insignias en las redes sociales!"
     # FAQ #4 - Languages translations
-    languagesIntro: "Sí, BookNova está disponible en 4 idiomas:"
+    languagesIntro: "Sí, BookNova está disponible en 5 idiomas:"
     languageFrench: "Français"
     languageEnglish: "English"
     languageSpanish: "Español"
@@ -2743,7 +2746,7 @@ es:
         - "Para denunciar un contenido ilegal, impugnar una decisión o para las autoridades: book-nova@outlook.fr."
         - "Si la vida o la seguridad de alguien está amenazada, llama al 112 (o al 17 en Francia)."
         - "Para denunciar un contenido ilegal ante las autoridades francesas: Pharos, en internet-signalement.gouv.fr."
-        - "Respondemos en francés, inglés, español y alemán."
+        - "Respondemos en francés, inglés, español, alemán y neerlandés."
     links:
       title: "Para saber más"
     lastUpdated: "Última actualización: 22/12/2026"
@@ -3086,7 +3089,7 @@ de:
     alt3: "Detailansicht eines Buchs in Book Nova mit allen Angaben und Notizen"
     alt4: "Verliehene Bücher in Book Nova mit automatischen Erinnerungen"
     alt5: "Lese-Challenges und Medaillen in Book Nova"
-    alt6: "Einstellungen in Book Nova: Die App gibt es auf Deutsch, Englisch, Französisch und Spanisch"
+    alt6: "Einstellungen in Book Nova: Die App gibt es auf Deutsch, Englisch, Französisch, Niederländisch und Spanisch"
   reviews:
     kicker: "Aus App Store und Google Play"
     title: "Unsere Bewertungen in den Stores"
@@ -3198,10 +3201,11 @@ de:
       Teile deine Medaillen in den sozialen Netzwerken!
     q4: "Gibt es die App in mehreren Sprachen?"
     a4: |-
-      Ja, Book Nova gibt es in 4 Sprachen:
+      Ja, Book Nova gibt es in 5 Sprachen:
       - Deutsch 🇩🇪
       - Englisch 🇬🇧
       - Französisch 🇫🇷
+      - Niederländisch 🇳🇱
       - Spanisch 🇪🇸
 
       Du kannst auch zu jedem Buch angeben, in welcher Sprache du es liest.
@@ -3445,7 +3449,7 @@ de:
     badgesLegendaryDesc: "Sonnensystem, Galaxis, Universum"
     badgesShare: "Teile deine Medaillen in den sozialen Netzwerken!"
     # FAQ #4 - Languages translations
-    languagesIntro: "Ja, Book Nova gibt es auf Deutsch und in 3 weiteren Sprachen:"
+    languagesIntro: "Ja, Book Nova gibt es auf Deutsch und in 4 weiteren Sprachen:"
     languageFrench: "Französisch"
     languageEnglish: "Englisch"
     languageSpanish: "Spanisch"
@@ -3755,7 +3759,7 @@ de:
         - "Wenn du einen rechtswidrigen Inhalt melden oder einer Entscheidung widersprechen möchtest, schreib uns an book-nova@outlook.fr. Diese Adresse gilt auch für Behörden."
         - "Ist das Leben oder die Sicherheit einer Person in Gefahr, wähle den Notruf 112."
         - "Rechtswidrige Inhalte kannst du auch bei der Polizei anzeigen: in Deutschland zum Beispiel über die Onlinewache deines Bundeslands, in Frankreich über Pharos (internet-signalement.gouv.fr)."
-        - "Wir antworten auf Deutsch, Englisch, Französisch und Spanisch."
+        - "Wir antworten auf Deutsch, Englisch, Französisch, Niederländisch und Spanisch."
     links:
       title: "Mehr dazu"
     lastUpdated: "Zuletzt aktualisiert: 22.12.2026"
@@ -4053,3 +4057,1016 @@ de:
     dismiss: "Schließen"
   scrollTop:
     label: "Nach oben"
+nl:
+  nav:
+    home: "Home"
+    features: "Functies"
+    download: "Downloaden"
+    contact: "Contact"
+    about: "Over ons"
+    privacy: "Privacy"
+    terms: "Voorwaarden"
+    support: "Support"
+  hero:
+    tagline: "Lezen is meten. (In giraffen.)"
+    title: "Hoe hoog is jouw boekenstapel?"
+    seoSubtitle: "De speelse app om je boeken bij te houden, voor iOS en Android"
+    subtitle: "Elk boek dat je uitleest, komt op je stapel. Die groeit eerst een chihuahua boven het hoofd, dan een flamingo en op een dag… jou."
+    app_store: "App Store"
+    google_play: "Google Play"
+  features:
+    title: "Je hele boekenkast op zak"
+    subtitle: "Zes functies die je aan het lezen houden en orde scheppen in je boeken."
+    library:
+      title: "Slim geordend"
+      description: "Scan je boeken, sorteer ze zoals jij wilt en zie tot op de millimeter hoe hoog je stapel is."
+    badges:
+      title: "Medailles en voortgang"
+      description: "Uitdagingen die je verleiden tot nog een boek, of tot een heel nieuw genre."
+    tracking:
+      title: "Leestracker"
+      description: "Houd bij hoe ver je bent en vier elke pagina die je omslaat."
+    loans:
+      title: "Boeken uitlenen"
+      description: "Nooit meer een boek kwijt: je ziet precies wat je hebt uitgeleend en krijgt automatisch een herinnering."
+    discover:
+      title: "Ontdekken"
+      description: "Vind je volgende boek dankzij de aanbevelingen van de community."
+    stats:
+      title: "Uitgebreide statistieken"
+      description: "Zie hoe je groeit als lezer en ontdek je leesgewoontes."
+  screenshots:
+    title: "Een kijkje in de app"
+    alt1: "Book Nova, de app voor je persoonlijke boekenkast: overzicht met je leesvoortgang"
+    alt2: "Uitgebreide leesstatistieken in Book Nova: je leesgewoontes en doelen in één oogopslag"
+    alt3: "De pagina van een boek in Book Nova, met alle gegevens en notities"
+    alt4: "Uitgeleende boeken in Book Nova, met automatische herinneringen"
+    alt5: "Leesuitdagingen en medailles in Book Nova, een speelse manier om te blijven lezen"
+    alt6: "Taalinstellingen in Book Nova: de app is er in het Nederlands, Duits, Engels, Frans en Spaans"
+  reviews:
+    kicker: "App Store en Google Play"
+    title: "Wat lezers van Book Nova vinden"
+    subtitle: "Officiële beoordelingen en fragmenten uit echte recensies in de App Store en op Google Play, in het oorspronkelijke Frans."
+    appStore: "App Store"
+    googlePlay: "Google Play"
+    ratingsLabel: "beoordelingen"
+    seeStore: "In de store bekijken"
+    snapshot: "Stand van de beoordelingen op 22 december 2026. Fragmenten uit openbare recensies, soms ingekort."
+  story:
+    title: "Wie zit er achter Book Nova?"
+    p1: "Een stel. Een gedeelde liefde voor lezen. En een tikje gek idee: onze gelezen boeken opstapelen tot de stapel net zo hoog is als wij."
+    p2: "Geen start-up, geen investeerders. Gewoon twee boekenwurmen en de app die ze zelf altijd hadden gemist."
+    link: "Lees ons verhaal"
+  cta:
+    title: "Zin om te beginnen?"
+    subtitle: "Download Book Nova en zie je stapel groeien."
+    contactPrompt: "Hulp nodig?"
+    contactLink: "Neem contact op"
+    showStoreLinks: "Naar de downloadlinks"
+    appStoreLead: "Download in de"
+    googlePlayLead: "Ontdek het op"
+  storeModal:
+    title: "Binnenkort beschikbaar"
+    message: "De Android-versie komt er heel snel aan. Nog even geduld!"
+    close: "Sluiten"
+    betaTitle: "App in bèta"
+    betaMessage: "Je kunt Book Nova op iOS nu al uitproberen via TestFlight. De definitieve versie komt binnenkort in de App Store."
+    betaButton: "Meedoen aan de TestFlight-bèta"
+    betaNote: "Dit is nog een bètaversie: met je feedback help je ons enorm."
+  footer:
+    copyright: "Alle rechten voorbehouden."
+    editor: "Uitgegeven door"
+  footerLinks:
+    contact: "Contact"
+    privacy: "Privacybeleid"
+    terms: "Gebruiksvoorwaarden"
+  languageSwitcher:
+    change: "Taal wijzigen"
+    theme: "Thema"
+    toLight: "Lichte modus inschakelen"
+    toDark: "Donkere modus inschakelen"
+    modeLight: "Licht"
+    modeDark: "Donker"
+  faq:
+    title: "Veelgestelde vragen"
+    q1: "Is Book Nova gratis?"
+    a1: |-
+      Ja, je kunt Book Nova gratis gebruiken, met een paar beperkingen.
+
+      📱 GRATIS VERSIE:
+      - Maximaal 4 nieuwe boeken per dag
+      - In totaal zoveel boeken als je wilt
+      - Maximaal 4 eigen collecties
+      - Maximaal 3 leesnotities in totaal
+      - Een eindoordeel bij elk uitgelezen boek, zonder limiet
+      - Maximaal 3 uitgeleende of geleende boeken tegelijk
+      - Leeskalender
+      - Basismedailles
+
+      💎 PREMIUM-VERSIE:
+      - Elke dag onbeperkt boeken toevoegen
+      - Onbeperkt eigen collecties
+      - Onbeperkt leesnotities
+      - Onbeperkt boeken uitlenen en lenen
+      - Basisstatistieken per maand en per jaar
+      - Uitgebreide statistieken
+      - Alle medailles, ook de Premium-medailles
+
+      De belangrijkste functies blijven gratis!
+    q1_intro: "Ja, je kunt Book Nova gratis gebruiken, met een paar beperkingen."
+    q1_free_title: "Gratis versie"
+    q1_free_limit1: "Maximaal 4 nieuwe boeken per dag"
+    q1_free_limit2: "In totaal zoveel boeken als je wilt"
+    q1_free_limit3: "Maximaal 4 eigen collecties"
+    q1_free_limit4: "Maximaal 3 leesnotities in totaal"
+    q1_free_limit5: "Een eindoordeel bij elk uitgelezen boek, zonder limiet"
+    q1_free_limit6: "Maximaal 3 uitgeleende of geleende boeken tegelijk"
+    q1_free_limit7: "Leeskalender"
+    q1_free_limit8: "Basismedailles"
+    q1_premium_title: "Premium-versie"
+    q1_premium_limit1: "Elke dag onbeperkt boeken toevoegen"
+    q1_premium_limit2: "Onbeperkt eigen collecties"
+    q1_premium_limit3: "Onbeperkt leesnotities"
+    q1_premium_limit4: "Onbeperkt boeken uitlenen en lenen"
+    q1_premium_limit5: "Basisstatistieken per maand en per jaar"
+    q1_premium_limit6: "Uitgebreide statistieken"
+    q1_premium_limit7: "Alle medailles, ook de Premium-medailles"
+    q1_note: "De belangrijkste functies blijven gratis!"
+    q2: "Kan ik bijhouden welke boeken ik heb uitgeleend?"
+    a2: |-
+      Ja! In Book Nova houd je al je uitgeleende en geleende boeken bij:
+      - Leg vast aan wie je een boek uitleent
+      - Voeg boeken toe die je zelf hebt geleend
+      - Krijg een melding als herinnering
+      - Zie wanneer een boek terug moet zijn
+
+      Gratis versie: maximaal 3 uitgeleende of geleende boeken tegelijk.
+      Premium-versie: onbeperkt uitlenen en lenen.
+    q3: "Welke medailles zijn er?"
+    a3: |-
+      Je kunt meer dan 100 verschillende medailles ontgrendelen:
+      - Medailles voor gelezen boeken (1, 5, 10… tot wel 1000!)
+      - Medailles voor de hoogte van je stapel (muis, kat, giraf…)
+      - Medailles voor genres (fictie, biografie, sciencefiction…)
+      - Speciale medailles (nachtuil, vroege vogel…)
+      - Legendarische uitdagingen (zonnestelsel, sterrenstelsel, universum)
+
+      Deel je medailles op sociale media!
+    q4: "Is de app er in meerdere talen?"
+    a4: |-
+      Ja, Book Nova is er in 5 talen:
+      - Nederlands 🇳🇱
+      - Duits 🇩🇪
+      - Engels 🇬🇧
+      - Frans 🇫🇷
+      - Spaans 🇪🇸
+
+      Je kunt ook bij elk boek aangeven in welke taal je het leest.
+    q5: "Hoe werkt de boekenstapel?"
+    a5: |-
+      Book Nova telt de dikte van al je gelezen boeken bij elkaar op en vergelijkt de hoogte van je stapel met dingen die je kent:
+
+      📏 Bijvoorbeeld:
+      - 0,5 cm → zo hoog als een mier 🐜
+      - 20 cm → een zittende kat 🐈
+      - Jouw lengte → net zo hoog als jij! 👤
+      - 3 m → een giraf 🦒
+
+      Bij bijna elke mijlpaal hoort een medaille: hoe meer je leest, hoe hoger je stapel!
+    q6: "Kan ik mijn boekenkast exporteren?"
+    a6: |-
+      Ja!
+      Je kunt al je gegevens exporteren en weer importeren.
+    exportAvailable: "Ja!"
+    exportAvailableDesc: "Je kunt al je gegevens exporteren en importeren."
+    exportWhatTitle: "Dit wordt geëxporteerd:"
+    exportBooks: "Al je boeken"
+    exportBadges: "Je medailles"
+    exportLoans: "Je uitgeleende boeken"
+    exportBorrows: "Je geleende boeken"
+    exportHowTitle: "Hoe doe je dat?"
+    exportExportTitle: "Exporteren"
+    exportStep1: "Ga naar Instellingen en tik op “Mijn gegevens overzetten”"
+    exportStep2: "Tik op “Back-up maken”"
+    exportStep3: "De app maakt een JSON-bestand: bewaar dat goed"
+    exportImportTitle: "Importeren"
+    importStep1: "Ga naar Instellingen en tik op “Mijn gegevens overzetten”"
+    importStep2: "Tik op “Gegevens herstellen”"
+    importStep3: "Kies je bestand"
+    importModesTitle: "Importeren kan op twee manieren:"
+    importReplace: "Alles vervangen"
+    importReplaceDesc: "wist de bestaande gegevens"
+    importMerge: "Samenvoegen"
+    importMergeDesc: "voegt alleen toe wat ontbreekt"
+    autoBackupTitle: "Automatische back-up"
+    autoBackupDesc: "De app maakt elke week automatisch een back-up op je apparaat."
+    exportShare: "Je leesmedailles delen op sociale media"
+    exportLocal: "Al je gegevens lokaal op je apparaat bewaren"
+    q7: "Heb ik een internetverbinding nodig?"
+    a7: |-
+      Internet heb je alleen nodig om:
+      - ISBN-barcodes te scannen (de app zoekt de gegevens automatisch op)
+      - zelf een boek te zoeken via ISBNdb
+      - de pagina Ontdekken te bekijken
+      - Premium te kopen
+
+      Al het andere (boekenkast, statistieken, medailles, leenboeken) werkt gewoon offline.
+      Tip: ook zonder internet kun je zelf een boek toevoegen, als je de gegevens kent (titel, aantal pagina’s enzovoort).
+    q8: "Hoe zeg ik mijn gratis proefperiode op?"
+    a8: |-
+      📱 Op Android:
+      1. Open de Google Play-app
+      2. Tik rechtsboven op je profielicoon
+      3. Kies Betalingen en abonnementen > Abonnementen
+      4. Zoek Book Nova in de lijst
+      5. Tik op “Abonnement opzeggen”
+      6. Volg de instructies om te bevestigen
+
+      Let op: je houdt de Premium-functies tot het einde van je proefperiode.
+
+      🍎 Op iOS (iPhone/iPad):
+      1. Open de app Instellingen op je apparaat
+      2. Tik bovenaan op je naam
+      3. Kies Abonnementen
+      4. Zoek Book Nova in de lijst
+      5. Tik op de knop om op te zeggen, bijvoorbeeld “Zeg gratis proefperiode op” of “Annuleer abonnement”
+      6. Bevestig de opzegging
+
+      Let op: je houdt de Premium-functies tot het einde van je proefperiode.
+
+      ⚠️ Belangrijk: zeg minstens 24 uur voor het einde van je proefperiode op. Dan betaal je niets.
+    q8_intro: "Je kunt je gratis proefperiode rechtstreeks in je store opzeggen."
+    q8_android_title: "Op Android"
+    q8_android_step1: "Open de Google Play-app"
+    q8_android_step2: "Tik rechtsboven op je profielicoon"
+    q8_android_step3: "Kies Betalingen en abonnementen > Abonnementen"
+    q8_android_step4: "Zoek Book Nova in de lijst"
+    q8_android_step5: "Tik op “Abonnement opzeggen”"
+    q8_android_step6: "Volg de instructies om te bevestigen"
+    q8_ios_title: "Op iOS (iPhone/iPad)"
+    q8_ios_step1: "Open de app Instellingen op je apparaat"
+    q8_ios_step2: "Tik bovenaan op je naam"
+    q8_ios_step3: "Kies Abonnementen"
+    q8_ios_step4: "Zoek Book Nova in de lijst"
+    q8_ios_step5: "Tik op de knop om op te zeggen, bijvoorbeeld “Zeg gratis proefperiode op” of “Annuleer abonnement”"
+    q8_ios_step6: "Bevestig de opzegging"
+    q8_note_label: "Let op:"
+    q8_note: "je houdt de Premium-functies tot het einde van je proefperiode."
+    q8_warning_label: "Belangrijk:"
+    q8_warning: "zeg minstens 24 uur voor het einde van je proefperiode op. Dan betaal je niets."
+    q9: "Hoe zeg ik mijn Premium-abonnement op?"
+    a9: |-
+      Je Premium-abonnement zeg je op dezelfde manier op als je proefperiode:
+
+      📱 Op Android:
+      1. Open de Google Play-app
+      2. Tik rechtsboven op je profielicoon
+      3. Kies Betalingen en abonnementen > Abonnementen
+      4. Zoek Book Nova in de lijst
+      5. Tik op “Abonnement opzeggen”
+      6. Bevestig de opzegging
+
+      🍎 Op iOS (iPhone/iPad):
+      1. Open de app Instellingen op je apparaat
+      2. Tik bovenaan op je naam
+      3. Kies Abonnementen
+      4. Zoek Book Nova in de lijst
+      5. Tik op “Annuleer abonnement” of “Zeg abonnement op”
+      6. Bevestig de opzegging
+
+      💡 Goed om te weten: je houdt de Premium-functies tot het einde van de lopende betaalperiode. Wat je al hebt betaald, krijg je niet automatisch terug: een terugbetaling vraag je aan bij Apple of Google.
+    q9_intro: "Je Premium-abonnement zeg je op dezelfde manier op als je proefperiode:"
+    q9_android_title: "Op Android"
+    q9_android_step1: "Open de Google Play-app"
+    q9_android_step2: "Tik rechtsboven op je profielicoon"
+    q9_android_step3: "Kies Betalingen en abonnementen > Abonnementen"
+    q9_android_step4: "Zoek Book Nova in de lijst"
+    q9_android_step5: "Tik op “Abonnement opzeggen”"
+    q9_android_step6: "Bevestig de opzegging"
+    q9_ios_title: "Op iOS (iPhone/iPad)"
+    q9_ios_step1: "Open de app Instellingen op je apparaat"
+    q9_ios_step2: "Tik bovenaan op je naam"
+    q9_ios_step3: "Kies Abonnementen"
+    q9_ios_step4: "Zoek Book Nova in de lijst"
+    q9_ios_step5: "Tik op “Annuleer abonnement” of “Zeg abonnement op”"
+    q9_ios_step6: "Bevestig de opzegging"
+    q9_note_label: "Goed om te weten:"
+    q9_note: "je houdt de Premium-functies tot het einde van de lopende betaalperiode. Wat je al hebt betaald, krijg je niet automatisch terug: een terugbetaling vraag je aan bij Apple of Google."
+    q10: "Wat vind ik op de pagina Ontdekken?"
+    a10: |-
+      Op de pagina Ontdekken vind je persoonlijke boekentips op basis van wat je leest en mooi vindt.
+
+      📱 GRATIS VERSIE:
+      - 20 aanbevelingen per genre
+      - Suggesties op basis van je favoriete genres en hun hashtags
+
+      💎 PREMIUM-VERSIE:
+      - 150 aanbevelingen per genre
+
+      📡 Hiervoor heb je een internetverbinding nodig.
+    q10_intro: "Op de pagina Ontdekken vind je persoonlijke boekentips op basis van wat je leest en mooi vindt."
+    q10_free_title: "Gratis versie"
+    q10_free_item1: "20 aanbevelingen per genre"
+    q10_free_item2: "Suggesties op basis van je favoriete genres en hun hashtags"
+    q10_premium_title: "Premium-versie"
+    q10_premium_item1: "150 aanbevelingen per genre"
+    q10_online_label: "Let op:"
+    q10_online: "hiervoor heb je een internetverbinding nodig."
+    q11: "Hoe wordt de hoogte van mijn stapel berekend?"
+    a11_title: "Een schatting"
+    a11_intro: "Book Nova berekent de dikte van elk boek op basis van het aantal pagina’s:"
+    a11_type1: "Romans en gewone boeken"
+    a11_type2: "Manga"
+    a11_type3: "Strips en comics"
+    a11_perPage: "per pagina"
+    a11_calibration: "Die waarden zijn afgestemd op echte metingen, zodat de schatting zo goed mogelijk klopt."
+    a11_why_title: "Waarom meet ik soms iets anders?"
+    a11_why_intro: "Elk boek is uniek! Hoe dik het echt is, hangt af van:"
+    a11_factor1: "De papiersoort (dundruk, offset, gecoat…)"
+    a11_factor2: "Het soort cover (paperback of hardcover)"
+    a11_factor3: "De bindwijze (gelijmd, genaaid…)"
+    a11_factor4: "De uitgever en de editie"
+    a11_tip_title: "Wil je het heel precies weten?"
+    a11_tip_intro: "Je kunt elk boek zelf nameten en de dikte aanpassen:"
+    a11_step1: "Open het boek in je boekenkast"
+    a11_step2: "Tik op “Boek bewerken”"
+    a11_step3: "Pas de dikte aan"
+    a11_tip_conclusion: "Daarna klopt je stapel precies met je eigen metingen! 📚"
+    q12: "Hoe verwijder ik mijn gegevens?"
+    deleteDataOwnership: "Jouw gegevens zijn van jou"
+    deleteDataOwnershipDesc: "Voor Book Nova heb je geen account nodig. Je boeken, instellingen en medailles staan op je telefoon. Dit gaat naar onze servers in Europa: wat je zelf wilt delen (statistieken, recensies) en een paar technische gegevens (voor meldingen en om boeken te zoeken). Daarnaast gaan er gebruiksgegevens, foutrapporten en gegevens waarmee we het effect van onze advertenties meten naar onze dienstverleners, wat je ook hebt ingesteld. Meer daarover lees je in het privacybeleid."
+    deleteHowTitle: "Je gegevens verwijderen"
+    deleteHowIntro: "Als je de app verwijdert, worden de gegevens op je telefoon automatisch en definitief gewist, maar niet wat je al hebt gedeeld (zie hieronder). Dit verdwijnt van je telefoon:"
+    deleteBooks: "Je boeken"
+    deleteBadges: "Je medailles"
+    deleteLoans: "Uitgeleende en geleende boeken"
+    deletePrefs: "Instellingen"
+    deleteBackups: "Lokale back-ups"
+    deleteSharedTitle: "Gedeelde gegevens (statistieken)"
+    deleteSharedIntro: "Heb je in de instellingen “Bijdragen aan de statistieken” ingeschakeld? Dan worden deze gegevens gedeeld, zonder je naam:"
+    deleteShared1: "Per boek, zonder identificatiecode: titel, auteur, ISBN, cover, samenvatting, taal, aantal pagina’s, beoordeling (sterren), categorieën, hashtags en de totale aantallen lezers en beoordelingen (voor de pagina Ontdekken), plus het aantal lezers per leesstatus en het aantal favorieten"
+    deleteShared2: "Per apparaat, onder de apparaat-ID: het aantal boeken in je boekenkast, het aantal uitgelezen boeken, het aantal boeken per genre, je laatste activiteit en de datum waarop je de introductie in de app hebt afgerond"
+    deleteAnonymous: "Zonder je naam"
+    deleteNotLinked: "Willekeurige apparaat-ID, die ook je supportnummer is"
+    deleteForRecos: "Voor de aanbevelingen"
+    deleteStopSharing: "Zo stop je met delen:"
+    deleteStopSharingDesc: "Schakel “Bijdragen aan de statistieken” uit bij Instellingen > Gegevens en privacy voordat je de app verwijdert: daarmee tellen ook je leesstatussen en favorieten niet meer mee. Je gepubliceerde recensies blijven online: trek die eerst in bij Instellingen > Gegevens en privacy > Mijn recensies."
+    deleteRequestDeletion: "Zo laat je de cijfers verwijderen die aan je apparaat gekoppeld zijn:"
+    deleteRequestDeletionDesc: "Mail ons op book-nova@outlook.fr en vermeld je supportnummer (dat vind je bij Instellingen → Support)."
+    deleteBeforeUninstall: "Voor je de app verwijdert"
+    deleteBeforeUninstallDesc: "Exporteer eerst je gegevens als je ze wilt bewaren:"
+    deleteKeepFile: "Bewaar het JSON-bestand, dan kun je het later weer importeren."
+    # FAQ #1 - Additional translations
+    freeVersion: "GRATIS VERSIE"
+    premiumVersion: "PREMIUM-VERSIE"
+    free1: "Maximaal 4 nieuwe boeken per dag"
+    free1b: "In totaal zoveel boeken als je wilt"
+    free2: "Maximaal 3 uitgeleende of geleende boeken tegelijk"
+    free3: "Uitgebreide leeskalender"
+    free4: "Zonnestelsel-challenge"
+    free5: "Alle basismedailles"
+    free6: "Ontdekken: 20 aanbevelingen per genre"
+    premium1: "Elke dag onbeperkt boeken toevoegen"
+    premium2: "Onbeperkt boeken uitlenen en lenen"
+    premium3: "Leesstatistieken per maand en per jaar"
+    premium6: "Uitgebreide statistieken (categorie, taal, formaat…)"
+    premium4: "Exclusieve challenges (Sterrenstelsel en Universum)"
+    premium5: "Alle medailles, ook de Premium-medailles"
+    premium7: "Ontdekken: 150 aanbevelingen per genre"
+    mainFeaturesNote: "De belangrijkste functies blijven gratis!"
+    # FAQ #2 - Loans translations
+    loansOut: "UITGELEEND"
+    loansOutDesc: "Boeken die je uitleent:"
+    loansOut1: "Leg vast aan wie je ze uitleent"
+    loansOut2: "Vul in wanneer je ze terugverwacht"
+    loansOut3: "Krijg een melding als herinnering"
+    loansIn: "GELEEND"
+    loansInDesc: "Boeken die je leent:"
+    loansIn1: "Leg vast van wie je ze leent"
+    loansIn2: "Zie wanneer ze terug moeten zijn"
+    loansIn3: "Houd makkelijk bij wat je hebt geleend"
+    loansLimits: "Limieten:"
+    loansLimitsFree: "Gratis versie: maximaal 3 uitgeleende of geleende boeken tegelijk."
+    loansLimitsPremium: "Premium-versie: onbeperkt uitlenen en lenen."
+    # FAQ #3 - Badges translations
+    badgesIntro: "Je kunt meer dan 100 verschillende medailles ontgrendelen:"
+    badgesReading: "Medailles voor gelezen boeken"
+    badgesReadingDesc: "1, 5, 10… tot wel 1000 boeken!"
+    badgesGoals: "Medailles voor de stapelhoogte"
+    badgesGoalsDesc: "Hoogte van je stapel: muis, kat, giraf…"
+    badgesGenres: "Medailles voor genres"
+    badgesGenresDesc: "Fictie, biografie, sciencefiction…"
+    badgesSpecial: "Speciale medailles"
+    badgesSpecialDesc: "Nachtuil, vroege vogel…"
+    badgesLegendary: "Legendarische uitdagingen"
+    badgesLegendaryDesc: "Zonnestelsel, sterrenstelsel, universum"
+    badgesShare: "Deel je medailles op sociale media!"
+    # FAQ #4 - Languages translations
+    languagesIntro: "Ja, Book Nova is er in het Nederlands, het Duits en nog 3 talen:"
+    languageFrench: "Frans"
+    languageEnglish: "Engels"
+    languageSpanish: "Spaans"
+    languagesBookTip: "Je kunt ook bij elk boek aangeven in welke taal je het leest."
+    # FAQ #5 - Stack translations
+    stackIntro: "Book Nova telt de dikte van al je gelezen boeken bij elkaar op en vergelijkt de hoogte van je stapel met dingen die je kent:"
+    stack1: "0,5 cm"
+    stack1Desc: "Zo hoog als een mier"
+    stack2: "20 cm"
+    stack2Desc: "Een zittende kat"
+    stack3: "Jouw lengte"
+    stack3Desc: "Net zo hoog als jij!"
+    stack4: "3 m"
+    stack4Desc: "Een giraf"
+    stackBadges: "Elke mijlpaal levert je een eigen medaille op: hoe meer je leest, hoe hoger je stapel!"
+    # FAQ #6 - Export translations
+    exportNotAvailable: "Nog niet beschikbaar"
+    exportNotAvailableDesc: "Je hele boekenkast exporteren kan nog niet."
+    exportCurrently: "Dit kan nu al:"
+    # FAQ #7 - Offline translations
+    offlineNeedsInternet: "MET INTERNET"
+    offlineNeed1: "ISBN-barcodes scannen (automatisch opzoeken)"
+    offlineNeed2: "Een boek zoeken via ISBNdb"
+    offlineNeed3: "Premium kopen"
+    offlineNeed4: "De pagina Ontdekken bekijken"
+    offlineWorks: "ZONDER INTERNET"
+    offlineWork1: "Je hele boekenkast"
+    offlineWork2: "Leesstatistieken"
+    offlineWork3: "Medailles en uitdagingen"
+    offlineWork4: "Uitgeleende en geleende boeken"
+    offlineTipTitle: "Tip:"
+    offlineTipDesc: "ook zonder internet kun je zelf een boek toevoegen, als je de gegevens kent (titel, aantal pagina’s enzovoort)."
+    # FAQ #8 - Trial translations
+    trialImportant: "Belangrijk:"
+    trialWarning: "zeg minstens 24 uur voor het einde van je proefperiode op. Dan betaal je niets."
+    trialOnceTitle: "Goed om te weten:"
+    trialOnceDesc: "de gratis proefperiode van 7 dagen kun je maar één keer gebruiken per Apple- of Google-account."
+    # FAQ #10 - Discover page translations
+    discoverIntro: "Op de pagina Ontdekken vind je persoonlijke boekentips op basis van wat je leest en mooi vindt."
+    discoverFree1: "20 aanbevelingen per genre"
+    discoverFree2: "Suggesties op basis van je favoriete genres en hun hashtags"
+    discoverPremium1: "150 aanbevelingen per genre"
+    discoverPremium2: "Suggesties op basis van je favoriete genres en hun hashtags"
+    discoverNote: "Voor de aanbevelingen heb je een internetverbinding nodig."
+  notFound:
+    title: "Pagina niet gevonden"
+    message: "Deze bladzijde lijkt uit het boek gevallen: we kunnen de pagina die je zoekt niet vinden."
+    cta: "Terug naar de homepage"
+  privacyPage:
+    title: "Privacybeleid"
+    intro:
+      title: "Inleiding"
+      content: "Welkom bij het privacybeleid van Book Nova. We vinden de bescherming van je privacy heel belangrijk. De app bewaart de meeste van je gegevens op je apparaat. Als je de instelling “Bijdragen aan de statistieken” hebt ingeschakeld (Instellingen > Gegevens en privacy), worden sommige gegevens via Firebase (Google Cloud) gedeeld, zonder je naam, onder meer om je boeken te kunnen aanbevelen. Andere diensten ontvangen gegevens ongeacht deze instelling: die diensten staan onder “Delen van gegevens”. Een recensie wordt alleen gepubliceerd als je die zelf schrijft en verstuurt: zie “Openbare recensies en recensieaccount”."
+    dataLocal:
+      title: "Gegevens die op je apparaat worden bewaard"
+      intro: "Deze gegevens zijn op je apparaat ook offline beschikbaar:"
+      items:
+        - "Persoonlijke boekenkast: titels, auteurs, aantal pagina’s, covers, beschrijvingen, leesvoortgang, leesnotities en je eindoordeel (als je “Bijdragen aan de statistieken” hebt ingeschakeld, wordt een deel van de boekgegevens gedeeld, zie verderop)."
+        - "Persoonlijke instellingen: je lengte (niet verplicht, alleen gebruikt voor de speelse vergelijking met je boekenstapel, nooit gesynchroniseerd), eenheid (cm/m), maatsysteem (metrisch/imperiaal), avatar, talen waarin je graag leest, favoriete genres, voorkeur voor luisterboeken"
+        - "Uitdagingen en medailles: gekozen uitdaging (zonnestelsel/sterrenstelsel/universum), ontgrendelde medailles en voortgang"
+        - "Leenboeken: uitgeleende en geleende boeken, met datums en contacten"
+        - "Weergave: taal van de app (NL/DE/EN/ES/FR), thema (licht/donker), weergave van je boekenkast"
+        - "Apparaat-ID: een willekeurige code die de app op je apparaat aanmaakt en die ook je supportnummer is"
+      note: "Als er gegevens worden gedeeld, gebeurt dat zonder je naam."
+    usage:
+      title: "Opslag en verwerking"
+      items:
+        - "Lokale opslag: de gegevens worden bewaard in AsyncStorage en SecureStore, zodat je er ook offline bij kunt."
+        - "Delen: als je “Bijdragen aan de statistieken” hebt ingeschakeld, stuurt de app de gegevens die in het volgende onderdeel staan naar Firebase."
+        - "Hosting: de Firebase-gegevens (Firestore en serverfuncties) staan in de Europese Unie."
+    sync:
+      title: "Wat je deelt met “Bijdragen aan de statistieken”"
+      intro: "Deze gegevens worden alleen verstuurd als je de instelling “Bijdragen aan de statistieken” hebt ingeschakeld (Instellingen > Gegevens en privacy). Ze worden zonder je naam gedeeld:"
+      items:
+        - "Voor elk uitgelezen boek met een ISBN (behalve boeken met een eigen coverfoto), zonder identificatiecode, zichtbaar voor alle gebruikers op de pagina Ontdekken, hoogstens één keer per week: titel, auteur, ISBN, cover, samenvatting, taal, aantal pagina’s, beoordeling (sterren), categorieën, hashtags en de totale aantallen lezers en beoordelingen."
+        - "Per boek, zonder identificatiecode, hoogstens één keer per dag: het aantal lezers per leesstatus (bezig, gestopt, te lezen, te kopen) en het aantal favorieten."
+        - "Per apparaat, onder de apparaat-ID: het aantal boeken in je boekenkast, het aantal uitgelezen boeken, het aantal boeken per genre (je hele boekenkast, elke maand vastgelegd), je laatste activiteit en de datum waarop je de introductie in de app hebt afgerond."
+      purposesTitle: "Doeleinden van de verwerking:"
+      purposes:
+        - "Aanbevelingen maken op basis van de meest gelezen, populairste en best beoordeelde boeken"
+        - "Bepalen wie een herinnering krijgt (introductie afgerond maar geen boek toegevoegd, of 7 dagen of langer geen activiteit), op basis van het aantal boeken in je boekenkast, je laatste activiteit en de datum waarop je de introductie hebt afgerond"
+        - "Inzicht krijgen in leestrends per genre"
+      retentionTitle: "Bewaartermijn:"
+      retention:
+        - "Zolang het delen is ingeschakeld, en daarna tot je om verwijdering vraagt. Er wordt niets automatisch verwijderd."
+        - "De totale aantallen lezers en beoordelingen per boek blijven bewaard, omdat er geen identificatiecode bij staat. Jouw aandeel in het aantal lezers per leesstatus en in het aantal favorieten wordt verwijderd als je de instelling uitschakelt."
+    api:
+      title: "Boeken zoeken: ISBNdb en Google Books"
+      intro: "Book Nova haalt openbare boekgegevens op als je:"
+      items:
+        - "een ISBN-barcode scant"
+        - "op titel zoekt"
+        - "zelf een ISBN invoert"
+        - "een boekenkast uit een andere app importeert"
+      routesTitle: "Zo verlopen deze zoekopdrachten:"
+      routes:
+        - "Een zoekopdracht op ISBN gaat eerst naar een gedeelde cache en een serverfunctie van onszelf (Firebase, Europese Unie), die zo nodig ISBNdb raadpleegt. Is die route niet beschikbaar of is de gescande code geen geldig ISBN, dan gaat de zoekopdracht rechtstreeks naar ISBNdb."
+        - "Een zoekopdracht op titel gaat ook eerst naar een serverfunctie van onszelf (Firebase, Europese Unie), die ISBNdb raadpleegt. Als die functie niet antwoordt, gaat de zoekopdracht rechtstreeks naar ISBNdb. Om misbruik te voorkomen, telt deze functie de zoekopdrachten per dag aan de hand van een hashwaarde van het begin van het IP-adres. Die teller wordt na twee dagen gewist."
+        - "Als ISBNdb het verzoek weigert of niet antwoordt, schakelt de app over op Google Books."
+      data: "Gegevens die naar ISBNdb gaan: het ISBN, of de zoektekst en de zoektaal."
+      limits: "Gratis versie: maximaal 4 nieuwe boeken per dag. Premium-versie: geen limiet."
+      note: "Als de app overschakelt op Google Books, ontvangt Google Books het ISBN, of de zoektekst en de zoektaal."
+    notifications:
+      title: "Meldingen"
+      intro: "Lokale meldingen, die de app op je apparaat inplant en waarvoor geen internetverbinding nodig is:"
+      items:
+        - "Herinnering aan uitgeleende en geleende boeken"
+        - "Aanmoediging om te lezen (maandelijkse herinnering)"
+        - "Seintje voordat je gratis proefperiode eindigt"
+      remoteTitle: "Pushmeldingen"
+      remote: "Zodra je meldingen toestaat, slaan we in Firebase een token op, samen met de apparaat-ID, het platform, de versie van de app en de taal, of je nu “Bijdragen aan de statistieken” hebt ingeschakeld of niet. We gebruiken dat token voor herinneringen en aankondigingen, die via de dienst Expo worden verstuurd. Om niet te veel herinneringen te sturen, houden we ook bij welke al zijn verstuurd: apparaat-ID, soort herinnering, aantal keer verstuurd en datum van de laatste keer."
+      note: "Lokale meldingen en pushmeldingen schakel je uit in de instellingen van je telefoon."
+    premium:
+      title: "Premium-versie – RevenueCat"
+      intro: "Bij in-app-aankopen beheert RevenueCat je abonnement. We geven deze gegevens door aan RevenueCat:"
+      items:
+        - "Je apparaat-ID: een willekeurige code die de app op je apparaat aanmaakt en die ook je supportnummer is"
+        - "Abonnementsstatus (actief/inactief)"
+        - "Transactiegegevens van de App Store of Google Play"
+        - "Welke variant van het einde van de leesterugblik (zie “Leesterugblik en vragenlijst”) of van het aankoopscherm je te zien hebt gekregen, en welk prijsaanbod geldt in het land van je App Store- of Google Play-account"
+      note: "Book Nova heeft nooit toegang tot je betaalgegevens."
+    messages:
+      title: "Berichten en suggesties"
+      items:
+        - "Contactformulier, per e-mail verstuurd: soort bericht en tekst, e-mailadres en schermafbeeldingen als je die toevoegt, supportnummer, platform, versie en buildnummer van de app, versie van het besturingssysteem."
+        - "Feedback, opgeslagen in Firebase zonder identificatiecode: tekst, platform, versie van de app en van het besturingssysteem, telefoonmodel. Daar hoort ook de vrije tekst bij die je bij sommige vragen van de introductie invult."
+        - "Suggesties voor pictogrammen, opgeslagen in Firebase zonder identificatiecode: tekst, platform en versie van de app."
+    checkIn:
+      title: "Leesterugblik en vragenlijst"
+      intro: "Af en toe laat de app je een leesterugblik zien: “Zo lees jij met Book Nova”. Die wordt op je telefoon berekend en nergens naartoe gestuurd. Daarna kan er een korte vragenlijst volgen. Meedoen is niet verplicht en je kunt elke vraag overslaan."
+      items:
+        - "Als je antwoordt, worden je antwoorden opgeslagen in Firebase (Europese Unie), zonder de apparaat-ID: de gekozen antwoorden, de tekst die je in een vrij veld invult (een andere reden, de naam van een andere app…), het soort terugblik (eerste terugblik, nieuwe uitnodiging, driemaandelijkse terugblik, einde van een proefperiode of abonnement), of je een abonnement hebt, welke variant van de terugblik je te zien hebt gekregen, het platform, de versie van de app, de taal en de verzenddatum."
+        - "Deze antwoorden worden 12 maanden na verzending automatisch gewist."
+        - "Mixpanel ontvangt onder de apparaat-ID dat de terugblik is getoond, welke vragen je hebt beantwoord of overgeslagen, welke antwoorden je hebt gekozen en hoe de terugblik is geëindigd. Mixpanel ontvangt nooit de tekst uit vrije velden."
+        - "Het einde van de terugblik bestaat in twee varianten (een brief van het team of een aanbieding als bedankje), die willekeurig worden toegewezen. Welke variant je te zien hebt gekregen, wordt onder de apparaat-ID opgeslagen bij Mixpanel en RevenueCat, om het effect op de abonnementen te meten."
+      note: "De antwoorden in Firebase bevatten de apparaat-ID niet, maar via de verzenddatum kunnen ze in verband worden gebracht met de metingen van Mixpanel. Ze zijn dus niet anoniem."
+    reviews:
+      title: "Openbare recensies en recensieaccount"
+      intro: "Recensies zijn niet verplicht: alleen wat je zelf schrijft via “Recensie schrijven” en daarna verstuurt, wordt gepubliceerd. Je eindoordeel over een uitgelezen boek blijft privé. Je moet 16 jaar of ouder zijn, of toestemming hebben van een ouder."
+      items:
+        - "Wat er wordt gepubliceerd en zichtbaar is voor iedereen die Book Nova gebruikt: de tekst van je recensie, de spoilerwaarschuwing, de datum van plaatsing en van wijziging, en een willekeurig gekozen pseudoniem (zoals “Uil 4271”). Je naam, je supportnummer en je IP-adres worden niet gepubliceerd."
+        - "Het recensieaccount: als je voor het eerst een recensie plaatst of voor het eerst iets meldt, wordt er een account aangemaakt zonder naam, zonder e-mailadres en zonder wachtwoord. Het wordt beheerd door Firebase Authentication (Google). Die dienst verwerkt in de Verenigde Staten de ID van het account, de datums waarop het is aangemaakt en waarop is ingelogd, en het IP-adres bij het inloggen."
+        - "Bij elke plaatsing stuurt de app ook je supportnummer mee. Daarvan bewaren we alleen een hashwaarde, waaraan we je account herkennen als je ons schrijft en dat nummer vermeldt."
+        - "De automatische controle: bij het plaatsen gaat de tekst van elke recensie naar Google Cloud Natural Language, in Europa. Die dienst spoort beledigende of haatdragende uitlatingen op."
+        - "De gegevens bij je recensieaccount, op onze servers: je pseudoniem, de versie van de regels die je hebt geaccepteerd, de status van elk van je recensies met de reden ervan en, als dat van toepassing is, een schorsing en het aantal meldingen over jou en je recensies. Deze gegevens worden niet automatisch verwijderd."
+        - "Meldingen over recensies: de reden, de toelichting, en de naam en het e-mailadres als de melder die opgeeft, met de leeftijd van diens account en een hashwaarde van het begin van diens IP-adres. Een gemelde of verborgen recensie blijft met deze meldingen in onze moderatielijst staan tot 12 maanden na de laatste activiteit."
+        - "Het logboek van de recensies: bij elke plaatsing, wijziging, verwijdering of terugplaatsing het IP-adres, het protocol, de datum, het soort handeling, de referentie van de recensie en de ID van het account, zonder de tekst. Dit logboek wordt één jaar bewaard."
+        - "Om misbruik te beperken, tellen we het aantal plaatsingen en meldingen per account en per hashwaarde van het begin van het IP-adres. Die tellers worden na twee dagen gewist."
+        - "Op je telefoon: je eindoordeel over elk boek, de lijst met lezers die je hebt verborgen, de lijst met spoilers die je hebt gemeld en de status van je gedeelde recensies. Deze lijsten worden niet verstuurd en niet geëxporteerd."
+        - "Mixpanel ontvangt metingen over recensies (lengte van de tekst, spoilerwaarschuwing, reden van een weigering of een melding), nooit de tekst zelf."
+      note: "Een recensie blijft online tot je die intrekt, ook als je de app verwijdert. Trek je recensies in bij Instellingen › Gegevens en privacy › Mijn recensies, een voor een of allemaal tegelijk met “Al mijn recensies intrekken”, of schrijf ons. Het recensieaccount wordt niet automatisch verwijderd: schrijf ons als je het wilt laten verwijderen."
+      linkText: "Alle details lees je hier:"
+    sharing:
+      title: "Delen van gegevens"
+      intro: "We verkopen je gegevens niet en ruilen ze ook niet. We geven ze alleen door in deze gevallen:"
+      items:
+        - "Firebase (Google Cloud): hosting, in de Europese Unie, van de gegevens die op deze pagina staan beschreven (gedeelde statistieken, openbare recensies en moderatie, zoekopdrachten naar boeken, tokens voor meldingen, verstuurde herinneringen, feedback, suggesties voor pictogrammen, antwoorden op de vragenlijst bij de leesterugblik)"
+        - "Firebase Authentication (Google): recensieaccount, verwerkt in de Verenigde Staten"
+        - "Google Cloud Natural Language: automatische controle van de tekst van recensies, in Europa"
+        - "ISBNdb: ophalen van openbare boekgegevens als je een boek zoekt"
+        - "RevenueCat: beheer van de Premium-versie"
+        - "Mixpanel: gebruiksgegevens onder de apparaat-ID, waaronder de antwoorden op de vragen van de introductie en de gekozen antwoorden op de vragenlijst bij de leesterugblik, je favoriete genres, titels van boeken (bijvoorbeeld van een uitgelezen of gedeeld boek), namen van collecties en categorieën, en de inhoud van een barcode die geen ISBN is. De gegevens gaan naar de Europese servers van Mixpanel."
+        - "Sentry: crashrapporten, prestatiemetingen en technische gegevens over het apparaat, onder de apparaat-ID. De gegevens gaan naar de Europese servers van Sentry."
+        - "TikTok: gegevens waarmee we meten welke advertentie tot een installatie of aankoop heeft geleid, onder de apparaat-ID: installatie, afronding van de introductie, gekozen favoriete genres, proefperiode en aankoop (bedrag en valuta). Op Android leest de SDK van TikTok ook de advertentie-ID van Google."
+        - "Meta (Facebook en Instagram): gegevens waarmee we meten welke advertentie tot een installatie of aankoop heeft geleid, vanaf versie 1.45.2 en alleen bij nieuwe installaties. De SDK van Meta verstuurt de installatie en de afronding van de introductie onder een ID die de SDK zelf aanmaakt, met het IP-adres en technische gegevens over het apparaat (waaronder het model, het systeem, de taal en de tijdzone). Op de iPhone verstuurt de SDK in de eerste week ook wanneer de app wordt geopend en hoelang een sessie duurt. Op Android leest de SDK ook de advertentie-ID van Google, en geeft RevenueCat proefperiodes en aankopen (bedrag en valuta) door aan Meta, met die ID en het IP-adres."
+        - "Google Books: boeken zoeken"
+        - "Expo: bezorging van pushmeldingen en updates van de app"
+        - "Web3Forms: berichten uit het contactformulier"
+        - "ImgBB: schermafbeeldingen bij deze berichten, die na 30 dagen automatisch worden verwijderd"
+        - "Wettelijke verplichtingen: als de wet het voorschrijft"
+      independent: "Mixpanel, Sentry, TikTok en Meta staan los van de instelling “Bijdragen aan de statistieken”: als je die uitschakelt, stoppen ze niet."
+      outsideEu: "Firebase Authentication verwerkt het recensieaccount in de Verenigde Staten. TikTok, Meta, RevenueCat, ISBNdb, Google Books, Expo, Web3Forms en ImgBB kunnen de gegevens die ze ontvangen buiten de Europese Unie verwerken."
+    website:
+      title: "Deze website"
+      items:
+        - "TikTok-pixel: elke pagina van deze site laadt de advertentiepixel van TikTok. Die registreert de paginaweergave en de klikken naar de App Store en Google Play, zodat we het effect van onze advertenties kunnen meten."
+        - "Cookie: als je via een TikTok-advertentie op deze site komt (link met “ttclid”), wordt die code 30 dagen bewaard in een cookie."
+        - "Bootstrap: opmaakbestanden worden geladen vanaf jsDelivr."
+    security:
+      title: "Beveiliging en opslag"
+      items:
+        - "SecureStore beschermt je lengte en de apparaat-ID met de ingebouwde versleuteling van iOS en Android"
+        - "Firebase versleutelt de gesynchroniseerde gegevens bij de overdracht en bij de opslag (Google Cloud)"
+        - "De Firebase-gegevens (Firestore en serverfuncties) staan in de Europese Unie"
+        - "Je boeken, leenboeken en instellingen blijven op je apparaat ook offline beschikbaar"
+        - "Voor back-ups in iCloud of Google Drive gelden de systeeminstellingen van je apparaat"
+      warning: "Belangrijk: als je de app verwijdert zonder systeemback-up, zijn de gegevens op je apparaat definitief gewist."
+    rights:
+      title: "Je rechten"
+      consent: "Tijdens de introductie van de app kies je zelf of je gegevens deelt: er is niets vooraf aangevinkt. Had je het delen al vóór versie 1.39.0 ingeschakeld? Dan vraagt de app het je nog één keer: zolang je niet hebt bevestigd, worden je leesstatussen en favorieten niet meegeteld."
+      intro: "Je kunt op elk moment:"
+      items:
+        - "je gegevens rechtstreeks in de app bekijken"
+        - "je gegevens in de app wijzigen"
+        - "je toestemming voor meldingen intrekken in de instellingen van je apparaat"
+        - "“Bijdragen aan de statistieken” uitschakelen (Instellingen > Gegevens en privacy): daarmee stopt het delen en worden de leesstatussen en favorieten van het apparaat niet meer meegeteld (is het offline, dan gebeurt dat de volgende keer dat je de app opent)"
+        - "de cijfers laten verwijderen die aan je apparaat gekoppeld zijn: mail naar book-nova@outlook.fr en vermeld je supportnummer (Instellingen > Support)"
+        - "je openbare recensies intrekken, een voor een of allemaal tegelijk met “Al mijn recensies intrekken”, bij Instellingen › Gegevens en privacy › Mijn recensies"
+        - "een klacht indienen bij een toezichthouder voor gegevensbescherming, bijvoorbeeld in het land waar je woont, of bij de Franse CNIL"
+      note: "Als je de app verwijdert, worden de gegevens op je telefoon gewist, maar niet wat je al hebt gedeeld. Schakel het delen daarom eerst uit."
+    permissions:
+      title: "Waar de app toegang toe vraagt"
+      items:
+        - "Camera: ISBN-barcodes scannen en foto’s maken (cover, leenboek, delen)"
+        - "Foto’s: een afbeelding kiezen (cover, schermafbeelding bij een bericht)"
+        - "Meldingen: lokale herinneringen tonen en herinneringen en aankondigingen ontvangen als pushmelding"
+        - "Lokale opslag: je boeken en instellingen bewaren"
+        - "Netwerktoegang: boeken zoeken en gegevens uitwisselen met de diensten die onder “Delen van gegevens” staan"
+        - "Advertentie-ID (Android): meten welke advertentie op TikTok of Meta (Facebook en Instagram) tot een installatie of aankoop heeft geleid"
+      note: "Deze toegang wordt nooit gebruikt om gegevens te verzamelen zonder dat je het weet."
+    changes:
+      title: "Wijzigingen in dit privacybeleid"
+      content: "We kunnen dit privacybeleid op elk moment bijwerken. Kijk daarom regelmatig of er iets is veranderd."
+    contact:
+      title: "Contact"
+      content: "Heb je vragen over je gegevens of over dit privacybeleid? Schrijf ons:"
+      email: "book-nova@outlook.fr"
+    summary:
+      title: "Kort samengevat"
+      items:
+        - "Je gegevens blijven op je apparaat ook offline beschikbaar"
+        - "Als je “Bijdragen aan de statistieken” inschakelt (er is niets vooraf aangevinkt), worden gegevens zonder je naam gedeeld via Firebase, waar ze in de Europese Unie worden gehost: per boek zonder identificatiecode, per apparaat onder de apparaat-ID"
+        - "Die apparaat-ID is een willekeurige code die de app op je apparaat aanmaakt en die ook je supportnummer is"
+        - "Mixpanel, Sentry en TikTok staan los van deze instelling en ontvangen gegevens onder de apparaat-ID. Ook Meta staat er los van en ontvangt gegevens onder een ID die de SDK van Meta aanmaakt"
+        - "Boeken zoeken gaat via onze serverfuncties en ISBNdb, met Google Books als reserve"
+        - "RevenueCat beheert de Premium-versie, Expo bezorgt pushmeldingen en updates, Web3Forms en ImgBB verwerken contactberichten en de schermafbeeldingen die erbij horen"
+        - "TikTok, Meta, RevenueCat, ISBNdb, Google Books, Expo, Web3Forms en ImgBB kunnen de gegevens die ze ontvangen buiten de Europese Unie verwerken"
+        - "Als je de instelling uitschakelt, stopt het delen en worden de leesstatussen en favorieten van het apparaat niet meer meegeteld. De cijfers die aan je apparaat gekoppeld zijn, verwijderen we op verzoek: mail naar book-nova@outlook.fr en vermeld je supportnummer. Je kunt een klacht indienen bij een toezichthouder voor gegevensbescherming, bijvoorbeeld in het land waar je woont, of bij de Franse CNIL"
+        - "Deze site laadt de advertentiepixel van TikTok"
+        - "Een recensie wordt alleen gepubliceerd als je die zelf schrijft en verstuurt. De recensie is openbaar en verschijnt onder een pseudoniem. Het bijbehorende account wordt beheerd door Firebase Authentication in de Verenigde Staten"
+        - "De leesterugblik wordt op je telefoon berekend. De antwoorden op de vragenlijst, die niet verplicht is, worden zonder de apparaat-ID opgeslagen in Firebase en na 12 maanden gewist. Mixpanel ontvangt ook de gekozen antwoorden, wel onder die ID"
+    lastUpdated: "Laatst bijgewerkt: 23 december 2026"
+    backToHome: "Terug naar de homepage"
+  reviewsPage:
+    title: "Zo werken de recensies"
+    intro: "Op deze pagina lees je hoe de openbare recensies in Book Nova werken: waar ze vandaan komen, hoe ze worden gecontroleerd en getoond, hoelang ze online blijven en hoe je ze kunt melden."
+    origin:
+      title: "Waar de recensies vandaan komen"
+      items:
+        - "Recensies worden geschreven door lezers die Book Nova gebruiken, via “Recensie schrijven” op de pagina van een boek in Ontdekken. Als je dat wilt, vraagt de app je ook om een recensie telkens als je een boek hebt uitgelezen (een instelling bij “Mijn recensies”, standaard uitgeschakeld). Je eindoordeel over een uitgelezen boek is iets anders: dat blijft privé."
+        - "Een recensie telt 15 tot 2000 tekens, en je geeft aan of er spoilers in staan. Voor je eerste recensie accepteer je de regels hieronder en bevestig je dat je 16 jaar of ouder bent, of dat je toestemming hebt van een ouder."
+        - "Een lezer plaatst per boek hoogstens één recensie. Recensies horen bij de titel en de auteur van een boek: edities met dezelfde titel delen dezelfde recensies, een vertaling met een andere titel heeft eigen recensies."
+        - "Een recensie schrijven is gratis, zowel met de gratis versie als met Premium."
+      note: "We controleren niet of je een boek hebt gelezen of gekocht: je kunt ook een recensie schrijven over een boek dat in je boekenkast niet als gelezen staat. Voor recensies wordt niet betaald en er staat ook geen beloning tegenover. We schrijven zelf geen recensies namens lezers."
+    display:
+      title: "Wat er wordt getoond"
+      items:
+        - "Op de pagina van een boek in Ontdekken, onder “Lezersrecensies”: de tekst, de datum van plaatsing, de vermelding “bewerkt” als de tekst is veranderd, en het pseudoniem van de auteur. Bij een recensie staan geen sterren: de beoordeling op de pagina van het boek is een gemiddelde, dat we verderop uitleggen."
+        - "Het pseudoniem wordt willekeurig gekozen, zoals “Uil 4271”. Het blijft hetzelfde voor al je recensies zolang je hetzelfde account houdt: als je de app opnieuw installeert of kiest voor “Met een nieuw account beginnen”, krijg je een nieuw pseudoniem. Je naam en je supportnummer staan er niet in."
+        - "Volgorde: op de pagina van het boek eerst je eigen recensie, daarna de nieuwste; onder “Alle N recensies bekijken” alle recensies, ook die van jou, van nieuw naar oud. Met “Spoilers verbergen” verdwijnen de recensies met spoilers uit die lijst."
+        - "Een recensie die als spoiler is gemarkeerd, door de auteur zelf of na een melding, blijft online, maar de tekst verschijnt pas als je op “Toch tonen” tikt."
+        - "Via Book Nova kun je geen contact opnemen met de auteur van een recensie."
+    control:
+      title: "De controle vóór publicatie"
+      intro: "Elke recensie wordt bij het plaatsen automatisch gecontroleerd, zonder dat iemand de tekst vooraf leest. Een recensie wordt geweigerd als die:"
+      items:
+        - "korter is dan 15 tekens of langer dan 2000;"
+        - "een link, een e-mailadres, een @naam, een telefoonnummer, een supportnummer of 9 of meer cijfers achter elkaar bevat, ook als dat een ISBN is;"
+        - "een onzichtbaar teken bevat dat de leesrichting omkeert;"
+        - "beledigende of haatdragende uitlatingen bevat die een automatisch filter herkent (Google Cloud Natural Language, in Europa);"
+        - "over een boek gaat waarbij geen recensies mogelijk zijn."
+      note: "Je krijgt het altijd te zien als je recensie wordt geweigerd: de app toont de reden, en je tekst wordt nooit aangepast. Het filter maakt geen onderscheid tussen een belediging van een personage en een belediging van een persoon: beide worden geweigerd. Om misbruik te voorkomen, kan één account hoogstens 20 recensies per dag plaatsen of wijzigen, en een geschorst account kan niets meer plaatsen."
+    delays:
+      title: "Publicatie en bewaartermijnen"
+      items:
+        - "Publicatie: zodra de recensie door de automatische controle komt. Zonder netwerk wordt de recensie verstuurd zodra je weer verbinding hebt. Is de controle even niet beschikbaar, dan probeert de app het later opnieuw."
+        - "Bewaartermijn: een gepubliceerde recensie blijft online, zonder tijdslimiet, tot de auteur de recensie intrekt. Als je de app verwijdert, blijft de recensie staan."
+        - "Een recensie die gemeld, verborgen of door de moderatie verwijderd is, blijft in onze moderatielijst staan tot 12 maanden na de laatste activiteit, zodat je bezwaar kunt maken."
+        - "Een logboek van elke plaatsing, wijziging en verwijdering (IP-adres, datum, soort handeling, ID van het account, zonder de tekst) wordt één jaar bewaard."
+    edit:
+      title: "Je recensie bewerken of intrekken"
+      items:
+        - "Bewerken: met “Gerecenseerd” op de pagina van het boek, met “Bewerken” of “Als spoiler markeren” in het menu “…” van je recensie, of via “Mijn recensies”. De nieuwe versie vervangt de oude na een nieuwe automatische controle."
+        - "Een recensie die door de moderatie is verborgen, blijft ook na een wijziging verborgen: we bekijken die dan opnieuw."
+        - "Intrekken: met “Intrekken” in het menu “…” van je recensie, of bij Instellingen › Gegevens en privacy › Mijn recensies. Daar kun je ze met “Al mijn recensies intrekken” ook allemaal tegelijk intrekken."
+        - "Dit geldt nooit voor je eindoordeel: dat blijft privé, op je telefoon."
+        - "Als je de app opnieuw installeert of een nieuwe telefoon hebt, kan de app je oude recensies soms niet meer intrekken, en kan je supportnummer veranderd zijn. Schrijf ons dan en vermeld je pseudoniem en de boeken waar het om gaat, dan trekken wij de recensies in."
+    reports:
+      title: "Een recensie of een lezer melden"
+      intro: "In het menu “…” van een recensie kun je de recensie melden, de auteur melden of diens recensies verbergen, alleen voor jezelf. Een verborgen lezer maak je weer zichtbaar via Mijn recensies › Verborgen lezers › “Weer tonen”."
+      items:
+        - "Redenen: spoiler, haat of intimidatie, belediging of kwetsende inhoud, persoonlijke gegevens, spam of reclame, neprecensie, andere illegale inhoud, anders."
+        - "Je kunt een toelichting geven (verplicht bij andere illegale inhoud) en, als je dat wilt, je naam en e-mailadres invullen. Met een vinkje bevestig je dat je te goeder trouw meldt. Als je een adres opgeeft, laten we je onze beslissing weten."
+        - "Elke melding wordt binnen 24 uur bekeken door iemand van ons team."
+        - "Tot dan wordt de recensie bij sommige meldingen voorlopig verborgen: bij een gemelde spoiler is alleen de tekst verborgen; bij gemelde persoonlijke gegevens is de recensie voor iedereen verborgen; bij ander misbruik gebeurt dat na meldingen van twee verschillende lezers. Alleen meldingen van accounts die langer dan 24 uur bestaan, hebben dit effect. Een recensie wordt pas verwijderd nadat wij die hebben gecontroleerd."
+        - "Als je een lezer meldt, wordt er niets verborgen: de melding komt bij ons terecht."
+    decisions:
+      title: "Beslissingen en bezwaar"
+      items:
+        - "Na de controle zetten we de recensie terug, verwijderen we die of schorsen we de auteur voor een bepaalde tijd. Een teruggezette recensie kan niet meer automatisch worden verborgen."
+        - "Is je recensie geweigerd, verborgen of verwijderd? Dan zie je in de app waarom, en of de beslissing automatisch en voorlopig is."
+        - "Je kunt bezwaar maken met de knop “Bezwaar maken”, die een e-mail klaarzet, of door ons te schrijven en de referentie van de recensie te vermelden."
+        - "Zowel de auteur van de recensie als de melder kan ook naar de rechter stappen."
+    rules:
+      title: "De regels"
+      items:
+        - "Beledig niemand en schrijf niets hatelijks, ook niet over personages."
+        - "Deel geen persoonlijke gegevens, niet van jezelf en niet van anderen: geen namen van privépersonen, geen contactgegevens, geen links."
+        - "Waarschuw andere lezers als je iets van het verhaal verklapt."
+      note: "Deze regels accepteer je voor je eerste recensie. Ook de gebruiksvoorwaarden van Book Nova zijn van toepassing."
+    ratings:
+      title: "De beoordelingen van boeken"
+      content: "De gemiddelde beoordeling en de verdeling van de sterren op de pagina van een boek in Ontdekken komen van lezers die het boek hebben uitgelezen en “Bijdragen aan de statistieken” hebben ingeschakeld. Elk apparaat telt per boek één keer mee, zonder je naam. Elke telefoon verstuurt de beoordelingen hoogstens één keer per week, via wifi: het kan dus een paar dagen duren voordat een beoordeling meetelt. Ook deze beoordelingen worden niet gecontroleerd."
+    contact:
+      title: "Illegale inhoud, noodgevallen en contact"
+      items:
+        - "Wil je illegale inhoud melden of bezwaar maken tegen een beslissing? Mail naar book-nova@outlook.fr. Dit adres is er ook voor de autoriteiten."
+        - "Is iemands leven of veiligheid in gevaar? Bel dan het alarmnummer (112 in Europa)."
+        - "Illegale inhoud kun je ook melden bij de politie in het land waar je woont, of in Frankrijk via Pharos (internet-signalement.gouv.fr)."
+        - "We antwoorden in het Nederlands, Duits, Engels, Frans en Spaans."
+    links:
+      title: "Meer lezen"
+    lastUpdated: "Laatst bijgewerkt: 22 december 2026"
+    backToHome: "Terug naar de homepage"
+  termsPage:
+    title: "Gebruiksvoorwaarden"
+    sections:
+      acceptance:
+        title: "1. Aanvaarding van de voorwaarden"
+        body: "Als je de app Book Nova (hierna “de app”) downloadt, installeert of gebruikt, ga je akkoord met deze gebruiksvoorwaarden. Ga je niet akkoord, gebruik de app dan niet. Deze voorwaarden gelden voor alle gebruikers, zowel met de gratis versie als met de Premium-versie."
+      service:
+        title: "2. Beschrijving van de dienst"
+        body: "Book Nova is een mobiele app voor je persoonlijke boekenkast. Met de app kun je:"
+        items:
+          - "je boeken beheren en je leesvoortgang bijhouden"
+          - "de hoogte van je boekenstapel vergelijken met je eigen lengte"
+          - "ISBN-barcodes scannen om de gegevens van een boek automatisch op te halen"
+          - "bijhouden welke boeken je uitleent en leent"
+          - "eigen collecties aanmaken, leesnotities maken en een eindoordeel schrijven over uitgelezen boeken"
+          - "medailles ontgrendelen en leesuitdagingen aangaan"
+          - "persoonlijke statistieken bekijken en aanbevelingen krijgen die regelmatig worden bijgewerkt"
+        note: "Het meeste in de app werkt ook offline. Als je de instelling “Bijdragen aan de statistieken” hebt ingeschakeld, deelt de app sommige gegevens via Firebase (Google Cloud), zonder je naam, onder meer om die aanbevelingen te maken. De details staan in het privacybeleid."
+      usage:
+        title: "3. Gebruik van de app"
+        allowed:
+          title: "3.1 Toegestaan gebruik"
+          body: "Je verplicht je om Book Nova alleen voor persoonlijke en legale doeleinden te gebruiken, onder meer om:"
+          items:
+            - "je persoonlijke boekenkast te beheren"
+            - "bij te houden wat je leest en hoe ver je bent"
+            - "bij te houden welke boeken je aan vrienden en familie uitleent"
+            - "je statistieken te bekijken en medailles te ontgrendelen"
+        prohibited:
+          title: "3.2 Verboden gebruik"
+          body: "Het is streng verboden de app te gebruiken om:"
+          items:
+            - "intellectuele-eigendomsrechten te schenden (piraterij, illegaal delen van beschermde inhoud)"
+            - "automatisch grote aantallen verzoeken naar de ISBNdb-API te sturen (scraping, misbruik van de API)"
+            - "de app te wijzigen, te decompileren, te disassembleren of er afgeleide werken van te maken"
+            - "de beperkingen van de gratis versie te omzeilen (4 boeken per dag)"
+            - "Premium-functies op oneigenlijke wijze te ontgrendelen met tools van derden"
+            - "de app of de ISBNdb-API te beschadigen, uit te schakelen of te overbelasten"
+      userData:
+        title: "4. Jouw gegevens en inhoud"
+        ownership:
+          title: "4.1 Jouw gegevens zijn van jou"
+          body: "Je behoudt alle rechten op de gegevens die je in de app invoert, waaronder:"
+          items:
+            - "boektitels, auteurs en persoonlijke notities"
+            - "gegevens over boeken die je uitleent en leent"
+            - "leesvoortgang en persoonlijke statistieken"
+            - "avatar en persoonlijke instellingen"
+          note: "Je gegevens blijven beschikbaar op je apparaat. Wat er wordt gedeeld en met wie, staat in het privacybeleid."
+        responsibility:
+          title: "4.2 Verantwoordelijkheid voor inhoud"
+          body: "Alleen jij bent verantwoordelijk voor de juistheid en de rechtmatigheid van de gegevens die je in de app invoert. Wij zijn niet verantwoordelijk voor invoerfouten of voor geschillen tussen gebruikers over uitgeleende boeken."
+        backup:
+          title: "4.3 Back-up van je gegevens"
+          body: "De app bewaart je gegevens lokaal. We raden je aan om zelf ook back-ups te bewaren in iCloud of Google Drive. Als je de app verwijdert, worden de gegevens op je telefoon gewist, maar niet wat je al hebt gedeeld. Schakel daarom eerst “Bijdragen aan de statistieken” uit. Schrijf ons daarna en vermeld je supportnummer, zodat we de cijfers kunnen verwijderen die aan je apparaat gekoppeld zijn."
+        reviews:
+          title: "4.4 Openbare recensies"
+          body: "Je kunt een openbare recensie over een boek schrijven. Daarvoor moet je 16 jaar of ouder zijn, of toestemming hebben van een ouder, en de regels voor recensies accepteren."
+          items:
+            - "Licentie: je recensies blijven van jou. Als je een recensie plaatst, geef je Book Nova toestemming om die in de app te tonen, gratis en niet-exclusief, zolang de recensie online staat. Voor elk ander gebruik, buiten de app, vragen we je toestemming."
+            - "Regels: beledig niemand en schrijf niets hatelijks, over wie dan ook, ook niet over personages; deel geen persoonlijke gegevens, niet van jezelf en niet van anderen; waarschuw lezers als je recensie iets van het verhaal verklapt. Ook neprecensies, reclame en illegale inhoud zijn verboden."
+            - "Nultolerantie: we dulden geen aanstootgevende inhoud en geen misbruik."
+            - "Moderatie: een automatisch filter controleert elke recensie voordat die wordt gepubliceerd, en lezers kunnen een recensie of de auteur ervan melden. We kunnen een recensie die deze regels overtreedt, verbergen of verwijderen, en een account voor een bepaalde tijd schorsen, zodat het geen recensies kan plaatsen."
+            - "Verantwoordelijkheid: jij bent verantwoordelijk voor de inhoud van je recensies."
+            - "Intrekken: je kunt je recensies op elk moment intrekken. Als je de app verwijdert, worden je recensies niet verwijderd."
+          note: "Hoe de controle, het melden, de termijnen en het bezwaar precies werken, staat op de pagina “Zo werken de recensies”."
+      isbndb:
+        title: "5. ISBNdb-API en boekgegevens"
+        thirdParty:
+          title: "5.1 Dienst van derden"
+          body: "Book Nova gebruikt de ISBNdb-API om openbare boekgegevens op te halen. We zijn niet verantwoordelijk voor:"
+          items:
+            - "de beschikbaarheid of onderbrekingen van de ISBNdb-API"
+            - "de juistheid van de gegevens die ISBNdb levert"
+        limits:
+          title: "5.2 Beperkingen van de gratis versie"
+          body: "Met de gratis versie kun je maximaal 4 boeken per dag toevoegen, in totaal 4 eigen collecties aanmaken, in totaal 3 leesnotities maken en maximaal 3 uitgeleende of geleende boeken tegelijk bijhouden. Het totale aantal boeken en het eindoordeel over uitgelezen boeken zijn niet beperkt. Voor Premium-gebruikers gelten deze beperkingen niet (onbeperkt eigen collecties en leesnotities)."
+      accounts:
+        title: "6. Accounts en inloggen"
+        noAccount:
+          title: "6.1 Geen account nodig"
+          body: "Voor de app hoef je geen account aan te maken. De app gebruikt een apparaat-ID: een willekeurige code die de app op je apparaat aanmaakt en die ook je supportnummer is. Als je een recensie plaatst of meldt, wordt er een recensieaccount aangemaakt, zonder naam, zonder e-mailadres en zonder wachtwoord. Dat wordt beheerd door Firebase Authentication."
+        uuid:
+          title: "6.2 Apparaat-ID (UUID)"
+          body: "Deze willekeurige ID (UUID) wordt lokaal aangemaakt en wordt onder meer gebruikt om:"
+          items:
+            - "de status van je Premium-abonnement te beheren via RevenueCat"
+            - "gedeelde statistieken aan je apparaat te koppelen, als je “Bijdragen aan de statistieken” hebt ingeschakeld"
+            - "pushmeldingen te versturen, het gebruik te meten (Mixpanel), crashrapporten te ontvangen (Sentry) en te bepalen welke advertenties tot installaties leiden (TikTok), of je die instelling nu hebt ingeschakeld of niet"
+          note: "Deze ID bevat je naam en je e-mailadres niet. Met deze ID kun je ook de cijfers laten verwijderen die aan je apparaat gekoppeld zijn."
+      premium:
+        title: "7. Premium-abonnement en in-app-aankopen"
+        features:
+          title: "7.1 Premium-functies"
+          body: "Dit krijg je met Premium:"
+          items:
+            - "Onbeperkt boekgegevens ophalen via ISBNdb"
+            - "Boeken toevoegen zonder daglimiet"
+            - "Onbeperkt eigen collecties"
+            - "Onbeperkt leesnotities"
+            - "Basisstatistieken per maand en per jaar"
+            - "Uitgebreide statistieken"
+            - "Toegang tot exclusieve challenges en medailles"
+            - "Tot 150 aanbevelingen per genre op de pagina Ontdekken"
+        trial:
+          title: "7.2 Proefperiode"
+          body: "De gratis proefperiode van 7 dagen is maar één keer beschikbaar per Apple- of Google-account. Heb je de proefperiode gebruikt, dan kun je die niet opnieuw activeren."
+        processing:
+          title: "7.3 Verwerking van aankopen"
+          body: "In-app-aankopen worden verwerkt door:"
+          items:
+            - "Apple App Store (iOS)"
+            - "Google Play Store (Android)"
+          note: "Voor deze aankopen gelden de algemene voorwaarden van die platforms. RevenueCat beheert je abonnement op een veilige manier."
+        refunds:
+          title: "7.4 Terugbetalingen"
+          body: "Een terugbetaling vraag je rechtstreeks aan bij Apple of Google. Book Nova kan zelf geen terugbetalingen doen."
+        cancellation:
+          title: "7.5 Abonnement opzeggen"
+          body: "Je kunt je abonnement op elk moment opzeggen via je instellingen bij Apple of Google. De opzegging gaat in aan het einde van de lopende periode."
+      notifications:
+        title: "8. Meldingen"
+        body: "De app kan je lokale meldingen sturen en, via de dienst Expo, pushmeldingen, om:"
+        items:
+          - "je te herinneren aan uitgeleende en geleende boeken"
+          - "je aan te moedigen om de app te gebruiken (maandelijkse herinnering)"
+          - "je een seintje te geven voordat je gratis proefperiode eindigt"
+          - "je herinneringen en aankondigingen te sturen (pushmeldingen)"
+        note: "Je kunt ze uitschakelen in de instellingen van je apparaat."
+      intellectualProperty:
+        title: "9. Intellectuele eigendom"
+        rights:
+          title: "9.1 Rechten op de app"
+          body: "De app, de code, het ontwerp, de grafische elementen en de inhoud zijn het exclusieve eigendom van Book Nova en worden beschermd door de wetten op de intellectuele eigendom."
+        license:
+          title: "9.2 Gebruikslicentie"
+          body: "We geven je een niet-exclusieve, niet-overdraagbare en herroepbare licentie om de app voor persoonlijke doeleinden te gebruiken. Met deze licentie mag je niet:"
+          items:
+            - "de app kopiëren, wijzigen of verspreiden"
+            - "de app zonder toestemming commercieel gebruiken"
+            - "onderdelen van de app (code, ontwerp, medailles) overnemen of hergebruiken"
+        metadata:
+          title: "9.3 Boekgegevens"
+          body: "De boekgegevens komen uit openbare databases zoals ISBNdb. De rechten erop blijven bij de rechthebbenden (uitgevers, auteurs)."
+      liability:
+        title: "10. Beperking van aansprakelijkheid"
+        asIs:
+          title: "10.1 Aangeboden “in de huidige staat”"
+          body: "We bieden de app aan “in de huidige staat”, zonder uitdrukkelijke of stilzwijgende garantie. We garanderen niet dat:"
+          items:
+            - "de app vrij is van fouten of bugs"
+            - "de dienst altijd beschikbaar is"
+            - "de gegevens van ISBNdb juist of actueel zijn"
+        limit:
+          title: "10.2 Beperking van aansprakelijkheid"
+          body: "Voor zover de wet dat toestaat, is Book Nova niet aansprakelijk voor:"
+          items:
+            - "gegevensverlies door verwijdering of een defect apparaat"
+            - "geschillen tussen gebruikers over uitgeleende boeken"
+            - "onjuistheden in de boekgegevens van ISBNdb"
+            - "onderbrekingen of storingen van de ISBNdb-API"
+            - "indirecte schade, gevolgschade of punitieve schadevergoeding"
+      modifications:
+        title: "11. Wijzigingen van de app en de voorwaarden"
+        app:
+          title: "11.1 Updates van de app"
+          body: "We behouden ons het recht voor om:"
+          items:
+            - "functies te wijzigen, te verbeteren of te verwijderen"
+            - "de limieten van de gratis versie aan te passen; dat kondigen we 30 dagen van tevoren aan"
+        terms:
+          title: "11.2 Wijzigingen van de voorwaarden"
+          body: "We kunnen deze voorwaarden op elk moment wijzigen. Wijzigingen gelden zodra ze in de app of op onze website zijn gepubliceerd."
+          note: "Als je de app na een wijziging blijft gebruiken, ga je akkoord met de nieuwe voorwaarden."
+      termination:
+        title: "12. Beëindiging"
+        user:
+          title: "12.1 Beëindiging door jou"
+          body: "Je kunt op elk moment stoppen met de app door die te verwijderen. Heb je een Premium-abonnement? Zeg dat dan op via Apple of Google, zodat het niet wordt verlengd."
+      contact:
+        title: "13. Contact"
+        body: "Heb je vragen over deze gebruiksvoorwaarden? Mail ons op:"
+        email: "book-nova@outlook.fr"
+      jurisdiction:
+        title: "14. Toepasselijk recht en bevoegde rechter"
+        body: "Op deze gebruiksvoorwaarden is het Franse recht van toepassing. De dwingende regels voor consumentenbescherming van het land waar je woont, blijven daarnaast van toepassing. Voor geschillen over de uitleg of de uitvoering van deze voorwaarden is alleen de Franse rechter bevoegd, tenzij je volgens de wet ook naar een andere rechter kunt stappen."
+      generalProvisions:
+        title: "15. Algemene bepalingen"
+        body: "Als een bepaling van deze voorwaarden ongeldig of niet uitvoerbaar blijkt, blijven de andere bepalingen volledig van kracht."
+    summary:
+      title: "Kort samengevat"
+      items:
+        - "Alleen voor persoonlijk en legaal gebruik"
+        - "Je gegevens blijven beschikbaar op je apparaat; als je “Bijdragen aan de statistieken” inschakelt, wordt een deel ervan via Firebase gedeeld, zonder je naam"
+        - "Gratis versie: 4 nieuwe boeken per dag, in totaal zoveel boeken als je wilt"
+        - "Premium-versie: elke dag onbeperkt boeken toevoegen"
+        - "Aankopen via Apple of Google, terugbetalingen ook"
+        - "De app wordt aangeboden “in de huidige staat”, onze aansprakelijkheid is beperkt"
+        - "Geen account nodig; een willekeurige apparaat-ID wordt gebruikt voor Premium, gedeelde statistieken, meldingen en het meten van het gebruik, en om te bepalen welke advertenties tot installaties leiden"
+        - "Openbare recensies: alleen gepubliceerd als je er zelf een schrijft en verstuurt, volgens de regels voor recensies, en op elk moment in te trekken"
+    lastUpdated: "Laatst bijgewerkt: 22 december 2026"
+    backToHome: "Terug naar de homepage"
+  supportPage:
+    title: "Kunnen we je een handje helpen?"
+    subtitle: "We hebben deze app gemaakt voor mensen zoals wij: lezers, geen techneuten. Werkt er iets niet zoals het hoort? Dan zijn we er voor je."
+    contact:
+      title: "Contact"
+      emailLabel: "Per e-mail"
+      inAppLabel: "Via de app"
+      inAppPath: "Instellingen → Support"
+      responseTitle: "Reactietijd"
+      responseText: "1 tot 2 werkdagen*. Geen chatbot, geen automatische antwoorden – alleen wij."
+      responseNote: "*Kijk even of je mailbox niet vol zit, anders komt ons antwoord niet aan."
+      deviceTitle: "Handige tip"
+      deviceText: "Zet in je bericht welke telefoon je hebt (merk en model), dan vinden we de oorzaak sneller."
+      joke: "(Duurt het toch wat langer? Dan zitten we waarschijnlijk met onze neus in een goed boek. Dat begrijp je vast.)"
+    faq:
+      title: "Veelgestelde vragen"
+      q1: "Werkt de app ook zonder internet?"
+      a1: "Ja! Je boeken staan op je telefoon. Ook zonder internet kun je ze bekijken en nieuwe toevoegen."
+      q2: "Zijn mijn gegevens veilig?"
+      a2: "Je boeken staan op je telefoon. Wat je zelf wilt delen, wordt versleuteld verstuurd via Firebase. We verkopen je gegevens niet. De details lees je in het privacybeleid."
+      q3: "Hoe zeg ik mijn Premium-abonnement op?"
+      a3: "Via de instellingen van je App Store (iOS) of in de Google Play-app (Android). We maken het niet expres ingewikkeld – zo werken in-app-abonnementen nu eenmaal."
+      q4: "Ik heb een idee voor de app!"
+      a4: "Kom maar op! Stuur ons een mailtje – de beste functies van Book Nova zijn bedacht door gebruikers zoals jij."
+      q5: "Ik heb een bug gevonden."
+      a5: "Fijn dat je het laat weten! Vertel ons wat er gebeurde (en op welke telefoon), dan gaan we er snel mee aan de slag."
+      seeDetailedFaq: "Alle vragen en antwoorden"
+    finalWord:
+      title: "Tot slot"
+      p1: "Deze app maken is een feest. Maar het mooiste is dat mensen er meer door gaan lezen, nieuwe boeken ontdekken en hun voortgang vieren."
+      p2: "Heb je 30 seconden? Laat dan een recensie achter in de App Store of op Google Play. Daarmee help je ons enorm om de app bekender te maken – en we lezen je reactie met een grote glimlach."
+      thanks: "Fijn dat je er bent 📚"
+      team: "– Ana + Florent = het Book Nova-team"
+    backToHome: "← Terug naar de homepage"
+  aboutPage:
+    title: "Eén stel, één passie, één app"
+    subtitle: "Het verhaal achter Book Nova"
+    story:
+      title: "Het verhaal"
+      p1: "Book Nova begon met een simpel gesprek tussen twee geliefden die allebei dol zijn op lezen."
+      p2: "We zochten een app voor onze boeken. Maar wat we vonden, was óf te ingewikkeld (we willen geen Excel-bestand), óf te sociaal (we willen geen likes en volgers), óf bezeten van de stopwatch, óf volgepropt met reclame."
+      p3: "We wilden gewoon iets simpels waar je blij van wordt. Een plek waar je ziet wat je hebt gelezen en wat je aan het lezen bent. En dat kleine beetje trots als je boekenkast groeit."
+      idea: "“En als we onze boeken nu eens in centimeters tellen? Lezen tot de stapel net zo hoog is als wijzelf?”"
+      p4: "Een tikje maf, dat idee. Maar hoe langer we erover nadachten, hoe meer zin we kregen om te lezen. Het was een heerlijke gedachte: een boekenstapel die groeit tot aan onze ogen, en dan boven ons hoofd uit."
+      p5: "Dus zijn we die app gaan maken. Niet met een team van 50 ontwikkelaars. Gewoon met z’n tweeën, ’s avonds en in het weekend, maandenlang."
+    whyHeight:
+      title: "Waarom “je eigen lengte”?"
+      p1: "Omdat beginnen met lezen best een drempel kan zijn."
+      thought1: "“Ik heb geen tijd.”"
+      thought2: "“Ik weet niet wat ik moet lezen.”"
+      thought3: "“Ik lees te langzaam.”"
+      p2: "We kennen die gedachten – we hadden ze zelf ook."
+      p3: "Je eigen lengte is een concreet doel, en het is helemaal van jou. Geen 52 boeken per jaar, zoals bij de challenges op internet. Geen vergelijking met anderen."
+      highlight: "Jouw lengte, jouw uitdaging."
+      p4: "Of je nu 1,55 m of 1,95 m bent: het is jouw doel. En eerlijk is eerlijk, het is gewoon leuk om te kunnen zeggen: “Ik heb dit jaar 63 cm gelezen.”"
+    beliefs:
+      title: "Waar we in geloven"
+      b1_title: "Lezen is reizen."
+      b1_desc: "Elk boek is een deur naar een andere wereld. Daarom nemen onze medailles je mee op ruimtereis – van de aarde tot de rand van het heelal."
+      b2_title: "Iedereen is een lezer."
+      b2_desc: "Eén boek per jaar of honderd, dat maakt niet uit. Als je van lezen houdt, is deze app voor jou."
+      b3_title: "Eenvoud is goud waard."
+      b3_desc: "We voegen geen functies toe om er maar zoveel mogelijk te hebben. Elke knop en elk scherm is er met een reden."
+      b4_title: "Lezen zonder druk."
+      b4_desc: "Schuldgevoel? Nergens voor nodig. Groeit je TBR? Geen probleem. Lees je langzaam? Heerlijk. Book Nova stuurt je geen meldingen waar je stress van krijgt en geen mails met een opgeheven vingertje."
+    team:
+      title: "Het team"
+      p1: "We zijn een stel. Geen start-up. Geen bedrijf dat investeerders tevreden moet houden."
+      p2: "We waren allebei net onze baan kwijt. In plaats van bij de pakken neer te zitten, stortten we ons samen op één project: de leesapp maken die we zelf graag hadden gehad."
+      p3: "Gewoon twee mensen die van elkaar en van boeken houden, en die van een moeilijke tijd een avontuur hebben gemaakt."
+      fact1: "We beantwoorden alle mails zelf."
+      fact2: "We lezen elke suggestie."
+      fact3: "En meld je een bug, dan lossen we die zelf op (vaak nog dezelfde avond)."
+      conclusion: "Het is misschien klein. Maar het komt recht uit het hart."
+    thanks:
+      title: "Bedankt"
+      p1: "Aan iedereen die Book Nova gebruikt, ons berichtjes stuurt, medailles deelt op sociale media of verbeteringen voorstelt: dank jullie wel."
+      p2: "Jullie horen bij dit avontuur."
+      p3: "Met elk boek dat jullie toevoegen en elke medaille die jullie ontgrendelen, reizen we samen een stukje verder."
+      signature: "Veel leesplezier 📚"
+      team: "– Ana + Florent = het Book Nova-team"
+    backToHome: "← Terug naar de homepage"
+  medalEgg:
+    title: "35 medailles verzameld!"
+    text: "En hoe hoog is jouw stapel? Kom eerst boven een chihuahua uit, dan boven een flamingo en dan… boven een giraf!"
+    cta: "Download de app"
+  banner:
+    message: "Sinds 18 februari was er een probleem met het zoeken naar boeken. In de App Store en op Google Play staat een update die het oplost – vergeet niet om de app bij te werken! Bedankt voor je geduld."
+    dismiss: "Sluiten"
+  scrollTop:
+    label: "Naar boven"
