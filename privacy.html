@@ -11,7 +11,7 @@ description_es: "Política de privacidad de Book Nova. Descubre cómo protegemos
 description_de: "Datenschutzerklärung von Book Nova: Hier erfährst du, wie wir deine personenbezogenen Daten schützen."
 description_nl: "Het privacybeleid van Book Nova. Lees hoe we je persoonsgegevens beschermen."
 permalink: /privacy/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 {% assign t = site.data.translations[site.active_lang] %}
 
@@ -164,19 +164,9 @@ last_modified_at: 2026-12-25
                     <h2>{{ t.privacyPage.sharing.title }}</h2>
                     <p>{{ t.privacyPage.sharing.intro }}</p>
                     <ul class="privacy-list">
-                        <li>{{ t.privacyPage.sharing.items[0] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[1] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[2] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[3] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[4] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[5] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[6] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[7] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[8] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[9] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[10] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[11] }}</li>
-                        <li>{{ t.privacyPage.sharing.items[12] }}</li>
+                        {% for item in t.privacyPage.sharing.items %}
+                        <li>{{ item }}</li>
+                        {% endfor %}
                     </ul>
                     <p class="privacy-note">{{ t.privacyPage.sharing.independent }}</p>
                     <p class="privacy-note">{{ t.privacyPage.sharing.outsideEu }}</p>
