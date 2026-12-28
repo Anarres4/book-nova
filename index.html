@@ -16,8 +16,6 @@ last_modified_at: 2026-12-28
 {% assign t = site.data.translations[site.active_lang] %}
 {% if site.active_lang == 'en' %}{% assign store_region = 'us' %}{% elsif site.active_lang == 'es' %}{% assign store_region = 'es' %}{% elsif site.active_lang == 'de' %}{% assign store_region = 'de' %}{% elsif site.active_lang == 'nl' %}{% assign store_region = 'nl' %}{% else %}{% assign store_region = 'fr' %}{% endif %}
 {% assign app_store_url = 'https://apps.apple.com/' | append: store_region | append: '/app/book-nova/id6752571289' %}
-{% comment %} Pas encore de captures en néerlandais : la page montre celles d'en/. Retirer la condition une fois ses captures ajoutées dans assets/screenshots/. {% endcomment %}
-{% assign shot_lang = site.active_lang %}{% if site.active_lang == 'nl' %}{% assign shot_lang = 'en' %}{% endif %}
 {% comment %} Le français met une espace avant les deux-points, pas les autres langues. {% endcomment %}
 {% assign colon = ':' %}{% if site.active_lang == 'fr' %}{% assign colon = ' :' %}{% endif %}
 {% comment %} Seul l'anglais écrit les décimales avec un point. {% endcomment %}
@@ -90,30 +88,37 @@ last_modified_at: 2026-12-28
 
 <!-- Screenshots Section -->
 <section class="screenshots-section" id="screenshots">
-    <!-- Titre centré -->
     <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="section-title text-white">{{ t.screenshots.title }}</h2>
-            <p class="hero-subtitle mt-2" style="opacity:0.6; font-size:clamp(0.8rem,1.3vw,0.95rem);">{{ t.hero.seoSubtitle }}</p>
+        <div class="screenshots-heading">
+            <h2 class="section-title text-white mb-0">{{ t.screenshots.title }}</h2>
+            <div class="screenshots-nav">
+                <button type="button" class="screenshots-arrow" id="screenshotsPrev" aria-controls="screenshotsContainer" aria-label="{{ t.screenshots.previous }}">
+                    <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="screenshots-arrow" id="screenshotsNext" aria-controls="screenshotsContainer" aria-label="{{ t.screenshots.next }}">
+                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
-    </div>
 
-    <!-- Carousel de screenshots (full width) -->
-    <div class="screenshots-container">
-        <div class="screenshots-scroll d-flex gap-3 gap-md-4 pb-4" id="screenshotsContainer">
+        <div class="screenshots-scroll" id="screenshotsContainer" role="region" aria-label="{{ t.screenshots.title }}" tabindex="0">
             {% for n in (1..8) %}
-            {% assign shot = "/assets/screenshots/" | append: shot_lang | append: "/0" | append: n %}
+            {% assign shot = "/assets/screenshots/" | append: site.active_lang | append: "/0" | append: n %}
             {% assign alt_key = "alt" | append: n %}
-            <picture class="screenshot-picture" data-screenshot="{{ n }}">
+            <picture class="screenshot-picture">
                 <source
                     srcset="{{ shot | append: "-small.webp" | relative_url }} 500w,
                             {{ shot | append: "-medium.webp" | relative_url }} 750w,
                             {{ shot | append: ".webp" | relative_url }} 1242w"
-                    sizes="230px"
+                    sizes="(max-width: 767px) 72vw, (max-width: 1199px) 216px, (max-width: 1399px) 261px, 306px"
                     type="image/webp">
-                <img src="{{ shot | append: ".jpg" | relative_url }}" alt="{{ t.screenshots[alt_key] }}" class="screenshot-item visible" loading="lazy" decoding="async" width="230" height="500">
+                <img src="{{ shot | append: ".jpg" | relative_url }}" alt="{{ t.screenshots[alt_key] }}" class="screenshot-item" loading="lazy" decoding="async" width="306" height="665">
             </picture>
             {% endfor %}
+        </div>
+
+        <div class="screenshots-dots" id="screenshotsDots" aria-hidden="true">
+            {% for n in (1..8) %}<span{% if n == 1 %} class="active"{% endif %}></span>{% endfor %}
         </div>
     </div>
 </section>

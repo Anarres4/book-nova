@@ -811,10 +811,6 @@
                     entries.forEach(entry => {
                         if (entry.isIntersecting) {
                             entry.target.classList.add('animated');
-                            // Pour les screenshots, ajouter la classe 'visible'
-                            if (entry.target.classList.contains('screenshot-item')) {
-                                entry.target.classList.add('visible');
-                            }
                         }
                     });
                 }, observerOptions);
@@ -831,16 +827,43 @@
                     observer.observe(card);
                 });
 
-                // Observer les screenshots
-                document.querySelectorAll('.screenshot-item').forEach(screenshot => {
-                    observer.observe(screenshot);
-                });
-
                 // Observer les titres de section
                 document.querySelectorAll('.section-title').forEach(title => {
                     title.classList.add('animate-on-scroll');
                     observer.observe(title);
                 });
+            }
+
+            // Carrousel des captures : flèches (une page à la fois) et points sur mobile
+            const shotsTrack = document.getElementById('screenshotsContainer');
+            if (shotsTrack) {
+                const shots = Array.from(shotsTrack.children);
+                const prevBtn = document.getElementById('screenshotsPrev');
+                const nextBtn = document.getElementById('screenshotsNext');
+                const dots = Array.from(document.getElementById('screenshotsDots').children);
+
+                const updateShots = () => {
+                    const max = shotsTrack.scrollWidth - shotsTrack.clientWidth;
+                    prevBtn.setAttribute('aria-disabled', shotsTrack.scrollLeft < 8);
+                    nextBtn.setAttribute('aria-disabled', shotsTrack.scrollLeft > max - 8);
+
+                    const stride = shots[1].offsetLeft - shots[0].offsetLeft;
+                    const current = stride ? Math.round(shotsTrack.scrollLeft / stride) : 0;
+                    dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
+                };
+
+                const turnPage = (direction) => {
+                    const stride = shots[1].offsetLeft - shots[0].offsetLeft;
+                    const perPage = Math.max(1, Math.floor(shotsTrack.clientWidth / stride));
+                    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                    shotsTrack.scrollBy({ left: direction * perPage * stride, behavior: reduced ? 'auto' : 'smooth' });
+                };
+
+                prevBtn.addEventListener('click', () => turnPage(-1));
+                nextBtn.addEventListener('click', () => turnPage(1));
+                shotsTrack.addEventListener('scroll', updateShots, { passive: true });
+                window.addEventListener('resize', updateShots);
+                updateShots();
             }
 
             // Scroll to top FAB

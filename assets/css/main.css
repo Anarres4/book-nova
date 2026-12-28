@@ -1307,7 +1307,6 @@ body.home-page .reviews-section::before {
 }
 
 body.home-page .screenshots-section .container,
-body.home-page .screenshots-section .screenshots-container,
 body.home-page .reviews-section .container {
     position: relative;
     z-index: 1;
@@ -1677,11 +1676,6 @@ body.home-page .faq-section .accordion-button:not(.collapsed) {
     background: linear-gradient(115deg, rgba(255, 255, 255, 0.16) 0%, rgba(149, 229, 255, 0.2) 100%);
 }
 
-body.home-page .screenshot-item {
-    border: 1px solid rgba(255, 255, 255, 0.48);
-    box-shadow: 0 18px 42px rgba(7, 12, 39, 0.35);
-}
-
 body.home-page .cta-section .container {
     max-width: 960px;
     background: linear-gradient(140deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.07) 100%);
@@ -1902,78 +1896,151 @@ body.home-page .cta-section .container {
     }
 }
 
-.screenshots-container {
-    width: 100%;
-    overflow: visible;
+.screenshots-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
 }
 
+.screenshots-nav {
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.75rem;
+}
+
+.screenshots-arrow {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #333889;
+    font-size: 1.25rem;
+    box-shadow: 0 6px 18px rgba(8, 14, 60, 0.22);
+    transition: opacity 0.2s ease;
+}
+
+.screenshots-arrow[aria-disabled="true"] {
+    opacity: 0.4;
+    cursor: default;
+}
+
+/* La marge négative et le padding de même valeur laissent la place aux ombres,
+   que le défilement couperait. Elle reste plus petite que l'espace entre deux
+   captures, pour que la suivante ne dépasse pas ; le masque estompe son ombre. */
 .screenshots-scroll {
+    --screenshots-gutter: 20px;
+    --screenshots-mask: linear-gradient(to right, transparent, #000 var(--screenshots-gutter), #000 calc(100% - var(--screenshots-gutter)), transparent);
+    -webkit-mask-image: var(--screenshots-mask);
+    mask-image: var(--screenshots-mask);
+    display: flex;
+    gap: 24px;
+    margin: 0 calc(var(--screenshots-gutter) * -1);
+    padding: 8px var(--screenshots-gutter) 40px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--screenshots-gutter);
     scrollbar-width: none;
-    -ms-overflow-style: none;
-    padding: 10px 1rem 0;
-    margin-top: -10px;
-    justify-content: flex-start;
-    display: flex;
-    scroll-padding-left: 1rem;
 }
 
 .screenshots-scroll::-webkit-scrollbar {
     display: none;
 }
 
+.screenshots-arrow:focus-visible,
+.screenshots-scroll:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+    border-radius: 1.6rem;
+}
+
+html.theme-light .screenshots-arrow:focus-visible,
+html.theme-light .screenshots-scroll:focus-visible {
+    outline-color: #333889;
+}
+
 .screenshot-picture {
-    display: flex;
-    flex-direction: column;
-    flex-shrink: 0;
-    scroll-snap-align: center;
-    transition: transform 0.28s ease;
+    flex: 0 0 calc((100% - 72px) / 4);
+    scroll-snap-align: start;
 }
 
 .screenshot-item {
-    height: 500px;
-    width: auto;
-    border-radius: 1rem;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-    transition: all 0.3s ease;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1320 / 2868;
+    border-radius: 1.6rem;
+    box-shadow: 0 10px 22px rgba(8, 14, 60, 0.26);
 }
 
-/* Centre les captures quand elles tiennent toutes à l'écran. Pas de justify-content: center :
-   il couperait les premières, hors d'atteinte du défilement, dès qu'elles débordent. */
-.screenshot-picture:first-child {
-    margin-left: auto;
+.screenshots-dots {
+    display: none;
 }
 
-.screenshot-picture:last-child {
-    margin-right: auto;
+@media (max-width: 991px) {
+    .screenshot-picture {
+        flex-basis: calc((100% - 48px) / 3);
+    }
 }
 
-/* À la souris, une barre fine permet d'atteindre les dernières captures. */
-@media (hover: hover) and (pointer: fine) {
+/* Mobile : une capture centrée, les voisines dépassent sur les côtés. */
+@media (max-width: 767px) {
+    .screenshots-section .container {
+        max-width: none;
+    }
+
+    .screenshots-heading {
+        justify-content: center;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+
+    .screenshots-nav {
+        display: none;
+    }
+
     .screenshots-scroll {
-        scrollbar-width: thin;
-        scrollbar-color: rgba(255, 255, 255, 0.55) transparent;
+        --screenshots-gutter: 14vw;
+        --screenshots-mask: none;
+        gap: 16px;
+        margin: 0 -12px;
+        padding-bottom: 36px;
     }
 
-    html.theme-light .screenshots-scroll {
-        scrollbar-color: rgba(40, 80, 122, 0.45) transparent;
+    .screenshot-picture {
+        flex-basis: 72vw;
+        scroll-snap-align: center;
     }
 
-    .screenshots-scroll::-webkit-scrollbar {
-        display: block;
-        height: 8px;
-    }
-}
-
-@media (hover: hover) and (pointer: fine) {
-    .screenshot-picture:hover {
-        transform: translateY(-6px) scale(1.01);
+    .screenshots-dots {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        padding-bottom: 1rem;
+        color: #ffffff;
     }
 
-    .screenshot-picture:hover .screenshot-item {
-        transform: translateY(0);
-        box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    html.theme-light .screenshots-dots {
+        color: #333889;
+    }
+
+    .screenshots-dots span {
+        width: 9px;
+        height: 9px;
+        border-radius: 9px;
+        background: currentColor;
+        opacity: 0.35;
+        transition: width 0.25s ease, opacity 0.25s ease;
+    }
+
+    .screenshots-dots span.active {
+        width: 26px;
+        opacity: 1;
     }
 }
 
@@ -2502,29 +2569,6 @@ body.home-page .feature-card.animate-on-scroll.animated {
 
 body.home-page section.animate-on-scroll {
     transition: opacity 0.5s ease, transform 0.5s ease;
-}
-
-.screenshot-item {
-    opacity: 1;
-    transform: translateY(0);
-    transition: all 0.5s ease;
-}
-
-body.home-page .screenshot-item {
-    opacity: 0;
-    transform: translateY(20px);
-}
-
-body.home-page .screenshot-item.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-@media (hover: hover) and (pointer: fine) {
-    body.home-page .screenshot-picture:hover .screenshot-item.visible {
-        transform: translateY(0);
-        box-shadow: 0 22px 44px rgba(7, 12, 39, 0.38);
-    }
 }
 
 /* ================================================
@@ -3848,17 +3892,6 @@ html.theme-light .faq-section .btn-outline-light:focus {
     color: #0f3659;
     border-color: rgba(93, 143, 196, 0.64);
     background: rgba(180, 205, 232, 0.94);
-}
-
-html.theme-light body.home-page .screenshot-item {
-    border-color: rgba(111, 151, 195, 0.46);
-    box-shadow: 0 18px 36px rgba(40, 80, 122, 0.22);
-}
-
-@media (hover: hover) and (pointer: fine) {
-    html.theme-light body.home-page .screenshot-picture:hover .screenshot-item.visible {
-        box-shadow: 0 22px 42px rgba(40, 80, 122, 0.3);
-    }
 }
 
 html.theme-light .features-section::before {
