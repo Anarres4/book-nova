@@ -1939,9 +1939,30 @@ body.home-page .cta-section .container {
     transition: all 0.3s ease;
 }
 
-@media (min-width: 992px) {
+/* Centre les captures quand elles tiennent toutes à l'écran. Pas de justify-content: center :
+   il couperait les premières, hors d'atteinte du défilement, dès qu'elles débordent. */
+.screenshot-picture:first-child {
+    margin-left: auto;
+}
+
+.screenshot-picture:last-child {
+    margin-right: auto;
+}
+
+/* À la souris, une barre fine permet d'atteindre les dernières captures. */
+@media (hover: hover) and (pointer: fine) {
     .screenshots-scroll {
-        justify-content: center;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255, 255, 255, 0.55) transparent;
+    }
+
+    html.theme-light .screenshots-scroll {
+        scrollbar-color: rgba(40, 80, 122, 0.45) transparent;
+    }
+
+    .screenshots-scroll::-webkit-scrollbar {
+        display: block;
+        height: 8px;
     }
 }
 

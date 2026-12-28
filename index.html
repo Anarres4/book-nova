@@ -11,13 +11,13 @@ description_es: "Book Nova te ayuda a gestionar tu biblioteca, seguir tu progres
 description_de: "Mit Book Nova verwaltest du deine Bibliothek, behältst deinen Lesefortschritt im Blick und entdeckst neue Bücher, auf iOS und Android."
 description_nl: "Beheer je boekenkast, houd je leesvoortgang bij en ontdek nieuwe boeken met Book Nova, de leesapp voor iOS en Android."
 permalink: "/"
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 {% assign t = site.data.translations[site.active_lang] %}
 {% if site.active_lang == 'en' %}{% assign store_region = 'us' %}{% elsif site.active_lang == 'es' %}{% assign store_region = 'es' %}{% elsif site.active_lang == 'de' %}{% assign store_region = 'de' %}{% elsif site.active_lang == 'nl' %}{% assign store_region = 'nl' %}{% else %}{% assign store_region = 'fr' %}{% endif %}
 {% assign app_store_url = 'https://apps.apple.com/' | append: store_region | append: '/app/book-nova/id6752571289' %}
-{% comment %} Pas encore de captures en allemand ni en néerlandais : ces pages montrent celles d'en/. Retirer une langue de la condition une fois ses captures ajoutées dans assets/screenshots/. {% endcomment %}
-{% assign shot_lang = site.active_lang %}{% if site.active_lang == 'de' or site.active_lang == 'nl' %}{% assign shot_lang = 'en' %}{% endif %}
+{% comment %} Pas encore de captures en néerlandais : la page montre celles d'en/. Retirer la condition une fois ses captures ajoutées dans assets/screenshots/. {% endcomment %}
+{% assign shot_lang = site.active_lang %}{% if site.active_lang == 'nl' %}{% assign shot_lang = 'en' %}{% endif %}
 {% comment %} Le français met une espace avant les deux-points, pas les autres langues. {% endcomment %}
 {% assign colon = ':' %}{% if site.active_lang == 'fr' %}{% assign colon = ' :' %}{% endif %}
 {% comment %} Seul l'anglais écrit les décimales avec un point. {% endcomment %}
@@ -101,60 +101,19 @@ last_modified_at: 2026-12-25
     <!-- Carousel de screenshots (full width) -->
     <div class="screenshots-container">
         <div class="screenshots-scroll d-flex gap-3 gap-md-4 pb-4" id="screenshotsContainer">
-            <picture class="screenshot-picture" data-screenshot="1">
+            {% for n in (1..8) %}
+            {% assign shot = "/assets/screenshots/" | append: shot_lang | append: "/0" | append: n %}
+            {% assign alt_key = "alt" | append: n %}
+            <picture class="screenshot-picture" data-screenshot="{{ n }}">
                 <source
-                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/01-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/01-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/01.webp" | relative_url }} 1242w"
-                    sizes="(max-width: 768px) 180px, 231px"
+                    srcset="{{ shot | append: "-small.webp" | relative_url }} 500w,
+                            {{ shot | append: "-medium.webp" | relative_url }} 750w,
+                            {{ shot | append: ".webp" | relative_url }} 1242w"
+                    sizes="230px"
                     type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/01.png" | relative_url }}" alt="{{ t.screenshots.alt1 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
+                <img src="{{ shot | append: ".jpg" | relative_url }}" alt="{{ t.screenshots[alt_key] }}" class="screenshot-item visible" loading="lazy" decoding="async" width="230" height="500">
             </picture>
-            <picture class="screenshot-picture" data-screenshot="2">
-                <source
-                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/02-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/02-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/02.webp" | relative_url }} 1242w"
-                    sizes="(max-width: 768px) 180px, 231px"
-                    type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/02.png" | relative_url }}" alt="{{ t.screenshots.alt2 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
-            </picture>
-            <picture class="screenshot-picture" data-screenshot="3">
-                <source
-                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/03-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/03-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/03.webp" | relative_url }} 1242w"
-                    sizes="(max-width: 768px) 180px, 231px"
-                    type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/03.png" | relative_url }}" alt="{{ t.screenshots.alt3 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
-            </picture>
-            <picture class="screenshot-picture" data-screenshot="4">
-                <source
-                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/04-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/04-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/04.webp" | relative_url }} 1242w"
-                    sizes="(max-width: 768px) 180px, 231px"
-                    type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/04.png" | relative_url }}" alt="{{ t.screenshots.alt4 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
-            </picture>
-            <picture class="screenshot-picture" data-screenshot="5">
-                <source
-                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/05-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/05-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/05.webp" | relative_url }} 1242w"
-                    sizes="(max-width: 768px) 180px, 231px"
-                    type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/05.png" | relative_url }}" alt="{{ t.screenshots.alt5 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
-            </picture>
-            <picture class="screenshot-picture" data-screenshot="6">
-                <source
-                    srcset="{{ "/assets/screenshots/" | append: shot_lang | append: "/06-small.webp" | relative_url }} 500w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/06-medium.webp" | relative_url }} 750w,
-                            {{ "/assets/screenshots/" | append: shot_lang | append: "/06.webp" | relative_url }} 1242w"
-                    sizes="(max-width: 768px) 180px, 231px"
-                    type="image/webp">
-                <img src="{{ "/assets/screenshots/" | append: shot_lang | append: "/06.png" | relative_url }}" alt="{{ t.screenshots.alt6 }}" class="screenshot-item visible" loading="lazy" decoding="async" width="231" height="500">
-            </picture>
+            {% endfor %}
         </div>
     </div>
 </section>
