@@ -11,7 +11,6 @@ fr:
   hero:
     tagline: "La lecture, ça se mesure. (En girafes.)"
     title: "Vos lectures font quelle taille ?"
-    seoSubtitle: "Application de suivi de lecture gamifiée pour iOS et Android"
     subtitle: "Chaque livre terminé s'ajoute à votre pile. Dépassez un chihuahua, puis un flamant rose, puis… vous-même."
     app_store: "App Store"
     google_play: "Google Play"
@@ -38,6 +37,8 @@ fr:
       description: "Visualise ton évolution de lecteur et découvre tes habitudes de lecture."
   screenshots:
     title: "Découvrez l'application"
+    previous: "Captures précédentes"
+    next: "Captures suivantes"
     alt1: "Ma pile de livres dans Book Nova : un astronaute à côté d'une pile de livres lus, avec sa hauteur en centimètres"
     alt2: "Bibliothèque Book Nova avec des collections personnalisées : Livres nuls, Coups de cœur, PAL et Meh"
     alt3: "Pile de livres Book Nova comparée à la taille d'un éléphant d'Afrique, avec le livre en cours"
@@ -1029,7 +1030,6 @@ en:
   hero:
     tagline: "Reading is measurable. (In giraffes.)"
     title: "How tall are your readings?"
-    seoSubtitle: "Gamified reading tracker app for iOS and Android"
     subtitle: "Every finished book adds to your stack. Outgrow a chihuahua, then a flamingo, then… yourself."
     app_store: "App Store"
     google_play: "Google Play"
@@ -1056,6 +1056,8 @@ en:
       description: "Visualise your evolution as a reader and discover your reading habits."
   screenshots:
     title: "Discover the app"
+    previous: "Previous screenshots"
+    next: "Next screenshots"
     alt1: "My Book Stack in Book Nova: an astronaut next to a stack of finished books, with its height in inches"
     alt2: "Book Nova library with custom collections: Books that sucked, Favorites, TBR and Meh"
     alt3: "Book Nova book stack compared to the height of an African elephant, with the current read below"
@@ -2046,7 +2048,6 @@ es:
   hero:
     tagline: "La lectura se mide. (En jirafas.)"
     title: "¿Cuánto miden tus lecturas?"
-    seoSubtitle: "Aplicación gamificada de seguimiento de lectura para iOS y Android"
     subtitle: "Cada libro terminado se suma a tu pila. Supera a un chihuahua, luego a un flamenco, luego… a ti mismo."
     app_store: "App Store"
     google_play: "Google Play"
@@ -2073,6 +2074,8 @@ es:
       description: "Visualiza tu evolución como lector y descubre tus hábitos de lectura."
   screenshots:
     title: "Descubre la aplicación"
+    previous: "Capturas anteriores"
+    next: "Capturas siguientes"
     alt1: "Mi pila de libros en Book Nova: un astronauta junto a una pila de libros leídos, con su altura en centímetros"
     alt2: "Biblioteca de Book Nova con colecciones personalizadas: Libros malos, Favoritos, Pendientes y Meh"
     alt3: "Pila de libros de Book Nova comparada con la altura de un elefante africano, con la lectura actual"
@@ -3063,7 +3066,6 @@ de:
   hero:
     tagline: "Lesen kann man messen. (In Giraffen.)"
     title: "Wie hoch ist dein Bücherstapel?"
-    seoSubtitle: "Die spielerische Lesetracker-App für iOS und Android"
     subtitle: "Jedes gelesene Buch kommt auf deinen Stapel. Erst überragt er einen Chihuahua, dann einen Flamingo und irgendwann … dich selbst."
     app_store: "App Store"
     google_play: "Google Play"
@@ -3090,6 +3092,8 @@ de:
       description: "Sieh, wie sich deine Lesebilanz entwickelt, und lerne deine Lesegewohnheiten kennen."
   screenshots:
     title: "Ein Blick in die App"
+    previous: "Vorherige Screenshots"
+    next: "Nächste Screenshots"
     alt1: "Mein Bücherstapel in Book Nova: ein Astronaut neben einem Stapel gelesener Bücher mit Höhe in Zentimetern"
     alt2: "Bibliothek in Book Nova mit eigenen Sammlungen: Flops, Lieblinge, SuB und Naja"
     alt3: "Bücherstapel in Book Nova im Größenvergleich mit einem Afrikanischen Elefanten, darunter das aktuelle Buch"
@@ -4078,7 +4082,6 @@ nl:
   hero:
     tagline: "Lezen is meten. (In giraffen.)"
     title: "Hoe hoog is jouw boekenstapel?"
-    seoSubtitle: "De speelse app om je boeken bij te houden, voor iOS en Android"
     subtitle: "Elk boek dat je uitleest, komt op je stapel. Die groeit eerst een chihuahua boven het hoofd, dan een flamingo en op een dag… jou."
     app_store: "App Store"
     google_play: "Google Play"
@@ -4105,8 +4108,10 @@ nl:
       description: "Zie hoe je groeit als lezer en ontdek je leesgewoontes."
   screenshots:
     title: "Een kijkje in de app"
-    alt1: "Mijn boekenstapel in Book Nova: een astronaut naast een stapel gelezen boeken, met de hoogte erbij"
-    alt2: "Boekenkast in Book Nova met eigen collecties, zoals favorieten en nog te lezen boeken"
+    previous: "Vorige screenshots"
+    next: "Volgende screenshots"
+    alt1: "Mijn boekenstapel in Book Nova: een astronaut naast een stapel gelezen boeken, met de hoogte in centimeters"
+    alt2: "Bibliotheek in Book Nova met eigen collecties: Flutboeken, Favorieten, TBR en Mwah"
     alt3: "Boekenstapel in Book Nova vergeleken met de hoogte van een Afrikaanse olifant, met het huidige boek eronder"
     alt4: "Leesstatistieken in Book Nova: een grafiek per maand en een verdeling per genre"
     alt5: "Prestaties in Book Nova: dierenmedailles die je vrijspeelt naarmate je boekenstapel groeit"
