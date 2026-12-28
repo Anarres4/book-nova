@@ -31,7 +31,7 @@ Offre premium :
 ## Stack technique
 - `Jekyll` pour la génération statique et la configuration via `_config.yml`.
 - Layout unique dans `_layouts/default.html` avec CSS inline optimisé et un script JavaScript maison pour la localisation et la gestion du menu mobile. Seule exception : la page de l'outil de modération, sans layout (voir plus bas).
-- `index.html` pilote la landing et s'appuie sur `assets/screenshots/<lang>/` pour afficher les captures localisées (les pages allemande et néerlandaise montrent celles d'`en/` tant que `de/` et `nl/` n'existent pas : la condition est en tête du fichier).
+- `index.html` pilote la landing et s'appuie sur `assets/screenshots/<lang>/` pour afficher les captures localisées (les 8 images iPhone des fiches de store, en trois tailles WebP et un JPG de secours ; la page néerlandaise montre celles d'`en/` tant que `nl/` n'existe pas : la condition est en tête du fichier).
 - `_data/translations.yml` héberge tout le texte marketing et légal en cinq langues; le JSON est injecté directement dans la page pour rester statique.
 - `redirects/` et `_layouts/redirect.html` gardent en vie les anciennes adresses `/privacy.html`, `/terms.html` et `/support.html` (avec `?lang=`), que citent encore d'anciennes versions de l'app et des fiches de store.
 - Bootstrap 5.3 + Bootstrap Icons chargés depuis JSDelivr pour éviter une pipeline front lourde.
