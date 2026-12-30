@@ -843,6 +843,9 @@ fr:
         cancellation:
           title: "7.5 Annulation de l'Abonnement"
           body: "Vous pouvez annuler votre abonnement à tout moment via vos paramètres Apple ou Google. L'annulation prend effet à la fin de la période en cours."
+        lifetime:
+          title: "7.6 Premium à vie"
+          body: "« Premium à vie » est un achat unique, proposé à certaines périodes : vous payez une seule fois, rien ne se renouvelle et il n'y a rien à résilier. Il débloque la version premium aussi longtemps que l'Application existe. Il est lié au compte Apple ou Google utilisé pour l'achat : « Restaurer mes achats » le retrouve sur un nouvel appareil connecté au même compte. Il n'annule pas un abonnement en cours, que vous devez résilier séparément (voir 7.5)."
       notifications:
         title: "8. Notifications"
         body: "L'Application peut envoyer des notifications locales et, via le service Expo, des notifications à distance pour :"
@@ -923,7 +926,7 @@ fr:
         - "Application fournie 'en l'état', responsabilité limitée"
         - "Pas de compte requis ; un identifiant aléatoire de l'appareil sert au premium, aux statistiques partagées, aux notifications, à la mesure d'usage et à l'attribution publicitaire"
         - "Avis publics : publiés seulement si vous en écrivez un et l'envoyez, soumis aux règles des avis et retirables à tout moment"
-    lastUpdated: "Dernière mise à jour : 22/12/2026"
+    lastUpdated: "Dernière mise à jour : 30/12/2026"
     backToHome: "Retour à l'accueil"
   supportPage:
     title: "Besoin d'un coup de main ?"
@@ -1862,6 +1865,9 @@ en:
         cancellation:
           title: "7.5 Cancelling Your Subscription"
           body: "You can cancel your premium subscription at any time through your Apple or Google account settings. Cancellation takes effect at the end of the current billing period."
+        lifetime:
+          title: "7.6 Lifetime Premium"
+          body: "“Lifetime Premium” is a one-time purchase, offered at certain times: you pay once, nothing renews and there is nothing to cancel. It unlocks the premium version for as long as the App exists. It is tied to the Apple or Google account used for the purchase: “Restore purchases” brings it back on a new device signed in to the same account. It does not cancel a current subscription, which you must cancel separately (see 7.5)."
       notifications:
         title: "8. Notifications"
         body: "The App can send local notifications and, through the Expo service, remote notifications to:"
@@ -1942,7 +1948,7 @@ en:
         - "App provided 'as is' with limited liability"
         - "No account required; a random device identifier is used for premium, shared statistics, notifications, usage measurement and advertising attribution"
         - "Public reviews: published only if you write and post one, subject to the review rules and withdrawable at any time"
-    lastUpdated: "Last updated: 22/12/2026"
+    lastUpdated: "Last updated: 30/12/2026"
     backToHome: "Back to home"
   supportPage:
     title: "Need a hand?"
@@ -2962,6 +2968,9 @@ es:
         cancellation:
           title: "7.5 Cancelación de la Suscripción"
           body: "Puedes cancelar tu suscripción premium en cualquier momento desde tus ajustes de Apple o Google. La cancelación entra en vigor al final del período en curso."
+        lifetime:
+          title: "7.6 Premium de por vida"
+          body: "«Premium de por vida» es una compra única, disponible en determinados momentos: pagas una sola vez, nada se renueva y no hay nada que cancelar. Desbloquea la versión premium mientras exista la Aplicación. Está vinculada a la cuenta de Apple o Google utilizada para la compra: «Restaurar compras» la recupera en un dispositivo nuevo con la misma cuenta. No cancela una suscripción en curso, que debes cancelar por separado (ver 7.5)."
       notifications:
         title: "8. Notificaciones"
         body: "La Aplicación puede enviar notificaciones locales y, a través del servicio Expo, notificaciones remotas para:"
@@ -3042,7 +3051,7 @@ es:
         - "Aplicación proporcionada 'tal cual', responsabilidad limitada"
         - "Sin cuenta obligatoria; un identificador aleatorio del dispositivo sirve para el premium, las estadísticas compartidas, las notificaciones, la medición del uso y la atribución publicitaria"
         - "Reseñas públicas: solo se publican si las escribes y las envías, sujetas a las normas de las reseñas y se pueden retirar en cualquier momento"
-    lastUpdated: "Última actualización: 22/12/2026"
+    lastUpdated: "Última actualización: 30/12/2026"
     backToHome: "Volver al inicio"
   medalEgg:
     title: "¡35 medallas coleccionadas!"
@@ -3896,6 +3905,9 @@ de:
         cancellation:
           title: "7.5 Kündigung des Abos"
           body: "Du kannst dein Abo jederzeit in deinen Einstellungen bei Apple oder Google kündigen. Die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam."
+        lifetime:
+          title: "7.6 Premium auf Lebenszeit"
+          body: "„Premium auf Lebenszeit“ ist ein einmaliger Kauf, der zu bestimmten Zeiten angeboten wird: Du zahlst ein einziges Mal, nichts verlängert sich und du musst nichts kündigen. Damit nutzt du Premium, solange es die App gibt. Der Kauf ist an das Apple- oder Google-Konto gebunden, mit dem du bezahlt hast: Mit „Käufe wiederherstellen“ holst du ihn dir auf einem neuen Gerät mit demselben Konto zurück. Ein laufendes Abo endet dadurch nicht: Das musst du selbst kündigen (siehe 7.5)."
       notifications:
         title: "8. Benachrichtigungen"
         body: "Die App kann dir lokale Benachrichtigungen und über den Dienst Expo auch Push-Benachrichtigungen senden, um:"
@@ -3976,7 +3988,7 @@ de:
         - "Die App wird „wie besehen“ bereitgestellt, unsere Haftung ist beschränkt"
         - "Kein Konto nötig; eine zufällige Gerätekennung wird für Premium, geteilte Statistiken, Benachrichtigungen, die Messung der Nutzung und die Zuordnung von Installationen zu Werbeanzeigen verwendet"
         - "Öffentliche Rezensionen: nur, wenn du selbst eine schreibst und absendest; es gelten die Regeln für Rezensionen, und du kannst deine Rezensionen jederzeit zurückziehen"
-    lastUpdated: "Zuletzt aktualisiert: 22.12.2026"
+    lastUpdated: "Zuletzt aktualisiert: 30.12.2026"
     backToHome: "Zur Startseite"
   supportPage:
     title: "Können wir dir helfen?"
@@ -4912,6 +4924,9 @@ nl:
         cancellation:
           title: "7.5 Abonnement opzeggen"
           body: "Je kunt je abonnement op elk moment opzeggen via je instellingen bij Apple of Google. De opzegging gaat in aan het einde van de lopende periode."
+        lifetime:
+          title: "7.6 Levenslang Premium"
+          body: "“Levenslang Premium” is een eenmalige aankoop, die op bepaalde momenten wordt aangeboden: je betaalt één keer, niets wordt verlengd en je hoeft niets op te zeggen. Je gebruikt Premium zolang de app bestaat. De aankoop is gekoppeld aan het Apple- of Google-account waarmee je hebt betaald: met “Aankopen herstellen” krijg je Levenslang Premium terug op een nieuw apparaat met hetzelfde account. Een lopend abonnement stopt er niet door: dat moet je zelf opzeggen (zie 7.5)."
       notifications:
         title: "8. Meldingen"
         body: "De app kan je lokale meldingen sturen en, via de dienst Expo, pushmeldingen, om:"
@@ -4992,7 +5007,7 @@ nl:
         - "De app wordt aangeboden “in de huidige staat”, onze aansprakelijkheid is beperkt"
         - "Geen account nodig; een willekeurige apparaat-ID wordt gebruikt voor Premium, gedeelde statistieken, meldingen en het meten van het gebruik, en om te bepalen welke advertenties tot installaties leiden"
         - "Openbare recensies: alleen gepubliceerd als je er zelf een schrijft en verstuurt, volgens de regels voor recensies, en op elk moment in te trekken"
-    lastUpdated: "Laatst bijgewerkt: 22 december 2026"
+    lastUpdated: "Laatst bijgewerkt: 30 december 2026"
     backToHome: "Terug naar de homepage"
   supportPage:
     title: "Kunnen we je een handje helpen?"
